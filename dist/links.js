@@ -7,6 +7,8 @@ const linkNames=(()=>{
   [h+'documents/Merit%20based%20cut%20score%2003_2015.pdf']:'GPA and exam score chart, 2015 (PDF)',
   [h+'2027%20RN%20REapplicant%20Application.pdf']:'2027 RN application packet for returning applicants (PDF)',
   [h+'documents/2027%20LVN%20Re-Application.pdf']:'2027 LVN application packet for returning applicants (PDF)',
+  'https://www.hancockcollege.edu/ie/documents/RN%20Program%20Review_2025-26_innovative%20scheduling%20-%20signed.pdf':'RN program review with seat numbers, 2025–26 (PDF)',
+  'https://www.hancockcollege.edu/ie/documents/LVN%20Program%20Review%202025-26_education-industry%20-%20signed.pdf':'LVN program review with seat and waitlist numbers, 2025–26 (PDF)',
   'https://www.chamberlain.edu/programs/prospective-students':'Information for new students'
  }
 })()

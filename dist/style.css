@@ -14,3 +14,5 @@
 .gpatool{margin:10px 0 4px;padding:14px;border-radius:12px;background:#eef7f1;color:#163e3b}.gparow{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:8px 0}.gpatool label{font-size:14px}.gpatool input,.gpatool select{display:block;width:100%;height:46px;margin-top:4px;padding:8px 10px;font-size:16px;border:1px solid #a9cfc6;border-radius:10px;background:#fff}.gpatool .answer{margin:8px 0;font-weight:700;font-size:18px;color:#07594f}.gpatool small{color:#48625d}
 
 .apply{margin:14px 0;padding:14px;border:1px solid #a9cfc6;border-radius:12px;color:#163e3b}.apply p{margin:6px 0 10px}.apply ul{margin:12px 0;padding-left:20px}.apply li{margin:4px 0}.apply .btn{display:inline-block}
+.ranktool .answer p{margin:8px 0 4px;color:inherit}.ranktool small{display:block;margin:4px 0;font-weight:400}.ranktool>p{font-size:14px}
+.gparow .wide{grid-column:1/-1}

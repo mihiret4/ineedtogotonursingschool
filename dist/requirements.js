@@ -38,10 +38,11 @@ const examFormulas={
 }
 const formulaFor=i=>examFormulas[[rows[i][0],rows[i][3],rows[i][1],rows[i][2]].join('|')]
 const examNeeded=(f,gpa,repeats)=>((f.pass-f.gpa*gpa+f.repeat*repeats)/f.exam).toFixed(1)
+const repeatOptions=f=>Array.from({length:f.repeats+1},(_,n)=>'<option value="'+n+'">'+n+'</option>').join('')+'<option value="'+(f.repeats+1)+'">'+(f.repeats+1)+' or more</option>'
 function gpaTool(i){
  const f=formulaFor(i)
  if(!f)return ''
- return '<div class="gpatool" oninput="showExamNeeded(this,'+i+')"><b>What exam score do I need?</b><div class="gparow"><label>Your GPA<input type="number" inputmode="decimal" min="'+f.lowest+'" max="4" step="0.01" placeholder="Type your GPA"></label><label>Science repeats<select>'+Array.from({length:f.repeats+1},(_,n)=>'<option value="'+n+'">'+n+'</option>').join('')+'<option value="'+(f.repeats+1)+'">'+(f.repeats+1)+' or more</option></select></label></div><p class="answer" role="status">Type your GPA to see the score.</p><small>Science repeats are the times you retook anatomy, physiology or microbiology. '+f.note+'</small></div>'
+ return '<div class="gpatool" oninput="showExamNeeded(this,'+i+')"><b>What exam score do I need?</b><div class="gparow"><label>Your GPA<input type="number" inputmode="decimal" min="'+f.lowest+'" max="4" step="0.01" placeholder="Type your GPA"></label><label>Science repeats<select>'+repeatOptions(f)+'</select></label></div><p class="answer" role="status">Type your GPA to see the score.</p><small>Science repeats are the times you retook anatomy, physiology or microbiology. '+f.note+'</small></div>'
 }
 function examAnswer(f,typed,repeats){
  const gpa=Number(typed)
@@ -51,5 +52,5 @@ function examAnswer(f,typed,repeats){
  if(gpa<f.lowest)return 'The college’s chart starts at a '+f.lowest.toFixed(1)+' GPA. Ask the department about a lower one.'
  return 'You need '+examNeeded(f,gpa,repeats)+'% or higher on the exam.'
 }
-function showExamNeeded(box,i){box.querySelector('.answer').textContent=examAnswer(formulaFor(i),box.querySelector('input').value,Number(box.querySelector('select').value))}
+function showExamNeeded(box,i){box.querySelector('.answer').textContent=examAnswer(formulaFor(i),box.querySelector('input').value,Number(box.querySelector('select').value));copyToRank(box,i)}
 const fieldValue=(i,j)=>j===2?prerequisites(i):rows[i][j+4]+(j===1?gpaTool(i):'')
