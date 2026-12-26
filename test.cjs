@@ -61,9 +61,9 @@ console.log('Profile, evidence, science dates, grade weights, bonuses and five s
 `)
 eval(['data','listings','details','articles','codes','match','sac','california','app'].map(n=>fs.readFileSync('dist/'+n+'.js','utf8')).join(';\n')+`
 let caIds=ids.filter(i=>rows[i][0]==='CA')
-assert.equal(caIds.length,421)
-assert.equal(new Set(caIds.map(i=>info[i].ca)).size,421)
-assert.equal(new Set(caIds.map(i=>rows[i].slice(1,4).join('|'))).size,421)
+assert.equal(caIds.length,422)
+assert.equal(new Set(caIds.map(i=>info[i].ca)).size,422)
+assert.equal(new Set(caIds.map(i=>rows[i].slice(1,4).join('|'))).size,422)
 for(let i of caIds){
  assert(cards([i]).includes(escapeText(info[i].source)))
  assert(!/["<>]/.test(info[i].source))
