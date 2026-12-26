@@ -1,6 +1,6 @@
 const fs=require('fs'),assert=require('node:assert')
 const localStorage={getItem:k=>k=='compare'?'[4,6,51]':'[]'}
-eval(['data','listings','details','articles','codes','match','sac','california','app'].map(n=>fs.readFileSync('dist/'+n+'.js','utf8')).join(';\n')+`;
+eval(['data','listings','details','requirements','links','articles','codes','match','sac','california','app'].map(n=>fs.readFileSync('dist/'+n+'.js','utf8')).join(';\n')+`;
 assert.equal(articles.length,10)
 assert.equal(Object.keys(states).length,51)
 limit=60
@@ -15,7 +15,7 @@ params=new URLSearchParams({state:k,type})
 assert.equal((directory().match(/class="card"/g)||[]).length,rows.filter((r,i)=>r[0]===k&&matches(r,type)&&!info[i]?.closed).length)
 }
 }
-for(let i of [4,6,51])assert(comparison().includes(rows[i][6]))
+for(let i of [4,6,51])assert(comparison().includes(prerequisites(i)))
 for(let i of ids){assert.equal(rows[i].length,9);new URL(rows[i][8]);assert(types[rows[i][3]])}
 for(const file of fs.readdirSync('dist',{recursive:true}).filter(f=>f.endsWith('.html'))){
 const contents=fs.readFileSync('dist/'+file,'utf8')
@@ -24,7 +24,7 @@ let p=href.split('?')[0]
 assert(p=='/'||fs.existsSync('dist'+p+'.html')||fs.existsSync('dist'+p),p)
 }}
 console.log('Passed data, filters, comparison and link checks')`)
-eval(['data','listings','details','articles','codes','match','sac','california','app'].map(n=>fs.readFileSync('dist/'+n+'.js','utf8')).join(';\n')+`
+eval(['data','listings','details','requirements','links','articles','codes','match','sac','california','app'].map(n=>fs.readFileSync('dist/'+n+'.js','utf8')).join(';\n')+`
 assert.equal(codes.length,5234)
 assert.equal(new Set(codes.map(x=>x[0])).size,51)
 for(let [i,x] of Object.entries(info)){
@@ -59,7 +59,7 @@ assert.equal(sacCalc({...p,ap:'3',a2:'A',life:'3',c10:'A',c11:'A'}).points,84)
 assert.equal(sacCalc({...p,c9:'',c8:'',c7:'',c6:''}).max,0)
 console.log('Profile, evidence, science dates, grade weights, bonuses and five scoring worksheets passed')
 `)
-eval(['data','listings','details','articles','codes','match','sac','california','app'].map(n=>fs.readFileSync('dist/'+n+'.js','utf8')).join(';\n')+`
+eval(['data','listings','details','requirements','links','articles','codes','match','sac','california','app'].map(n=>fs.readFileSync('dist/'+n+'.js','utf8')).join(';\n')+`
 let caIds=ids.filter(i=>rows[i][0]==='CA')
 assert.equal(caIds.length,422)
 assert.equal(new Set(caIds.map(i=>info[i].ca)).size,422)
@@ -91,7 +91,7 @@ assert(caMerit('3.05','90','2').includes('No exact row'))
 assert.equal(caIds.filter(i=>calcLink(i)).length,28)
 console.log('California sources, unique profiles, worksheet pages, maxima, invalid entries and merit thresholds passed')
 `)
-eval(['data','listings','details','articles','codes','match','sac','california','app'].map(n=>fs.readFileSync('dist/'+n+'.js','utf8')).join(';\n')+`
+eval(['data','listings','details','requirements','links','articles','codes','match','sac','california','app'].map(n=>fs.readFileSync('dist/'+n+'.js','utf8')).join(';\n')+`
 for(let i of Object.keys(rows).map(Number))if(info[i]?.closed){
  assert(!ids.includes(i))
  assert(official(i).includes(info[i].closed))
@@ -123,6 +123,42 @@ for(let k in listingDetails){
  assert(!/[<>"]/.test([d.gpa,d.exam,d.prereq,d.note,d.deadline,d.ranking].join(' ')),k)
  assert(d.source.startsWith('https://'),k)
 }
+for(let k in examFormulas){
+ const i=ids.find(i=>formulaFor(i)===examFormulas[k])
+ assert(i!==undefined&&fieldValue(i,0).includes('gpatool'),k)
+}
+const hancock=examFormulas['CA|Bridge|Allan Hancock College|Santa Maria']
+for(let gpa in meritTable)meritTable[gpa].forEach((score,n)=>{if(score!=null)assert.equal(Number(examNeeded(hancock,gpa,n)),score,gpa+' '+n)})
+assert.equal(examAnswer(hancock,'3.0',0),'You need 61.3% or higher on the exam.')
+assert(examAnswer(hancock,'3',5).includes('cannot apply'))
+assert(examAnswer(hancock,'1.9',0).includes('starts at'))
+assert(examAnswer(hancock,'34',0).includes('Enter a GPA'))
+for(let k in requirementLists){
+ const lists=requirementLists[k],found=ids.filter(i=>requirementsFor(i)===lists&&[rows[i][0],rows[i][3],rows[i][1],rows[i][2]].join('|')===k)
+ assert.equal(found.length,1,k)
+ assert(lists.classes?.length&&lists.classNote,k)
+ const names=requirementSections.flat()
+ for(let part in lists){assert(names.includes(part),k+' '+part);for(let text of [].concat(lists[part]))assert(text&&!/[<>"]/.test(text),k+' '+text)}
+ for(let text of [...lists.classes,...lists.also||[]])assert(!/\\b[A-Z&]{2,} [A-Z]?\\d+[A-Z]* [A-Z][a-z]/.test(text),k+' needs a dash: '+text)
+ assert(prerequisites(found[0]).includes(lists.classes[0]),k)
+}
+for(let i of ids){
+ const names=sourceNames(i),k=label(i)
+ assert.equal(new Set(names).size,names.length,k+' has two links with one name: '+names)
+ assert(names.every(Boolean)&&!sourceLinks(i).includes('Supporting source'),k)
+ assert(!info[i]?.closed||applyBox(i)==='',k)
+}
+for(let k in applications){
+ const a=applications[k],i=ids.find(i=>[rows[i][0],rows[i][3],rows[i][1],rows[i][2]].join('|')===k)
+ assert(i!==undefined&&applyBox(i).includes(a.name),k)
+ for(let url of [a.url,...a.links.map(l=>l[1])])assert(url.startsWith('https://'),k)
+}
+const yearly={opens:[6,1],closes:[7,31]},winter={opens:[11,1],closes:[1,15]}
+assert.equal(windowStatus(yearly,new Date(2026,11,26)),'Closed right now. Opens June 1, 2027 and closes July 31, 2027.')
+assert.equal(windowStatus(yearly,new Date(2027,6,31)),'Open now. Closes July 31, 2027.')
+assert.equal(windowStatus(yearly,new Date(2027,2,1)),'Closed right now. Opens June 1, 2027 and closes July 31, 2027.')
+assert.equal(windowStatus(winter,new Date(2026,11,26)),'Open now. Closes January 15, 2027.')
+assert.equal(windowStatus(winter,new Date(2027,0,3)),'Open now. Closes January 15, 2027.')
 console.log('National listings complete and unique')
 console.log('Closed programs hidden and basic listings labeled')
 `)

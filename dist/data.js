@@ -1819,10 +1819,10 @@ const rows=[
   "Allan Hancock College",
   "Santa Maria",
   "Bridge",
-  "Confirm with admissions",
-  "School merit test based on NCLEX-PN. Two attempts before remediation.",
-  "California LVNs and eligible vocational nursing graduates. Anatomy, physiology and microbiology require labs.",
-  "Confirm the linked 2015 merit table with the department.",
+  "No minimum GPA is listed, but the college’s score chart starts at 2.0. The higher your GPA, the lower the exam score you need.",
+  "Merit-based admission test built on the NCLEX-PN, $76. With no science repeats you need between 53.9% (4.0 GPA) and 68.7% (2.0 GPA) or above. The 2026 packet names the ATI PN Predictor. You get two attempts, with a remediation plan after the first miss.",
+  "ENGL C1000, any Math 100-level class, PSYC C1000, BIOL 124 Anatomy, BIOL 125 Physiology and BIOL 128 Microbiology, plus a California LVN license.",
+  "One RN class starts each spring. Dates and fees can change, so download the newest packet before you apply.",
   "https://www.hancockcollege.edu/pathways/health-sciences/rn.php"
  ],
  [
@@ -3447,11 +3447,11 @@ const rows=[
   "Allan Hancock College",
   "Santa Maria",
   "LVN",
-  "Confirm with admissions",
+  "No minimum GPA is listed. You need a C or better in each class.",
   "The requirements page does not list an entrance exam.",
-  "Current California CNA certificate or psychiatric technician license. English 101, Math 331 or higher, Psychology 101, Biology 124 anatomy and Biology 125 physiology. Age 18 and high school completion.",
-  "Confirm requirements for your campus and intake before applying.",
-  "https://www.hancockcollege.edu/pathways/health-sciences/prerequisites.php"
+  "ENGL C1000, any Math 100-level class, PSYC C1000, BIOL 124 Anatomy and BIOL 125 Physiology, plus a current California CNA certificate or psychiatric technician license.",
+  "The college estimates about $4,332 for the program plus $949 in state license fees (March 2026).",
+  "https://www.hancockcollege.edu/pathways/health-sciences/lvn.php"
  ],
  [
   "CA",
@@ -8256,9 +8256,11 @@ const info={
   "source": "https://www.hancockcollege.edu/pathways/health-sciences/rn.php",
   "extra": "https://www.hancockcollege.edu/pathways/health-sciences/documents/Merit%20based%20cut%20score%2003_2015.pdf",
   "grade": "C or higher in required courses.",
+  "age": "No time limit on classes is listed.",
   "progress": "All course requirements and supporting documentation must be complete at submission.",
-  "ranking": "Multiply cumulative GPA by 1.181 and exam score by 0.160, then subtract 0.568 per science repeat. More than four science repeats disqualify applicants. Two places reserved for qualifying military applicants.",
-  "deadline": "RN page lists Jun 1\u2013Jul 31 annually. The separate prerequisite page shows Jul 30. Confirm the date.",
+  "ranking": "Multiply cumulative GPA by 1.181 and exam score by 0.160, then subtract 0.568 per science repeat. More than four science repeats disqualify applicants. Two places reserved for qualifying military applicants. Current Allan Hancock LVN students who finish everything by June 30 get priority. Other new applicants are placed by lottery, and waitlist numbers drop each year you reapply.",
+  "third": "https://www.hancockcollege.edu/pathways/health-sciences/2027%20RN%20REapplicant%20Application.pdf",
+  "deadline": "June 1 to July 31 each year, received or postmarked by the last day. Decision letters are mailed by August 31.",
   "rules": {},
   "courses": {
    "anatomy": {
@@ -10811,9 +10813,13 @@ const info={
   "ca": "v0"
  },
  "313": {
-  "source": "https://www.hancockcollege.edu/pathways/health-sciences/prerequisites.php",
+  "source": "https://www.hancockcollege.edu/pathways/health-sciences/lvn.php",
+  "extra": "https://www.hancockcollege.edu/pathways/health-sciences/documents/2027%20LVN%20Re-Application.pdf",
+  "progress": "No. In-progress classes are not accepted.",
+  "age": "No time limit on classes is listed.",
+  "ranking": "New applicants are placed by random lottery. If you are waitlisted, reapply each year and your number drops until you get a seat.",
   "ca": "v1",
-  "deadline": "April 1\u2013June 30 every year.",
+  "deadline": "April 1 to June 30 each year, received or postmarked by the last day. Decision letters are mailed by July 31. Classes start in January.",
   "grade": "C or better in each prerequisite.",
   "courses": {
    "anatomy": {
