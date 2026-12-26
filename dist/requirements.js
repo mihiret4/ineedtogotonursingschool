@@ -1112,9 +1112,9 @@ const bsn=(name,lists)=>need([].concat(name).map(n=>'CA|BSN|'+n),lists)
 const clinical=['Physical exam and vaccine records','Background check and drug screen']
 bsn('California State University, Sacramento|Sacramento',{
  eligibility:['3.0 science GPA and 3.3 nursing GPA or higher. The catalog says 3.3 for science, so confirm it.','TEAS score of 75% or higher','60 points or higher on the selection scale','California residency, with a few exceptions','Admission to Sacramento State'],
- classNote:'C− or better in each class. The nursing page gives subjects, not class numbers. Sciences count as 4 units and the others as 3.',
- classes:['Human Anatomy with lab, or Anatomy and Physiology I','Human Physiology with lab, or Anatomy and Physiology II','Microbiology with lab','College chemistry: general, inorganic, organic or integrated','GE Area 1A – Written Communication','GE Area 1B – Critical Thinking','GE Area 1C – Oral Communication','GE Area 2 – Statistics'],
- also:['Life span human development','Introductory psychology','Nutrition','A societal-cultural patterns class'],
+ classNote:'C− or better in each class. Sciences count as 4 units and the others as 3.',
+ classes:['BIO 25 and BIO 26 – Human Anatomy and Physiology I and II, or both BIO 22 – Introductory Human Anatomy and BIO 131 – Systemic Physiology','BIO 39 – Microbiology for Allied Health Sciences, or BIO 139 – General Microbiology','CHEM 6A – Introduction to General Chemistry, CHEM 1A – General Chemistry I, or another college chemistry class','STAT 1 – Introduction to Statistics, STAT 10A and 10B, or STAT 50','ENGL 5, ENGL 11, ENGL 1A or ENGL 2 – Written Communication','COMS 4 – Introduction to Public Speaking, or COMS 5 – The Communication Experience','PHIL 4 – Critical Thinking, COMS 2 – Argumentation, or another GE Area 1B class'],
+ also:['CHAD 30 – Life span human development','NUFD 10 – Nutrition','PSYC 1, PSYC 2 or PSYC 5 – Introductory psychology','A societal-cultural patterns class, such as SOC 1, ANTH 2 or ETHN 11'],
  alsoNote:'Not needed to apply, but strongly recommended.',
  submit:['Cal State Apply application, with Health Science as the major','The nursing application on the school’s own page. It does not use NursingCAS.','$35 evaluation fee','Transcripts from other colleges, sent to the university','TEAS transcript, if you tested somewhere else','Proof for any optional points'],
  after:[...clinical,'Health and car insurance','A personal computer','Orientation']})
@@ -1247,8 +1247,8 @@ bsn('Biola University|La Mirada',{
  after:[...clinical,'American Heart Association CPR card','Driver’s license and car insurance']})
 bsn('California Baptist University|Riverside',{
  eligibility:['3.0 GPA or higher overall, or in your last 60 units','2.8 GPA or higher in the sciences','TEAS score of 64% or higher, taken in person. You get up to three attempts.','Age 18 by the start of the program'],
- classNote:'C or better in each class. Five other classes are also required, but this page does not name them.',
- classes:['BIO 153 and lab','BIO 163 and lab','BIO 205 and lab','CHE 102','CHE 112 and lab','Five non-science classes'],
+ classNote:'C or better in each class.',
+ classes:['BIOL1530 and 1530L – Anatomy and Physiology I with lab, 4 units','BIOL1630 and 1630L – Anatomy and Physiology II with lab, 4 units','BIOL2050 and 2050L – Human Microbiology with lab, 4 units','CHEM1020 – Fundamentals of Chemistry, 3 units','CHEM1120 and 1120L – Organic and Biochemistry for Health Sciences with lab, 4 units','PSYC1200 – Lifespan Development, 3 units','MATH1150 – Intermediate Algebra, or STAT1440 – Introduction to Statistics, 3 units','COMM1130 – Oral Communication, or COMM3080 – Interpersonal Communications, 3 units','ENGL1130 – Composition, 3 units','ENGL1230 – Intermediate Composition, 3 units'],
  submit:['CBU application','NursingCAS application','Official transcripts, sent to NursingCAS','Two to four recommendations through NursingCAS','Official TEAS report, sent to CBU'],
  after:clinical})
 bsn('California Northstate University|Rancho Cordova',{
@@ -1293,9 +1293,9 @@ bsn(['Gurnick Academy of Medical Arts|Concord','Gurnick Academy of Medical Arts|
  submit:['The application','TEAS results','Essay of two to three pages','Three recommendation letters on letterhead','Proof of health or community work','Vaccine records, health screening, background check and CPR card']})
 bsn('Loma Linda University|Loma Linda',{
  eligibility:['3.0 GPA or higher in college classes and in the prerequisites','TEAS and critical thinking tests. The page does not list a passing score.','An interview, if selected'],
- classNote:'We could not read the class list on the school’s page. Ask admissions for it.',
- classes:['No class names or numbers found'],
- submit:['NursingCAS application','Official transcripts, sent to NursingCAS and not to the university','High school transcript, if you have fewer than 60 semester units','Official AP scores, if you use them']})
+ classNote:'C or better in each class. The fact sheet gives subjects, not class numbers.',
+ classes:['Anatomy and Physiology I with lab','Anatomy and Physiology II with lab','Introduction to Organic Chemistry with lab','Introduction to Biochemistry with lab','Medical Microbiology with lab','College Algebra or Statistics','Public Speaking','English, the full sequence','General Psychology','Developmental Psychology','Introduction to Sociology','Nutrition','Physical Education, 2 activities','Humanities from 3 areas, 11 semester units'],
+ submit:['NursingCAS application','Official transcripts, sent to NursingCAS and not to the university','Loma Linda secondary application','Three recommendations, two from instructors','High school transcript, if you have fewer than 60 semester units','Official AP scores, if you use them']})
 bsn('Mount Saint Mary\'s University - Los Angeles|Los Angeles',{
  eligibility:['3.0 GPA or higher in all college classes','2.7 GPA or higher in the sciences','Entrance exam and video interview, by invitation. The passing score is not published.'],
  classNote:'C or better in each class. Sciences must be from the last five years. The page gives subjects, not class numbers.',
@@ -1340,6 +1340,189 @@ bsn('William Jessup University|Rocklin',{
  classes:['Human Anatomy with lab','Human Physiology with lab','Microbiology with lab','Chemistry with lab','Speech or Group Communication','Nutrition','Lifespan Developmental Psychology','Applied Statistics'],
  submit:['Jessup application','Jessup BSN application','College transcripts','TEAS transcripts for every attempt','Personal statement','Two recommendation letters','Proof you signed up for any science still left'],
  after:[...clinical,'CPR card','Health insurance','Car insurance']})
+bsn('California State University, Chico|Chico',{
+ eligibility:['3.0 GPA or higher in all college classes','A minimum prerequisite GPA. The fall 2026 criteria say 3.5 and the catalog says 3.0, so confirm it.','Casper test. TEAS is not used.'],
+ classNote:'C or better in each class. Sciences and statistics must be from the last 7 years.',
+ classes:['BIOL 103 – Human Anatomy, 4 units','BIOL 104 – Human Physiology, 4 units','BIOL 211 – Allied Health Microbiology, 4 units','One general or organic chemistry class with lab, 4 units','Statistics (GE Area 2), 3 units','GE Area 1A – English Composition, 3 units','GE Area 1B – Critical Thinking, 3 units','GE Area 1C – Oral Communication, 3 units'],
+ also:['CHLD 252 – Child Development, 3 units','PSYC 101 – Principles of Psychology, 3 units','Basic Nutrition or Human Nutrition, 3 units','Human Cultural Diversity, Cultural Anthropology or Introduction to Sociology, 3 units'],
+ alsoNote:'Finish these before or during your first semester.',
+ submit:['University application','The supplemental nursing application']})
+bsn('Azusa Pacific University|Azusa',{
+ eligibility:['3.5 GPA or higher in high school or college','Math readiness, shown one of these ways: SAT math 540 or higher, ACT math 23 or higher, A− or better in precalculus, B or better in calculus, or a passing ALEKS score'],
+ classNote:'B or better in each class. This is the first-year path.',
+ classes:['One year of high school chemistry, or CHEM 101','One year of high school biology, or BIOL 101','Two years of high school algebra or geometry'],
+ also:['Writing 1: The Art and Craft of Writing','Anatomy with lab, 4 units','Chemistry with lab, 4 units','College algebra credit or waiver'],
+ alsoNote:'Finish these after you start, before the first nursing class. C or better in anatomy and chemistry.',
+ submit:['Undergraduate application, marked for the nursing BSN','All transcripts','Name and email of a professional recommender','One-page statement of your goals in nursing','Resume or activity list for the last three years'],
+ after:['$500 deposit by April 10','Physical exam from the last 12 months','TB test and vaccine records','Background check','American Heart Association BLS card']})
+bsn('CNI College|Santa Ana',{
+ eligibility:['TEAS version 7 score of 58% or higher, or HESI A2 score of 75% or higher, from the last three years','2.0 GPA or higher','Age 17 or older','High school diploma or GED','An interview and campus tour'],
+ classNote:'The part of the catalog we could read does not name prerequisite classes. Ask an advisor to confirm.',
+ classes:['No prerequisite classes listed'],
+ submit:['Student questionnaire','$75 applicant fee','Proof of high school completion'],
+ after:clinical})
+bsn('Pepperdine University|Malibu',{
+ eligibility:['No minimum GPA is listed','SAT and ACT are optional'],
+ classNote:'This is the first-year path. The page does not list high school classes.',
+ classes:['No class list on the application page'],
+ submit:['Common Application and $65 fee','Common App essay','Pepperdine essay of 300 to 500 words','Two nursing questions, up to 200 words each','High school transcript through 11th grade','Recommendation letter from a core-subject teacher or counselor'],
+ after:['Final high school transcript']})
+bsn('Saint Mary\'s College of California|Moraga',{
+ eligibility:['2.8 GPA or higher in the prerequisites','2.8 GPA or higher in the sciences','TEAS results. The page does not list a passing score.','An interview'],
+ classNote:'B− or better in anatomy, physiology and microbiology, from the last 7 years. C or better in writing and C− or better in the rest.',
+ classes:['BIOL 215 and 225 with labs, or BIOL 250 and 251 with labs – Anatomy and Physiology','BIOL 317 or BIOL 140, with lab – Microbiology','CHEM 105 or CHEM 110, with lab – Chemistry','MATH 104 or DATA 105 – Statistics','PSYCH 100 – Psychology','HS 331, KINES 361 or HS 121 – Nutrition','SOC 204 or another sociology class','WRIT 100 or WRIT 101 – Writing'],
+ also:['Collegiate Seminar','Theological Understanding','Writing as Research','Arts or Humanities with practice, 4 units','Global Issues and Perspectives, 4 units','Language, level 2','One January Term class'],
+ alsoNote:'These are the college’s core classes. Finish them before nursing starts.',
+ submit:['NursingCAS application','Unofficial transcripts','Two recommendation letters','Resume','TEAS results'],
+ after:['Health and safety records','Background check']})
+bsn('Samuel Merritt University|Oakland',{
+ eligibility:['60 or more transferable semester units','At least one term of 9 or more units in the last two years','3.0 GPA or higher is recommended, in all prerequisites and in the four sciences','HESI A2 score of 75% or higher in each subject, or TEAS score of 65% or higher in each subject, is recommended'],
+ classNote:'C or better in each class. The page gives subjects, not class numbers.',
+ classes:['Human Anatomy with lab, 4 units','Human Physiology with lab, 4 units','Chemistry with lab, 4 units','Microbiology with lab, 4 units','English Composition (English 1A), 3 units','English Literature or Critical Thinking (English 1B or 1C), 3 units','Communication or Speech, 3 units','Sociology or Cultural Anthropology, 3 units','General Psychology, 3 units','Lifespan Developmental Psychology, 3 units','Nutrition, 3 units','Statistics, 3 units','Fine Arts Theory, 3 units','Philosophy, Ethics or Bioethics, 3 units','U.S. History, 3 units','Diversity class, 3 units','Humanities class, 3 units'],
+ submit:['NursingCAS application and $60 fee','Short answers','Official transcripts, sent to NursingCAS','HESI A2 or TEAS scores'],
+ after:['$350 deposit','Background check and drug screen','American Heart Association BLS card','Health forms']})
+bsn(['Stanbridge University|Irvine','Stanbridge University|Los Angeles','Stanbridge University|Riverside'],{
+ eligibility:['One of these tests: Next Generation ACCUPLACER, with 250 or higher in reading and 237 or higher in sentence skills, arithmetic and algebra, or TEAS version 6 with 70% or higher','ATI Critical Thinking score of 68% or higher','High school diploma or equivalent, or a college degree','An interview'],
+ classNote:'B or better in transferred sciences, from the last five years. The policy page does not name the classes.',
+ classes:['No class names or numbers listed'],
+ submit:['The online application','Official transcripts from every high school and college','Background check','Transfer of Credit Request form, if you have college credit']})
+bsn(['Fremont','Concord','Bakersfield','Sacramento','San Jose','Fresno'].map(c=>'Unitek College|'+c),{
+ eligibility:['Age 17 or older','High school diploma or GED','Social Security number or federal tax ID','An entrance exam and interview. The page does not list a passing score.'],
+ classNote:'You take general education at the school. Earlier college classes may transfer.',
+ classes:['No prerequisite classes listed'],
+ submit:['The application','Proof of high school completion','Valid ID. Military IDs are not accepted.'],
+ after:['Enrollment agreement']})
+bsn('University of California, Irvine|Irvine',{
+ eligibility:['These rules are for transfer students','3.0 GPA or higher in transferable classes','No TEAS or HESI needed'],
+ classNote:'B or better in each class.',
+ classes:['CHEM 1A, 1B and 1C – one year of General Chemistry','BIO SCI 93 – Biology','BIO SCI 97 – Genetics','PHRMSCI 120 and 120L – Human Physiology with lab','BIO SCI M115 – Microbiology with lab','BIO SCI D170 – Human Anatomy with lab','PHILOS 4 or PHILOS 5 – Philosophy','COGS 7A or PSY 9 – Psychology','PUBHLTH 1 – Public Health','SOCIOL 1 – Sociology','STATS 7 or STATS 8 – Statistics'],
+ also:['NUR SCI 116 – Lifespan Developmental Psychology','NUR SCI 50'],
+ alsoNote:'Recommended, not required.',
+ submit:['University of California application']})
+bsn('University of California, Los Angeles|Los Angeles',{
+ eligibility:['These rules are for transfer students','3.5 GPA or higher in all transferable classes','60 to 70 semester units, or 90 to 105 quarter units','Full IGETC or Cal-GETC certification, for California community college students','The American History and Institutions requirement'],
+ classNote:'C or better in each class. The page gives subjects, not class numbers.',
+ classes:['General Biology for majors, one year','General Chemistry for majors, one year','Organic Chemistry for majors, one semester','Human Anatomy with lab','Human Physiology with lab'],
+ submit:['University of California application','Nursing supplemental application','Statement of purpose, as a PDF','Resume, as a PDF','Two recommendation forms']})
+bsn('University of San Francisco|San Francisco',{
+ eligibility:['No minimum GPA is listed. The fall 2026 class averaged 4.12.','Test scores are not required','High school chemistry finished before you apply'],
+ classNote:'These are high school classes, for first-year students. You cannot switch into nursing later.',
+ classes:['English, 4 years','Math, 3 years','Social science, 3 years','Lab science, 2 years: chemistry, plus biology or physics','Foreign language, 2 years'],
+ submit:['Common App. There is no separate nursing application.','Transcripts'],
+ after:['Reply and deposit by May 1, or March 1 for early decision']})
+bsn('Vanguard University|Costa Mesa',{
+ eligibility:['A proctored writing session','Ask the nursing department for the minimum GPA. The catalog page does not list it.'],
+ classNote:'These are the classes students take before the nursing classes. The page does not list a minimum grade.',
+ classes:['BIOL-204C and 204CL – Human Anatomy with lab, 4 units','BIOL-304 and 304L – Human Physiology with lab, 4 units','BIOL-209 and 209L – Principles of Microbiology with lab, 4 units','BIOL-100C and 100CL – Fundamentals of Biology with lab, 4 units','CHEM-210C and 210CL – Integrated Chemistry with lab, 5 units','PSYC-103C – Introduction to Psychology, 3 units','MATH-270C – Health Professions Statistical Methods, 3 units'],
+ submit:['Vanguard application','Nursing application']})
+bsn(['North Hollywood','Los Angeles','Anaheim (Orange County)','Ontario (Inland Empire)'].map(c=>'West Coast University|'+c),{
+ eligibility:['One of these from the last three years: HESI 76 or higher, TEAS 52 or higher, SAT 835 or higher, or ACT 16 or higher','High school completion or equivalent','An interview'],
+ classNote:'You take these at the school as part of the degree. Transfers need a C or better, with sciences from the last five years.',
+ classes:['ANAT 260 – Human Anatomy, 4 units','PHYS 261 – Human Physiology, 4 units','CHEM 280 – Chemistry, 4 units','MICR 290 – General Microbiology, 4 units','ENGL 140 and ENGL 240 – Written Communication I and II, 6 units','SPCH 142 – Oral Communication, 3 units','PHIL 341 – Critical Reasoning, 3 units','MATH 108 – College Mathematics I, 3 units','MATH 211 – Statistics, 3 units','PSYC 160 – Psychology, 3 units','PSYC 290 – Life Span Psychology, 3 units'],
+ submit:['The online application','Proof of high school graduation','Official transcripts, for transfer credit'],
+ after:[...clinical,'American Heart Association BLS card','Health insurance']})
+bsn('Westcliff University|Corona',{
+ eligibility:['2.75 GPA or higher','TEAS composite score of 58 or higher','High school diploma or GED'],
+ classNote:'You do not need college classes to apply. You take general education at the school.',
+ classes:['No prerequisite classes needed'],
+ submit:['The application','TEAS score'],
+ after:['Background check','CPR card','Vaccine records','Health insurance']})
+bsn('Westmont College|Santa Barbara',{
+ eligibility:['A bachelor’s degree in another field','TEAS score at or above the national average for the test'],
+ classNote:'Anatomy, physiology and microbiology must be from the last 7 years. The page gives subjects, not class numbers, and no minimum grade.',
+ classes:['Anatomy with lab','Physiology with lab','Microbiology with lab','Any chemistry with lab','English Composition','Public Speaking','General Psychology','Introduction to Statistics','Thinking Historically','Working Artistically or Reading Imaginative Literature'],
+ submit:['NursingCAS application','Official transcripts','Official TEAS score','Two recommendations from an employer, teacher or mentor','Personal statement'],
+ after:clinical})
+// Master's entry programs
+const msn=(name,lists)=>need([].concat(name).map(n=>'CA|MSN|'+n),lists)
+const degree='A bachelor’s degree in another field'
+msn('Azusa Pacific University|Azusa',{
+ eligibility:[degree,'3.0 GPA or higher on that degree. A lower GPA may get provisional admission.'],
+ classNote:'The page gives subjects, not class numbers, and no minimum grade for each class.',
+ classes:['Human Anatomy with lab, 4 units, and Human Physiology with lab, 4 units, or an 8-unit combined series from one college','Organic Chemistry with lab, 3 units','Biochemistry, 1 unit','Microbiology with lab, 4 units','Public Speaking, 3 units','Written Communication, 3 units','General Psychology, 3 units','Human Growth and Development, 3 units','Statistics, 3 units','Research Methods, 3 units'],
+ submit:['Graduate application and $45 fee','Official transcripts from every college','Two recommendations','Resume','Personal statement of 2 to 3 pages'],
+ after:['$500 deposit within a week','CPR card','Malpractice insurance','TB test and vaccine records','Background check']})
+msn('California Baptist University|Riverside',{
+ eligibility:[degree,'3.0 GPA or higher overall, or in your last 60 semester units','2.8 GPA or higher in the four sciences','TEAS score of 64% or higher'],
+ classNote:'C or better in each class. The class list we found is from 2021, so check it against the current self-evaluation form.',
+ classes:['BIO 153 – Anatomy and Physiology I with lab, 4 units','BIO 163 – Anatomy and Physiology II with lab, 4 units','BIO 205 – Human Microbiology with lab, 4 units','CHE 112 – Organic and Biochemistry for Health Sciences with lab, 4 units','PSY 346 – Abnormal Psychology','PSY 120 or PSY 320 – Lifespan Development','SOC 213 – Introduction to Sociology, or ANT 225 – Cultural Anthropology','MAT 144 – Introduction to Statistics, or MAT 115 – Intermediate Algebra','ENG 123 – Intermediate Composition','COM 113 – Oral Communications, or COM 308 – Interpersonal Communications'],
+ submit:['NursingCAS application, with EL MSN as the program','Official transcripts','Prerequisite self-evaluation','Resume','Personal statement of at least 1,000 words']})
+msn('Charles R. Drew University of Medicine and Science, Mervyn M. Dymally College of Nursing|Los Angeles',{
+ eligibility:[degree,'3.0 GPA or higher overall and in the sciences','TEAS score of 75% or higher overall and in every section, from the last year'],
+ classNote:'B or better in each class, from the last 7 years for spring or 5 years for fall. The page gives subjects, not class numbers.',
+ classes:['Human Anatomy with lab, 4 units','Human Physiology with lab, 4 units','Microbiology, 4 units','English, 3 units','Nutrition, 3 units','Sociology, 3 units','Statistics, 3 units','Psychology, 3 units','Speech or Communication, 3 units'],
+ submit:['NursingCAS application','Official transcripts from every college','Three recommendation letters','Personal statement of one to two pages','Resume','TEAS results'],
+ after:['Background check within a month','Fingerprints, at some clinical sites']})
+msn('Loma Linda University|Loma Linda',{
+ eligibility:[degree,'3.3 GPA or higher overall and in the prerequisites','TEAS and critical thinking tests. The passing scores are not listed.','An interview, by invitation'],
+ classNote:'C or better in each class. The fact sheet gives subjects, not class numbers.',
+ classes:['Anatomy and Physiology I with lab','Anatomy and Physiology II with lab','General, Organic or Biochemistry with lab','Medical Microbiology with lab','Public Speaking','English, the full sequence','General or Developmental Psychology','One more psychology or anthropology class','Introduction to Sociology or Cultural Anthropology','Nutrition','Undergraduate Statistics and Research'],
+ submit:['NursingCAS application','Loma Linda secondary application','Official transcripts, sent to NursingCAS','Three recommendations, two from instructors']})
+msn('Pepperdine University|Malibu',{
+ eligibility:['A bachelor’s degree','A minimum GPA on that degree. The page says both 3.0 and 3.3, so confirm it.','3.0 GPA or higher in the prerequisites'],
+ classNote:'C or better in each class. The page gives subjects, not class numbers.',
+ classes:['Human Anatomy with lab, 4 units','Human Physiology with lab, 4 units','Microbiology with lab, 4 units','Chemistry with lab, 4 units','Introduction to Psychology, 3 units','Introduction to Sociology, 3 units','English Composition, 3 units','Speech and Rhetoric, 4 units','Introductory Statistics for Healthcare Professionals, 3 units'],
+ submit:['NursingCAS application','Pepperdine application and $75 fee','Official transcripts from every college','American Heart Association BLS card','Program essay','University mission essay','Two recommendation letters, one from a teacher and one from a supervisor']})
+msn(['Samuel Merritt University|Oakland','Samuel Merritt University|Sacramento'],{
+ eligibility:['A bachelor’s degree','3.0 GPA or higher is recommended, in your last 60 semester units and in the four sciences','HESI A2 score of 75% or higher in each subject, or TEAS score of 65% or higher in each subject, is recommended'],
+ classNote:'C or better in each class. The page gives subjects, not class numbers.',
+ classes:['Human Anatomy with lab, 4 units','Human Physiology with lab, 4 units','Chemistry with lab, 4 units','Microbiology with lab, 4 units','English Composition, 3 units','English Literature or Critical Thinking, 3 units','Communication or Speech, 3 units','Sociology or Cultural Anthropology, 3 units','One more social science class, 3 units','Lifespan Developmental Psychology, 3 units','Nutrition, 3 units','Statistics, 3 units'],
+ submit:['NursingCAS application and $80 fee','Short answers','Official transcripts, sent to NursingCAS'],
+ after:['$350 deposit','Background check and drug screen','American Heart Association BLS card','Health forms']})
+msn('San Francisco State University|San Francisco',{
+ eligibility:['A bachelor’s degree','California residency','3.0 GPA or higher in your last 60 semester units','Health-related work or volunteer experience','No admission test is listed'],
+ classNote:'C or better in each class, from the last seven years.',
+ classes:['BIOL 220 – Human Anatomy with lab, 4 units','BIOL 212 and 213 – Human Physiology with lab, 4 units','CHEM 101 and 102 – Survey of Chemistry with lab, 4 units','BIOL 210 and 211 – General Microbiology with lab, 4 units','MATH 124 – Statistics, 3 units'],
+ submit:['Cal State Apply application','NursingCAS application','Personal statement','Official transcripts from every college','Three reference letters, one about your health-related work']})
+msn('University of California, Davis - Betty Irene Moore School of Nursing|Sacramento',{
+ eligibility:['A bachelor’s degree by June','3.0 GPA or higher on that degree','3.0 GPA or higher in the sciences','No GRE needed'],
+ classNote:'C or better in each class, finished before you apply. The page gives subjects and the smallest number of semester units.',
+ classes:['Human Anatomy with lab, 3 units','Human Physiology with lab, 3 units, or Anatomy and Physiology I and II with labs','Microbiology or Bacteriology with lab, 2 units','Chemistry with lab, 3 units','Statistics or Epidemiology, 3 units','Psychology, 2 units','Sociology or Cultural Anthropology, 2 units','Human Development Across the Lifespan, 2 units','Communication, both verbal and written, 6 units'],
+ submit:['NursingCAS application','Statement of purpose','Three recommendation letters','Transcripts','More essays and a UC Davis application, if you are invited'],
+ after:['Background check']})
+msn('University of California, Irvine|Irvine',{
+ eligibility:['A bachelor’s degree','3.0 GPA or higher on that degree','No nursing entrance test is listed'],
+ classNote:'C or better in each class. AP scores do not count. Anatomy, physiology and microbiology must be from the last 5 years. The page gives subjects, not class numbers.',
+ classes:['Statistics, 3 units','Introductory or Developmental Psychology, 3 units','Introductory Sociology or Cultural Anthropology, 3 units','Human Anatomy with lab, 3 units','Human Physiology with lab, 3 units','Microbiology with lab, 3 units','General Chemistry, or a combined general, organic and biochemistry class, 3 units'],
+ submit:['UC Irvine graduate application','Statement of purpose','Resume','Prerequisite Checklist','Transcripts from every college','Do not send recommendation letters. They are not read.']})
+msn('University of California, Los Angeles|Los Angeles',{
+ eligibility:['A bachelor’s degree','3.0 GPA or higher on that degree'],
+ classNote:'C or better in each class. Physiology, nutrition and lifespan psychology must be from the last five years. These are UCLA’s numbers, 4 quarter units each unless noted.',
+ classes:['Physiological Science 13 or Nursing 13 – Human Anatomy','Physiological Science 3 or Nursing 3 – Human Physiology','Microbiology 6 or 101 – Microbiology','Chemistry that covers inorganic, organic and biochemistry','COMHLT 130 or NURS 152B – Nutrition','Psychology 10 – Introduction to Psychology','Psychology 130 – Lifespan Psychology','Biostatistics 100A – Statistics','Epidemiology 100A or Nursing 50 – Epidemiology','Two college writing classes','One oral or group communication class'],
+ submit:['UCLA graduate application','Three recommendation letters','Proof you finished the prerequisites']})
+msn('University of San Diego-Hahn School of Nursing & Beyster Institute for Nursing Research|San Diego',{
+ eligibility:[degree,'3.0 GPA or higher in college classes'],
+ classNote:'The page says there are minimum grades but does not give them. It gives subjects, not class numbers.',
+ classes:['Anatomy with lab','Physiology with lab','Microbiology with lab','Psychology','Statistics'],
+ submit:['NursingCAS application','Two recommendation letters','Personal statement','Resume']})
+msn('University of San Francisco|San Francisco',{
+ eligibility:['A bachelor’s degree in any field','A GPA above 2.75 on that degree. 3.0 or higher is preferred.','No TEAS or GRE needed'],
+ classNote:'C or better in each class, finished by the deadline. The three sciences must be from the last five years. The page gives subjects, not class numbers.',
+ classes:['Human Anatomy with lab, 4 units','Human Physiology with lab, 4 units','Microbiology with lab, 4 units','More natural, behavioral or social science, to reach 16 units','One psychology class','Communication, 6 units, with one college composition class','One statistics class'],
+ submit:['NursingCAS application','Official transcripts from every college','Personal statement of up to 500 words','Two supplemental answers of up to 350 words each','Resume of 1 to 2 pages','Two signed recommendation letters on letterhead']})
+msn('University of the Pacific|Sacramento',{
+ eligibility:['A bachelor’s degree','3.0 GPA or higher overall','3.2 GPA or higher in your last 60 units','3.2 GPA or higher in the prerequisites','An interview with a one-hour writing test'],
+ classNote:'Finish them at least six weeks before classes start. The page gives subjects, not class numbers.',
+ classes:['Human Anatomy with lab, 4 units','Human Physiology with lab, 4 units','Microbiology or Bacteriology with lab, 4 units','Statistics or Epidemiology, 3 units','Nutrition, 3 units','Sociology or another social science, 3 units','English or Written Composition, 3 units','Public Speaking or Group Communication, 3 units','Psychology, 3 units. Lifespan is preferred.'],
+ submit:['NursingCAS application','Transcripts, sent to NursingCAS','Three recommendation letters','Statement of purpose','Personal history statement','Career goals','Resume'],
+ after:['A valid driver’s license']})
+msn('Westcliff University|Corona',{
+ eligibility:['A bachelor’s degree in any field, with a 2.75 GPA or higher','TEAS. The page does not list a passing score.'],
+ classNote:'B− or better in each class.',
+ classes:['SCI 211 – Chemistry with Lab','SCI 221 – Anatomy and Physiology I with Lab','SCI 223 – Anatomy and Physiology II with Lab','SCI 231 – Applied Microbiology with Lab','COM 206 – Speech, Debate, and Ethics','COM 207 – Critical Thinking and Research','SBS 210 – Psychology, Motivation and Decision Making','SBS 230 – Developmental Sociological Perspective','MTH 130 – Intro to Life Science Statistics'],
+ submit:['The application and $75 fee'],
+ after:['Background check','CPR card','Vaccine records','Health insurance']})
+msn('Western University of Health Sciences|Pomona',{
+ eligibility:['A bachelor’s degree','3.0 GPA or higher overall and in your last 60 semester units'],
+ classNote:'C or better in each class. C− does not count, and neither do AP or pass/no pass. The page gives subjects, not class numbers.',
+ classes:['Human Anatomy with lab, 4 units','Human Physiology with lab, 4 units','Microbiology with lab, 4 units','Statistics, 3 units','Psychology, 3 units','Nutrition, 3 units','Social Science, 3 units','Two communication classes, 6 units'],
+ submit:['The online application and $60 fee','Essay answers','Resume','Two reference forms from teachers or supervisors','Official transcripts from every college','Prerequisite Worksheet','Repeated Courses Worksheet, if you repeated a class']})
+msn('Westmont College|Santa Barbara',{
+ eligibility:['A bachelor’s degree','TEAS score at or above the national average for the test'],
+ classNote:'Anatomy, physiology and microbiology must be from the last 7 years. The page gives subjects, not class numbers, and no minimum grade.',
+ classes:['Anatomy with lab','Physiology with lab','Microbiology with lab','Any chemistry with lab','English Composition','Public Speaking','One behavioral science class, such as psychology','One social science class, such as sociology','Introduction to Statistics'],
+ submit:['NursingCAS application','Official transcripts','Official TEAS score','Two recommendations from an employer, teacher or mentor','Personal statement'],
+ after:clinical})
 })()
 const requirementSections=[['eligibility','What you need to apply'],['classes','Classes you need','classNote'],['also','Other classes','alsoNote'],['submit','What to send in'],['after','After you are accepted']]
 const requirementsFor=i=>requirementLists[[rows[i][0],rows[i][3],rows[i][1],rows[i][2]].join('|')]
