@@ -1,0 +1,88 @@
+const fs=require('fs'),assert=require('node:assert')
+const localStorage={getItem:k=>k=='compare'?'[4,6,51]':'[]'}
+eval(['data','articles','codes','match','sac','california','app'].map(n=>fs.readFileSync('dist/'+n+'.js','utf8')).join(';\n')+`;
+assert.equal(articles.length,10)
+assert.equal(Object.keys(states).length,50)
+for(let k in states){
+assert(fs.existsSync('dist'+stateLink(k)+'.html'))
+for(let type of ['',...Object.keys(types)]){
+params=new URLSearchParams({state:k,type})
+assert.equal((directory().match(/class="card"/g)||[]).length,rows.filter(r=>r[0]===k&&matches(r,type)).length)
+}
+}
+for(let i of [4,6,51])assert(comparison().includes(rows[i][6]))
+for(let i of ids){assert.equal(rows[i].length,9);new URL(rows[i][8]);assert(types[rows[i][3]])}
+for(const file of fs.readdirSync('dist',{recursive:true}).filter(f=>f.endsWith('.html'))){
+const contents=fs.readFileSync('dist/'+file,'utf8')
+for(let [,href] of contents.matchAll(/href="(\\/[^"]*)"/g)){
+let p=href.split('?')[0]
+assert(p=='/'||fs.existsSync('dist'+p+'.html')||fs.existsSync('dist'+p),p)
+}}
+console.log('Passed data, filters, comparison and link checks')`)
+eval(['data','articles','codes','match','sac','california','app'].map(n=>fs.readFileSync('dist/'+n+'.js','utf8')).join(';\n')+`
+assert.equal(codes.length,5234)
+assert.equal(new Set(codes.map(x=>x[0])).size,51)
+for(let [i,x] of Object.entries(info)){
+ for(let k in x.rules){assert(metrics[k]);assert(Number.isFinite(x.rules[k]))}
+ for(let k in x.courses){assert(subjects[k]);if(x.courses[k].grade)assert(grades.includes(x.courses[k].grade))}
+ for(let u of [x.source,x.extra,x.third,x.datesURL].filter(Boolean))assert(new URL(u).protocol.startsWith('http'))
+}
+assert.equal(findFits({}).length,0)
+assert(findFits({state:'CA',type:'BSN',teas:'95'}).some(r=>r.i===4))
+assert.equal(assess(4,{teas:'74'}).gap.length,1)
+assert.equal(assess(4,{teas:'75'}).pass.length,1)
+assert.equal(assess(10,{ap1:'C',ap1Date:'2018-01-01',target:'2027-01-01'}).gap.length,2)
+assert.equal(assess(10,{ap1:'C+',ap1Date:'2025-01-01',target:'2027-01-01'}).pass.length,2)
+assert.equal(assess(23,{overall:'3.5'}).points,1)
+assert.equal(rubricPoints(52,{ap1:5,ap2:5,microbiology:5,teas:100,reading:90,bio:90,prereq:4,deduct:0,military:true}),27)
+assert.equal(rubricPoints(52,{teas:85,reading:49,bio:80,prereq:4}),null)
+assert.equal(rubricPoints(79,{reading:100,vocab:100,grammar:100,math:100}),120)
+assert.equal(rubricPoints(79,{reading:69,vocab:100,grammar:100,math:100}),null)
+assert.equal(rubricPoints(112,{teas:90,credential:4}),94)
+assert.equal(rubricPoints(125,{credits:2,b0:1,b5:1}),5)
+let p={ap:'2',life:'1',teas:100,optional:10};for(let c of sacCourses(p))p[c.k]='A'
+assert.equal(sacCalc(p).points,84)
+assert.equal(sacCalc(p).issues.length,0)
+assert.equal(sacCalc({...p,teas:75}).tp,1)
+assert.equal(sacCalc({...p,teas:98.2}).tp,30)
+assert.equal(sacCalc({...p,a0:'B-'}).sci,3.75)
+assert.equal(sacCalc({...p,a0lab:'B+'}).sci,3.9375)
+assert.equal(sacCalc({...p,a0:'C',a0omit:true}).adjusted,4)
+assert.equal(sacCalc({...p,a0omit:true,a1omit:true,c0omit:true}).issues.length,1)
+assert.equal(sacCalc({...p,a0repeat:true,a1repeat:true}).issues.length,1)
+assert.equal(sacCalc({...p,ap:'3',a2:'A',life:'3',c10:'A',c11:'A'}).points,84)
+assert.equal(sacCalc({...p,c9:'',c8:'',c7:'',c6:''}).max,0)
+console.log('Profile, evidence, science dates, grade weights, bonuses and five scoring worksheets passed')
+`)
+eval(['data','articles','codes','match','sac','california','app'].map(n=>fs.readFileSync('dist/'+n+'.js','utf8')).join(';\n')+`
+let caIds=ids.filter(i=>rows[i][0]==='CA')
+assert.equal(caIds.length,359)
+assert.equal(new Set(caIds.map(i=>info[i].ca)).size,359)
+assert.equal(new Set(caIds.map(i=>rows[i].slice(1,4).join('|'))).size,359)
+for(let i of caIds){
+ assert(cards([i]).includes(escapeText(info[i].source)))
+ assert(!/["<>]/.test(info[i].source))
+}
+for(let r of caRubrics){
+ assert(caIds.some(i=>info[i].ca===r.key&&caLink(i)))
+ new URL(r.url)
+ let top=r.fields.map(([name,f])=>Array.isArray(f)?Math.max(...f.map(x=>x[0])):f)
+ assert.equal(caScore(r,top).points,r.max,r.key)
+ assert.equal(caScore(r,[]).missing,r.fields.length)
+ if(r.fields.length)assert(caScore(r,[9999]).error)
+ params=new URLSearchParams({program:r.key})
+ const main={},form={querySelectorAll:()=>[]},output={}
+ globalThis.document={querySelector:()=>main,getElementById:k=>k==='ca-form'?form:output}
+ initCalifornia()
+ assert(main.innerHTML.includes(r.url))
+ assert(output.textContent)
+ delete globalThis.document
+}
+assert.equal(caScore(caLookup.get('b51'),[,,,,,,]).points,0)
+assert(caMerit('3.0','61.3','0').includes('meets chart'))
+assert(caMerit('3.0','61.2','0').includes('below chart'))
+assert(caMerit('3.0','90','5').includes('limit'))
+assert(caMerit('3.05','90','2').includes('No exact row'))
+assert.equal(caIds.filter(i=>calcLink(i)).length,28)
+console.log('California sources, unique profiles, worksheet pages, maxima, invalid entries and merit thresholds passed')
+`)
