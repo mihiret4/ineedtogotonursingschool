@@ -4190,7 +4190,6 @@ function sourceTitle(i){
  if(x.listing==='school')return 'Official school page'
  if(x.listing==='board')return 'State board record'
  if(x.ca==='v43')return 'Archived catalog at California BPPE'
- if(x.ca==='b65')return 'School department · rules unverified'
  if(x.limited)return 'School source · limited details'
  return 'School requirements'
 }

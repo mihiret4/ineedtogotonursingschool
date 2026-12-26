@@ -2490,11 +2490,11 @@ const rows=[
   "Ohlone College",
   "Newark",
   "ADN",
-  "Confirm with admissions",
-  "Confirm with admissions",
-  "Check the program checklist.",
-  "The California BRN links to this nursing department. The school admissions page could not be retrieved. Requirements unverified.",
-  "https://www.ohlone.edu/nursing"
+  "2.5 across anatomy, physiology, microbiology and English",
+  "ATI TEAS 7 \u00b7 62%. Only your first score of 62% or higher counts. Remote exams are accepted.",
+  "Anatomy and physiology (two courses), microbiology, public speaking or interpersonal communication, English composition, nutrition, statistics and human development. Online science labs are not accepted.",
+  "You must attend a pre-nursing application workshop, because the application packet is only given out there. Proof of COVID-19 vaccination and a booster is required. Applicants who failed a course in an earlier RN program are not accepted.",
+  "https://www.ohlone.edu/nursing/how-to-apply"
  ],
  [
   "CA",
@@ -6184,6 +6184,17 @@ const rows=[
   "A non-nursing bachelor\u2019s degree. Anatomy, physiology and microbiology with labs, psychology, statistics and communication.",
   "The university has paused applications to Orange County until further notice. San Francisco is still open.",
   "https://www.usfca.edu/nursing/programs/graduate/masters-nursing/admission/clinical-nurse-leader-meo-msn"
+ ],
+ [
+  "CA",
+  "Ohlone College",
+  "Newark",
+  "Bridge",
+  "2.5 across anatomy, physiology, microbiology and English",
+  "ATI TEAS 7 \u00b7 62%. Also pass Kaplan tests in nursing fundamentals, medical-surgical nursing, obstetrics and pediatrics.",
+  "A valid California LVN license, one year of LVN work, all of the college\u2019s regular RN prerequisites, and an LVN to RN bridge course with skills check-off and physical assessment.",
+  "LVNs may enter the third semester if there is space. A 30-unit option needs only basic anatomy and physiology and microbiology, but it gives no degree. An RN license earned that way is valid only in California and can limit jobs and BSN transfer.",
+  "https://www.ohlone.edu/nursing/advanced-placement/lvn"
  ]
 ];
 const info={
@@ -9429,10 +9440,40 @@ const info={
   "ca": "b64"
  },
  "226": {
-  "source": "https://www.ohlone.edu/nursing",
+  "source": "https://www.ohlone.edu/nursing/how-to-apply",
   "ca": "b65",
-  "limited": true,
-  "recheck": true
+  "extra": "https://www.ohlone.edu/nursing/advanced-placement",
+  "grade": "C or better in every prerequisite. C- is not accepted.",
+  "age": "Anatomy, physiology and microbiology within seven years.",
+  "progress": "No courses in progress are accepted.",
+  "deadline": "January 15 to February 15 each year, for the following fall and spring.",
+  "ranking": "A multi-criteria score covers degrees and certificates, healthcare work or volunteering, GPA, life experience, languages and TEAS. The highest scores are offered seats. The point values are in the application packet.",
+  "rules": {
+   "prereq": 2.5,
+   "teas": 62
+  },
+  "courses": {
+   "ap1": {
+    "grade": "C",
+    "years": 7
+   },
+   "ap2": {
+    "grade": "C",
+    "years": 7
+   },
+   "anatomy": {
+    "grade": "C",
+    "years": 7
+   },
+   "physiology": {
+    "grade": "C",
+    "years": 7
+   },
+   "microbiology": {
+    "grade": "C",
+    "years": 7
+   }
+  }
  },
  "227": {
   "progress": "Show satisfactory grades for all six completed prerequisite courses.",
@@ -13031,5 +13072,40 @@ const info={
   "grade": "C or better.",
   "age": "Anatomy, physiology and microbiology within five years.",
   "paused": true
+ },
+ "566": {
+  "source": "https://www.ohlone.edu/nursing/advanced-placement/lvn",
+  "ca": "n64",
+  "extra": "https://www.ohlone.edu/nursing/how-to-apply",
+  "grade": "C or better in every prerequisite and in the bridge course.",
+  "age": "Anatomy, physiology and microbiology within seven years.",
+  "deadline": "Return the advanced standing application at least 12 weeks before the semester starts. Email the program director first to get it.",
+  "ranking": "Seats depend on space, and returning Ohlone nursing students go first. The college suggests also applying as a regular RN student.",
+  "rules": {
+   "prereq": 2.5,
+   "teas": 62
+  },
+  "courses": {
+   "ap1": {
+    "grade": "C",
+    "years": 7
+   },
+   "ap2": {
+    "grade": "C",
+    "years": 7
+   },
+   "anatomy": {
+    "grade": "C",
+    "years": 7
+   },
+   "physiology": {
+    "grade": "C",
+    "years": 7
+   },
+   "microbiology": {
+    "grade": "C",
+    "years": 7
+   }
+  }
  }
 }
