@@ -15,6 +15,21 @@ params=new URLSearchParams({state:k,type})
 assert.equal((directory().match(/class="card"/g)||[]).length,rows.filter((r,i)=>r[0]===k&&matches(r,type)&&!info[i]?.closed).length)
 }
 }
+const cardCount=()=>(directory().match(/class="card"/g)||[]).length
+const inStates=(...k)=>ids.filter(i=>k.includes(rows[i][0]))
+params=new URLSearchParams('state=OR&state=WA')
+assert.equal(cardCount(),inStates('OR','WA').length)
+assert(directory().includes('Nursing schools in Oregon and Washington'))
+assert.equal((directory().match(/name="state" value="\\w+" checked/g)||[]).length,2)
+params=new URLSearchParams('state=OR&state=WA&type=LVN')
+assert.equal(cardCount(),inStates('OR','WA').filter(i=>rows[i][3]==='LVN').length)
+params=new URLSearchParams('state=&type=')
+assert.equal(cardCount(),ids.length)
+limit=60
+params=new URLSearchParams('state=CA&state=OR')
+assert(directory().includes('Show more in California'))
+assert(cards(inStates('OR').slice(0,30)).split('<h3>').slice(1).every(c=>directory().includes(c.split('</h3>')[0])))
+limit=Infinity
 for(let i of [4,6,51])assert(comparison().includes(prerequisites(i)))
 for(let i of ids){assert.equal(rows[i].length,9);new URL(rows[i][8]);assert(types[rows[i][3]])}
 for(const file of fs.readdirSync('dist',{recursive:true}).filter(f=>f.endsWith('.html'))){
