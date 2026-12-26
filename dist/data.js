@@ -4581,7 +4581,7 @@ const rows=[
   "Joshua Tree",
   "Bridge",
   "2.5 cumulative",
-  "Confirm with admissions",
+  "HESI Admission Assessment \u00b7 75% or higher in each scored section.",
   "Pass NCLEX-PN and document LVN licensure. B or better in each prerequisite. All college attempts count.",
   "Confirm requirements for your campus and intake before applying.",
   "https://www.cmccd.edu/wp-content/uploads/2024/07/RN-AP-ADMISSION-POLICY-VER-06.2024-FINAL.pdf#page=3"
@@ -4657,7 +4657,7 @@ const rows=[
   "Hartnell College",
   "Salinas",
   "Bridge",
-  "Confirm with admissions",
+  "2.5 science",
   "Confirm with admissions",
   "Use the LVN-specific multicriteria worksheet. Required science coursework must reach C or higher.",
   "Confirm requirements for your campus and intake before applying.",
@@ -4746,7 +4746,7 @@ const rows=[
   "Modesto",
   "Bridge",
   "Confirm with admissions",
-  "Confirm with admissions",
+  "ATI TEAS \u00b7 62% or higher. Two attempts, higher score counts.",
   "Active unrestricted LVN or LPT license. Current IV certification for LVNs. Historical page, check the next filing period.",
   "Confirm requirements for your campus and intake before applying.",
   "https://mjc.edu/hp/advanced_placement_pathway.html"
@@ -4790,7 +4790,7 @@ const rows=[
   "Menifee",
   "Bridge",
   "2.5 prerequisite GPA",
-  "Confirm with admissions",
+  "ATI TEAS \u00b7 62% or higher, from the college\u2019s RN brochure.",
   "Active unrestricted California LVN license and a copy from BreEZe. Prerequisites require C or better.",
   "Confirm requirements for your campus and intake before applying.",
   "https://msjc.edu/nursingandalliedhealth/adn/LVN-to-RN.html"
@@ -4834,7 +4834,7 @@ const rows=[
   "Pasadena",
   "Bridge",
   "2.5 across required courses",
-  "Confirm with admissions",
+  "TEAS 7 \u00b7 62 or higher.",
   "Finish English C1000, anatomy, physiology, chemistry with lab and microbiology before application.",
   "Confirm requirements for your campus and intake before applying.",
   "https://www.pasadena.edu/academics/divisions/health-sciences/nursing-programs/career-ladder/admissions.php"
@@ -4965,7 +4965,7 @@ const rows=[
   "Southwestern College",
   "San Diego",
   "Bridge",
-  "Confirm with admissions",
+  "2.5 science",
   "TEAS 62%",
   "Current California LVN license. Recent year of LVN practice preferred. Science labs must be instructor-led on campus.",
   "Confirm requirements for your campus and intake before applying.",

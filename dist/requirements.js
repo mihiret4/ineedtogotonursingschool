@@ -548,6 +548,273 @@ for(const city of ['Ontario','Rancho Mirage'])need('CA|ADN|Carrington College (f
  eligibility:['ATI TEAS combined score of 58% or higher','An associate degree nursing information session'],
  classNote:'Confirm with an advisor before you enroll.',
  classes:['No prerequisite classes listed']})
+// LVN to RN programs. rn() reuses the classes from the same college's RN list when both programs ask for them.
+const rn=name=>requirementLists['CA|ADN|'+name].classes,sciences=(name,...at)=>at.map(j=>rn(name)[j])
+need('CA|Bridge|MiraCosta College|Oceanside',{
+ eligibility:['Active California LVN license in good standing','ATI TEAS score of 62% or higher','2.5 GPA or higher in anatomy, physiology and microbiology together'],
+ classNote:'C or better in each class. Sciences must be at least 4 units each with a lab. Classes do not expire. Finish all three sciences before you apply.',
+ classes:[...sciences('MiraCosta College|Oceanside',0,1,2,3),'NURS 201 – nursing pharmacology, or an equivalent'],
+ submit:['Official transcripts, two weeks before the deadline']})
+need('CA|Bridge|College of the Siskiyous|Yreka',{
+ eligibility:['Active LVN license that stays current through the program','ATI TEAS version 7 score of 62% or higher. You may retake it twice, with 30 days of study between tries.','2.5 GPA or higher in all college classes','2.5 GPA or higher in the science classes'],
+ classNote:'C or better in each science class. You may repeat one science class once.',
+ classes:['BIO 2700 – Human Anatomy with lab, 4 units','BIO 2800 – Human Physiology with lab, 5 units','BIO 2600 – Microbiology with lab, 4.5 units','ENGL C1000 – Academic Reading and Writing, 4 units'],
+ also:['SOC 1001 or SOC 1002 – Sociology, 3 units','PSYC C1000 – Introduction to Psychology, 3 units','COMM C1000, COMS 1200 or COMS 1300 – Oral Communication, 3 units','One math class from GE Area 2, 3 units','ETHN 1001, ETHN 1004 or PSY 1004 – Ethnic Studies, 3 units','One arts and humanities class from GE Area 3, 3 units'],
+ alsoNote:'General education for the degree.',
+ submit:['LVN to RN application packet','Official transcripts','Self-evaluation form','Personal data form','Clinical practice application','Signed drug screen policy'],
+ after:['Role Transition class','Vaccine records','Background check']})
+need('CA|Bridge|Gavilan College|Gilroy',{
+ eligibility:['High school diploma or equivalent, or a college degree','2.5 GPA or higher in all college classes','A meeting with a nursing counselor: 408-852-2895. Ask about the LVN steps, because the page covers only the regular RN program.'],
+ classNote:'C or better in each class. C− does not count. Online science labs count only from spring 2020 through fall 2022.',
+ classes:['BIO 7 – Human Anatomy, 4 units','BIO 8 – Microbiology, 5 units','BIO 9 – Human Physiology, 5 units','AH 11 – Nutrition, 3 units','AH 3 – Personal Life Cycle, 3 units','ENGL C1000 – Composition, 4 units','COMM C1000 – Introduction to Public Speaking, 3 units','SOC 1A – Introduction to Sociology, 3 units','PSYC C1000 – Introduction to Psychology, 3 units','STAT C1000 – Introduction to Statistics, 4 units']})
+need('CA|Bridge|Mission College|Santa Clara',{
+ eligibility:['Current California LVN license in good standing','ATI TEAS version 7 score of 62% or higher on your first attempt','2.5 GPA or higher in all college classes, including vocational nursing','2.5 GPA or higher in the science classes','70% or higher on the state Chancellor’s formula, which the college works out from your grades'],
+ classNote:'C or better in each class. Classes in progress do not count.',
+ classes:['BIO 047 – Human Anatomy, 5 units','BIO 048 – Human Physiology, 5 units','BIO 004 – Microbiology, 5 units','ENG 001A – English Composition, 3 units','COM 001 – Public Speaking','STAT C1000 – Introduction to Statistics','PSY 001 – General Psychology, or PSY 012 – Human Growth and Development'],
+ after:['Background check and Live Scan fingerprints','Health clearance, vaccine records and drug screen','Driver’s license, car insurance and registration']})
+need('CA|Bridge|Antelope Valley College|Lancaster',{
+ eligibility:['LVN license','ATI TEAS, taken before you apply. The page does not give a minimum score.','An educational plan from a counselor'],
+ classNote:'C or better in each class, with grades posted before you apply.',
+ classes:['BIOL 201 – General Human Anatomy, 4 units','BIOL 202 – General Human Physiology, 4 units','BIOL 204 – General Microbiology, 5 units','ENGL C1000 – Academic Reading and Writing, 4 units','STAT C1000 – Introduction to Statistics, 4 units'],
+ also:['NS 200A – Nursing Transition, 3 units'],
+ alsoNote:'You take this in the summer, once you are accepted.',
+ submit:['The online application','Official electronic transcripts from every college, sent to healthsciences@avc.edu','Your vocational nursing transcript and course descriptions, showing maternity and pediatric content']})
+need('CA|Bridge|Cerritos College|Norwalk',{
+ eligibility:['Active California LVN license','One year of recent direct patient care as an LVN in acute care or skilled nursing','ATI TEAS version 7 score of 62% or higher, or HESI score of 70% or higher with the science section','2.5 GPA or higher in the prerequisite classes','2.5 GPA or higher overall'],
+ classNote:'You may repeat only one of these because of a failing grade. Science classes from the last six years are recommended.',
+ classes:['A&P 150 – Anatomy and Physiology','A&P 151 – Anatomy and Physiology','MICR 200 – Microbiology','ENGL 100 – English composition'],
+ also:['Nursing 26, Nursing 215 and Nursing 251'],
+ alsoNote:'These are the bridge classes. Take them at Cerritos.',
+ submit:['Option C/D application','LVN Work Verification Form','Proof of your LVN license']})
+need('CA|Bridge|Chaffey College|Rancho Cucamonga',{
+ eligibility:['Current California LVN license, valid through the whole program','ATI TEAS score of 62% or higher','2.80 GPA or higher in the science classes','3.00 GPA or higher in the general education classes','An ADN information session and an application workshop','An educational plan from a Chaffey counselor'],
+ classNote:'These are the same classes as the regular RN program. The LVN page says there is no time limit or repeat limit.',
+ classes:rn('Chaffey College|Rancho Cucamonga'),
+ also:['NURADN 3 and 3L – Transition in Nursing'],
+ alsoNote:'The bridge class for LVNs.',
+ submit:['Multi-Criteria Evaluation Request Form']})
+need('CA|Bridge|Citrus College|Glendora',{
+ eligibility:['Current California LVN license, from a state-approved program','Direct patient care in the last 5 years','2.5 GPA or higher in anatomy, physiology and microbiology together','2.5 GPA or higher in all college classes','ATI TEAS total score of 62% or higher. You do not need it to apply, only before you enroll.'],
+ classNote:'C or better in each class. Sciences must be from the last 5 years. You may repeat one science class.',
+ classes:['BIOL 200 – Human Anatomy','BIOL 201 – Human Physiology','BIOL 220 – Microbiology','ENGL C1000 – Academic Reading and Writing, or ENGL C1000H or C1000E','Vocational nursing classes that covered pediatrics, maternity and medical-surgical nursing'],
+ submit:['Official transcripts from every college','Copy of your LVN license','LVN program transcript showing maternity and pediatric classes','Employer letter on letterhead with your job title, dates, duties and total hours. A resume does not count.']})
+need('CA|Bridge|College of Marin|Kentfield',{
+ eligibility:['California LVN license','ATI TEAS version 7 score of 62% or higher','HESI Nursing Fundamentals exam: 75% or higher, or proficiency level 2','Drug dosage calculation exam: 75% or higher','A meeting with the program director'],
+ classNote:'These are the RN program’s classes. C or better in each before you apply.',
+ classes:rn('College of Marin|Kentfield'),
+ submit:['The online nursing application','Eligibility documents, sent to Admissions and Records']})
+need('CA|Bridge|College of the Canyons|Santa Clarita',{
+ eligibility:['ATI TEAS version 7. Only your first attempt counts.','The LVN page keeps its other rules in a checklist (PDF). Read it before you apply.'],
+ classNote:'These are the regular RN program’s classes. The LVN page does not list its own, so confirm them.',
+ classes:rn('College of the Canyons|Santa Clarita'),
+ also:['Nursing 109'],
+ alsoNote:'The LVN transition class, taken your first term.'})
+need('CA|Bridge|College of the Redwoods|Eureka',{
+ eligibility:['Valid California LVN license','ATI TEAS version 7 score of 62% or higher','2.5 GPA or higher in the science classes','2.5 GPA or higher overall','One year of work as an LVN is strongly recommended'],
+ classNote:'C or better in each class. C− does not count. Classes in progress do not count. GPAs are not rounded.',
+ classes:['BIOL 2 – Microbiology with lab','BIOL 6 – Human Anatomy with lab','BIOL 7 – Human Physiology with lab','ENGL C1000 – College Composition (was ENG 1A)','HO 15 – Nutrition'],
+ submit:['The online application, which goes live each September']})
+need('CA|Bridge|College of the Sequoias|Visalia',{
+ eligibility:['Current California LVN license','ATI TEAS score of 62% or higher within your first two attempts, at least 45 days apart','2.5 GPA or higher in college classes','2.5 GPA or higher in the biology classes together'],
+ classNote:'C or better in each class. You may repeat each biology class once, and a withdrawal counts as a repeat.',
+ classes:rn('College of the Sequoias|Visalia'),
+ submit:['LVN to RN application, with your choice of option I, II or III','Two sealed official transcripts from every college or program','Unofficial College of the Sequoias transcript','TEAS Individual Performance Profile','TEAS Transfer Receipt, if you tested somewhere else'],
+ after:['LVN Transition class or the college’s transition study module','American Heart Association Healthcare Provider CPR card','Vaccine records, TB test and physical exam','California driver’s license, car insurance and a car','Background check and drug screen']})
+need('CA|Bridge|Contra Costa College|San Pablo',{
+ eligibility:['Current LVN or LPN license','3.0 GPA or higher in each science and nursing class','3.0 GPA or higher across the other classes','Drug Dosage Calculation exam'],
+ classNote:'B or better in each of the first five classes. C or better in the rest.',
+ classes:rn('Contra Costa College|San Pablo'),
+ submit:['Nursing application','Contra Costa College application, if you are not a student there yet','Official transcripts from other colleges','Copy of your LVN or LPN license','Letter to the admissions committee about your work, licenses and certifications']})
+need('CA|Bridge|Copper Mountain College|Joshua Tree',{
+ eligibility:['Current, unrestricted California LVN license and a passing NCLEX-PN result','HESI Admission Assessment score of 75% or higher in each scored section: reading, vocabulary, grammar, math, and anatomy and physiology','2.5 GPA or higher in all college classes. Every attempt counts.','70 or higher on the state Chancellor’s formula'],
+ classNote:'B or better in each class, from the last 9 years. This is from the 2024 LVN policy, so confirm it is current.',
+ classes:['BI 022 – Human Anatomy with lab, 4 units','BI 023 – Human Physiology with lab, 4 units','BI 015 – Microbiology with lab, 4 or 5 units','ENG 003A – College Composition, 3 units','PSY 003 – Developmental Psychology, Lifespan, 3 units','MATH 040 – Intermediate Algebra, 4 units'],
+ also:['PSY 001 – General Psychology, 3 units','SOC 001 – Introduction to Sociology, or ANTH 002 – Cultural Anthropology, 3 units','One approved speech class, 3 units','One social science class, 3 units','One humanities class, 3 units','RDG 051, 3 units'],
+ alsoNote:'C or better. Finish these by the end of the term when you apply.',
+ submit:['Advanced placement application form','Sealed official transcripts from every college and program','Proof of high school graduation','Reason-for-exit form, if you left another program']})
+need('CA|Bridge|De Anza College|Cupertino',{
+ eligibility:['Current California LVN license','IV certification','HESI Admission Assessment, taken by the last day of the application period. The pages we read do not give the passing score.'],
+ classNote:'C or better in each class. Biology classes must be from the last 7 years. You do not need NURS 50.',
+ classes:[...sciences('De Anza College|Cupertino',0,1,2,4,5,6,7),'SOC 1 – Introduction to Sociology, or ANTH 2 – Cultural Anthropology'],
+ submit:['The nursing program application','Official transcripts from other colleges','HESI score']})
+need('CA|Bridge|East Los Angeles College|Monterey Park',{
+ eligibility:['Current California LVN license','Only the 30-unit option is offered right now. It leads to an RN license but not a degree, and other states may not accept it.'],
+ classNote:'C or better in each class. These are for the 30-unit option.',
+ classes:['PHYSIOL 001 – Introduction to Human Physiology with lab, 4 units. It first needs CHEMISTRY 051, 065 or 101.','MICRO 020 – Microbiology with lab, 4 units'],
+ submit:['Application packet, emailed to nursingadmission@elac.edu'],
+ after:['Physical exam and vaccine records','A meeting with the program director']})
+need('CA|Bridge|Evergreen Valley College|San Jose',{
+ eligibility:['Active California LVN license when you apply','2.5 GPA or higher in the prerequisite classes','Nursing Challenge Exam on nursing fundamentals, by invitation. It is usually in early April.','ATI TEAS version 7 score of 62% or higher. You can take it after you apply.'],
+ classNote:'C or better in English. The 30-unit option needs only BIOL 072 and BIOL 074.',
+ classes:rn('Evergreen Valley College|San Jose'),
+ submit:['The online application','Unofficial transcripts','Unofficial TEAS report, if you have taken it','Official transcripts sent to evcnursing@evc.edu, for classes from other colleges','Approved course substitution petitions, if you have any']})
+need('CA|Bridge|Glendale Community College|Glendale',{
+ eligibility:['Active California LVN license in good standing','2.5 overall GPA or higher','2.0 GPA or higher in the science classes','No more than one W, C−, D or F across the three sciences in the last 7 years'],
+ classNote:'C or better in each class. The three sciences need labs and must total 14 semester units. The LVN page lists names. The numbers come from the college’s RN list.',
+ classes:[...rn('Glendale Community College|Glendale'),'Eligibility for Intermediate Algebra'],
+ submit:['Social Security card or ITIN with a photo ID','Proof of high school completion, unless you have a college degree']})
+need('CA|Bridge|Golden West College|Huntington Beach',{
+ eligibility:['Current, unrestricted LVN license','At least one year of direct patient care as an LVN','2.75 GPA or higher in the three sciences together','2.75 GPA or higher in English, psychology and communication together','ATI TEAS. The LVN page does not give a minimum score.'],
+ classNote:'Letter grades only for English, psychology and communication. Sciences must be from the last 7 years, with labs.',
+ classes:rn('Golden West College|Huntington Beach'),
+ submit:['Signed LVN to RN application','Unofficial transcripts from every college','Proof of high school graduation, unless you have a college degree','Copy of your LVN license','Employer letter verifying your LVN work','Unofficial TEAS report','Official transcripts, sent to Admissions and Records']})
+need('CA|Bridge|Gurnick Academy of Medical Arts|Fresno',{
+ eligibility:['Current LVN license','One year of full-time LVN work in the last three years, or graduation from an LVN program or refresher program in the last year','ATI TEAS version 7 score of 64% or higher','2.5 GPA or higher in math and science classes','2.5 GPA or higher in the other classes'],
+ classNote:'33 semester credits in all.',
+ classes:['GE 020A – Human Body in Health and Disease I with lab, 4 credits','GE 020B – Human Body in Health and Disease II with lab, 4 credits','GE 041 – General Microbiology with lab, 4 credits','GE 112 – Algebra I, 3 credits','GE 222 – English Reading and Composition, 3 credits','GE 202 – General Psychology, 3 credits','GE 031 – Nutrition in Health and Disease, 3 credits','GE 110 – Critical Thinking, 3 credits','GE 201 – Introduction to Sociology, 3 credits','GE 240 – Public Speaking, 3 credits'],
+ also:['RN 180 – Nursing Transition, 5 credits'],
+ alsoNote:'The bridge class, taken before the main program starts.',
+ submit:['Completed application','Official transcripts','Resume','Essay of 2 to 3 pages on why you chose nursing'],
+ after:['Vaccine records and health screening','Background check','CPR card']})
+need('CA|Bridge|Hartnell College|Salinas',{
+ eligibility:['2.50 GPA or higher in the science classes','The worksheet does not mention a license, work or exam rule. Ask the nursing office.'],
+ classNote:'C or better in each class. This is from the 2025 LVN worksheet.',
+ classes:rn('Hartnell College|Salinas'),
+ submit:['Official transcripts','Course-to-Course Equivalency Form, for classes from other colleges','Proof for any points you claim']})
+need('CA|Bridge|Imperial Valley College|Imperial',{
+ eligibility:['Current California LVN license','IV therapy certification','ATI TEAS score of 62% or higher. The page still names version 6, so ask which version it takes now.','2.5 GPA or higher in the science classes','2.5 GPA or higher in the general education classes'],
+ classNote:'The page does not list a minimum grade for each class.',
+ classes:['BIOL 220 – General Microbiology, 5 units','BIOL 200 or BIOL 204 – Human Anatomy','BIOL 202 or BIOL 206 – Human Physiology, 4 units','PSY 204 – Developmental Psychology','ENG 110 – English composition','MATH 091 or MATH 098, or a higher class','SOC 101 – Introductory Sociology, or ANTH 102 – Cultural Anthropology','COMM 100 – Oral Communication','NURS 100 – Medication Mathematics'],
+ also:['NURS 204 – Transition to A.S. Nursing'],
+ alsoNote:'The bridge class. It needs a 92% on the dose calculation exam.',
+ submit:['LVN to RN application','Transcripts from every college','LVN school transcript','TEAS results','Copy of your LVN license','BLS card','IV therapy certificate','Employer letter, if you have more than 6 months of LVN work']})
+need('CA|Bridge|Lassen Community College|Susanville',{
+ eligibility:['Valid, unencumbered California vocational nurse license','California IV therapy certification','The sheet gives no GPA or exam score. Ask a counselor.'],
+ classNote:'22 units in all.',
+ classes:['BIOL 20 – Microbiology, 5 units','BIOL 21 – Human Anatomy with lab, 4 units','BIOL 22 – Human Physiology with lab, 4 units','ENGL C1000 – Academic Reading and Writing, 3 units','STAT C1000 – Introduction to Statistics, 3 units','NURS 50 – Nurse Role Transition, 3 units. It is offered in even-numbered years.']})
+need('CA|Bridge|Long Beach City College|Long Beach',{
+ eligibility:['Current LVN license','2.5 GPA or higher in all college classes','2.5 GPA or higher in the life science classes','An in-person information session before you apply','No TEAS needed'],
+ classNote:'C or better in the sciences, psychology and sociology. Sciences must be from the last 7 years. Online science labs do not count.',
+ classes:['ENGLISH 1 – English composition, or an equivalent','ANATOMY 1 – Human Anatomy','PHYSIOLOGY 1 – Human Physiology','BIOLOGY 2 – General Microbiology','PSYCHOLOGY 1','SOCIOLOGY 1','Communications 10, 20 or 30. Needed to graduate.'],
+ submit:['The online application, with your college ID','Copy of your LVN license','High school transcript, diploma or GED, unless you have a college degree','Unofficial transcripts from every college','Life Science Equivalency Form, for classes from other colleges']})
+need('CA|Bridge|Los Angeles County College of Nursing & Allied Health|Los Angeles',{
+ eligibility:['Current California LVN license','2.5 overall college GPA or higher','3.0 GPA or higher in the science classes','Live in Los Angeles County for one year before you start. Veterans and their dependents are exempt.','For LVN Option II, the TEAS is used only for advice'],
+ classNote:'C or better in each class. These are for LVN Option II. The college lists names instead of numbers.',
+ classes:['Human Physiology with lab, 4 units','Microbiology with lab, 4 units'],
+ submit:['The official online application','Official high school transcript, unless you have a U.S. college degree','Official transcripts from every college and your vocational nursing program','TEAS score, sent by ATI'],
+ after:['Health clearance from a doctor','Background check','American Heart Association BLS CPR card']})
+need('CA|Bridge|Los Angeles Southwest College|Los Angeles',{
+ eligibility:['Current California LVN license','At least one year of LVN work that can be verified','ATI TEAS version 7 score of 62% or higher on your first attempt','Challenge exam and skills check, after you are admitted'],
+ classNote:'C or better in each class. These are the regular RN program’s classes. The 30-unit option needs only physiology and microbiology.',
+ classes:rn('Los Angeles Southwest College|Los Angeles'),
+ submit:['Verification of your LVN license','Proof of high school graduation, GED or California Proficiency Exam','Official college transcripts','TEAS score']})
+need('CA|Bridge|Mendocino College|Ukiah',{
+ eligibility:['Current California LVN license','One year of recent medical-surgical work as an LVN','ATI TEAS version 7 score of 62% or higher','High school diploma or equivalent','A pre-application workshop on campus','Social Security number or ITIN'],
+ classNote:'C or better in each class. Sciences count for 10 years with an A or B, and 5 years with a C. Each needs a lab and at least 4 units.',
+ classes:['BIO 230 – Anatomy','BIO 231 – Physiology','BIO 259 – Microbiology','ENGL C1000 – English Composition','COMM C1000 – Introduction to Public Speaking, or COMM 210','PSYC C1000 – Introduction to Psychology, PSYC 210 or CDV 200','SOC 200, SOC 201, ANT 201 or ETH 202','HLH 214 – Foods and Nutrition, or HLH 215 – Therapeutic Nutrition'],
+ also:['NUR 50 – LVN-RN Transition 1'],
+ alsoNote:'A short bridge class, one day a week.',
+ after:['Background check and drug screen','Physical exam, lab tests and vaccine records']})
+need('CA|Bridge|Modesto Junior College|Modesto',{
+ eligibility:['Active LVN or psychiatric technician license, with no probation or restriction','Current IV certification, for LVNs','ATI TEAS score of 62% or higher. You get two attempts, and the higher score counts.'],
+ classNote:'C or better in each class. The page is from an earlier year, so confirm it is current.',
+ classes:['NURSE 259 – Transition in the RN Role, or HS 043 – Nursing Synthesis at San Joaquin Delta College','MATH 89, MATH 989, or another class from the transfer math area'],
+ submit:['The online application','Proof you finished an LVN or psychiatric technician program','Proof of your license','Transcripts','TEAS scores'],
+ after:['Health clearance and vaccine records','Background check and drug screen','American Heart Association BLS card']})
+need('CA|Bridge|Monterey Peninsula College|Monterey',{
+ eligibility:['Active California LVN license','One year of work as an LVN','NACE I exam, to start in the third semester: 75% or higher in foundations, 62% or higher in childbearing and 66% or higher in care of the child'],
+ classNote:'C or better in each class before you apply, except PSYC 25 and NURS 100. These are the regular RN program’s classes. The LVN page does not list them all.',
+ classes:rn('Monterey Peninsula College|Monterey'),
+ also:['NURS 65 and NURS 65L – Role Transition'],
+ alsoNote:'The bridge classes. C or better before you enroll.',
+ submit:['The regular nursing application, marked for advanced placement','Copy of your LVN license']})
+need('CA|Bridge|Mt. San Antonio College|Walnut',{
+ eligibility:['Current vocational nurse license, before NURS 70 starts','Pass the Admission Assessment Test. The catalog does not give a score.','2.5 GPA or higher in the science classes','2.5 GPA or higher in all college classes','Eligibility for MATH 110 or MATH 130','High school diploma, GED or a U.S. college degree'],
+ classNote:'C or better in each class, not in progress. Sciences must be from the last 7 years. You may repeat each class once.',
+ classes:['ANAT 10A – Introductory Human Anatomy, or ANAT 35, 4 to 5 units','ANAT 10B – Introductory Human Physiology, or ANAT 36, 4 to 5 units','MICR 1 – Principles of Microbiology, or MICR 22, 4 to 5 units','ENGL C1000 – College Composition (was ENGL 1A), 4 units'],
+ also:['NURS 70 – Role Transition'],
+ alsoNote:'The bridge class. Get approval from the Nursing Office first.',
+ submit:['Official transcripts from every college','Course description and syllabus, for prerequisites from other colleges'],
+ after:['Physical exam','CPR card','Background check and drug test']})
+need('CA|Bridge|Mt. San Jacinto College, MVC|Menifee',{
+ eligibility:['Active, unencumbered California LVN license','2.5 GPA or higher in the prerequisite classes','High school diploma, GED, California Proficiency Exam, or a college degree','ATI TEAS score of 62% or higher, listed in the college’s RN brochure'],
+ classNote:'C or better in each class.',
+ classes:rn('Mt. San Jacinto College, MVC|Menifee'),
+ also:['NURS 510 – Role Transition, 3 units','NURS 572 – Skills Lab, 0.5 unit','NURS 505 – Mental Health Nursing, 3.5 units'],
+ alsoNote:'You take these after you are admitted.',
+ submit:['Evaluation request form','Applicant checklist','Copy of your LVN license from BreEZe','Official transcripts']})
+need('CA|Bridge|Pacific Union College|Napa',requirementLists['CA|ADN|Pacific Union College|Napa'])
+need('CA|Bridge|Palomar College|San Marcos',{
+ eligibility:['Current, active California LVN license in good standing','At least 6 months of work as an LVN','ATI TEAS version 7 score of 62% or higher. From fall 2027, only in-person tests count.','High school diploma or equivalent, or a college degree'],
+ classNote:'C or better in each class, with grades posted. These are the regular RN program’s classes. The LVN page links to a separate list, so confirm them.',
+ classes:rn('Palomar College|San Marcos'),
+ submit:['Proof of high school graduation or your highest U.S. degree','Unofficial transcripts from every college, including Palomar','Every TEAS attempt, including scores that did not pass','Copy of your LVN license','Proof for any points you claim']})
+need('CA|Bridge|Palo Verde College|Blythe',{
+ eligibility:['The LVN page does not list license, GPA or exam rules. The regular RN program asks for a TEAS score of 62.5% or higher and a 2.5 GPA or higher.'],
+ classNote:'These are the regular RN program’s classes. You can finish them during the same term as the bridge class.',
+ classes:rn('Palo Verde College|Blythe'),
+ also:['The LVN to ADN bridge class'],
+ alsoNote:'You take it in the fall before you join the second year.',
+ submit:['ADN application','Transcript evaluation form']})
+need('CA|Bridge|Pasadena City College|Pasadena',{
+ eligibility:['Valid California LVN license','ATI TEAS version 7 score of 62 or higher','2.5 GPA or higher in the prerequisite classes'],
+ classNote:'C or better in each class, finished before you apply. Sciences from the last five years are preferred.',
+ classes:rn('Pasadena City College|Pasadena'),
+ also:['Introduction to Sociology','Human Nutrition','Lifespan Developmental Psychology','Elementary Statistics','Public Speaking or Interpersonal Communication','Critical Thinking'],
+ alsoNote:'Not required, but they earn points.',
+ submit:['The online application','Transcripts from every college, as PDFs','One official transcript from your LVN school','Printed license verification from the state board, showing the expiration date','TEAS transcript','Proof for any points you claim']})
+need('CA|Bridge|Riverside City College|Riverside',{
+ eligibility:['Active, unrestricted LVN license','RCC HESI Advanced Placement Exam score of 75% or higher. You get two attempts.','2.3 GPA or higher in the three biology classes','2.0 GPA or higher in all college classes'],
+ classNote:'C or better in Psychology 9. The 30-unit option does not need Nursing 18 or 18B.',
+ classes:['BIO 50A – Anatomy and Physiology, 4 units','BIO 50B – Anatomy and Physiology, 4 units','BIO 55 – Microbiology, 4 units','PSYC 9 – birth to death development, 3 units','Nursing 18 and Nursing 18B – the advanced placement nursing classes, 4.5 units together'],
+ submit:['The online application','Copy of your LVN license','Official transcripts, dated within 90 days, if you are a transfer student']})
+need('CA|Bridge|Sacramento City College|Sacramento',{...requirementLists['CA|ADN|Sacramento City College|Sacramento'],
+ eligibility:['Current California LVN license',...requirementLists['CA|ADN|Sacramento City College|Sacramento'].eligibility],
+ submit:['The online LVN to RN application','Copy of your California license',...requirementLists['CA|ADN|Sacramento City College|Sacramento'].submit.slice(1)]})
+need('CA|Bridge|San Bernardino Valley College|San Bernardino',{
+ eligibility:['Active LVN license with no disciplinary actions','At least one year (2,080 hours) of direct patient care in the last five years','ATI TEAS score of 62% or higher','2.8 GPA or higher in the science classes','3.0 GPA or higher in the general education classes','Social Security or tax ID number'],
+ classNote:'C or better in the sciences, with grades posted. These are the regular RN program’s classes.',
+ classes:rn('San Bernardino Valley College|San Bernardino'),
+ also:['NURS 140 – Vocational to Professional Nurse, 2 units'],
+ alsoNote:'The bridge class.',
+ submit:['The nursing application','Resume covering five years of work, with dates and full-time or part-time status','Employer verification letter on letterhead, signed']})
+need('CA|Bridge|San Diego City College|San Diego',{
+ eligibility:['Current, unencumbered LVN license','ATI TEAS version 7 score of 62% or higher','2.5 GPA or higher in the science classes','2.5 GPA or higher in the general education classes','No more than one repeat across the sciences in five years'],
+ classNote:'C or better in each class. Sciences do not expire.',
+ classes:['BIOL 205 – General Microbiology, 5 units','BIOL 230 – Human Anatomy, 4 units','BIOL 235 – Human Physiology, 4 units'],
+ also:['NRSE 235 – LVN to RN Transition, 2 units, in the spring before you start','ENGL C1000 – Academic Reading and Writing (was ENGL 101), 3 units','PSYC C1000 – Introduction to Psychology (was PSYC 101), 3 units','COMS 103 or COMS 135 – Communication, 3 units','ANTH 103, SOCO 101 or SOCO 110 – Social science, 3 units'],
+ alsoNote:'Required for the degree. The college recommends finishing general education before you are admitted.'})
+need('CA|Bridge|Santa Ana College|Santa Ana',{
+ eligibility:['Current California LVN license','A meeting with the Director of Nursing','The page does not list a GPA or an exam. Ask before you apply.'],
+ classNote:'These are the regular RN program’s class numbers. The LVN page lists only the names.',
+ classes:rn('Santa Ana College|Santa Ana'),
+ submit:['Official transcripts, including your LVN program, sent to Admissions and Records','Copy of your LVN license','Signed Prerequisite Verification Form']})
+need('CA|Bridge|Santa Barbara City College|Santa Barbara',{
+ eligibility:['ATI TEAS total score of 62% or higher. Only your first attempt counts.','LVN work in the last three years earns points, starting at 432 hours'],
+ classNote:'C or better in each class, with final grades posted. The LVN sheet lists names. The numbers come from the college’s RN list.',
+ classes:rn('Santa Barbara City College|Santa Barbara'),
+ submit:['Official transcripts for every completed class','TEAS score, by the last day of the application period','Proof for any points you claim']})
+need('CA|Bridge|Santa Monica College|Santa Monica',{
+ eligibility:['Valid California LVN license','One year of direct patient care in the last two years','2.5 GPA or higher in anatomy, physiology and microbiology together','2.5 GPA or higher in all college classes','Pass the college’s admission assessment. The page does not give the score.'],
+ classNote:'C or better in each class, with no more than one repeat across the sciences.',
+ classes:['ANATMY 1 – Human Anatomy, 4 units','PHYS 3 – Human Physiology, 4 units','MCRBIO 1 – Microbiology, 5 units','ENGL C1000 – Academic Reading and Writing (was ENGL 1), 3 units','NURSNG 19 – 2 units, or pass the challenge exams'],
+ submit:['Interest form with unofficial transcripts from every college, for a first review','Official transcripts from every college','High school transcript or GED']})
+need('CA|Bridge|Shasta College|Redding',{
+ eligibility:['Current, unencumbered LVN or LPN license','Graduated in the last two years, or two years of full-time work (4,000 hours) in the last five years','ATI TEAS score of 62% or higher','2.5 GPA or higher in the science classes','2.0 GPA or higher in English and math'],
+ classNote:'C or better in each class, not in progress. These are the regular RN program’s classes. The page does not give science class numbers.',
+ classes:rn('Shasta College|Redding'),
+ also:['A 3-unit transition class'],
+ alsoNote:'Only if you start in the third semester.',
+ submit:['Multicriteria application','Transcripts','Course descriptions and objectives, for earlier nursing classes']})
+need('CA|Bridge|Southwestern College|San Diego',{
+ eligibility:['Current California LVN license, from a state-approved program','ATI TEAS composite score of 62% or higher','2.5 GPA or higher in the science classes together','One year of recent LVN work is preferred, not required'],
+ classNote:'Science labs must be in person.',
+ classes:rn('Southwestern College|San Diego'),
+ submit:['Checklist and application form','Official transcripts, sent by each college','Program Enrollment Prerequisite Evaluation form, for classes from other colleges','Physical exam and vaccine forms','Language verification form, if you claim those points']})
+need('CA|Bridge|Ventura College|Ventura',{
+ eligibility:['Current California LVN license','ATI TEAS version 7 score of 62% or higher. Your first attempt counts.','2.5 overall GPA or higher','2.5 GPA or higher in anatomy, physiology and microbiology','No more than one W, D or F in those three classes'],
+ classNote:'C or better in each class. These are the regular RN program’s classes, plus human development.',
+ classes:[...rn('Ventura College|Ventura'),'CD V03 or PSY V05 – Human Development'],
+ submit:['The online application','Copy of your LVN license','TEAS score','Challenge exam results, only for Option I']})
+need('CA|Bridge|Moorpark College|Moorpark',{
+ eligibility:['Current LVN license','2.5 GPA or higher in all college classes'],
+ classNote:'C or better in the sciences, from the last 7 years. These are the regular RN program’s classes. The LVN checklist is from 2018, so confirm everything first.',
+ classes:rn('Moorpark College|Moorpark'),
+ submit:['Copy of your LVN license','Transcripts']})
+need('CA|Bridge|Butte Community College|Oroville',{
+ eligibility:['2.5 GPA or higher in the two classes together'],
+ classNote:'C or better in each class, with no more than one repeat of each.',
+ classes:['BIOL 15 – Introduction to Microbiology','BIOL 21 – Human Physiology']})
 })()
 const requirementSections=[['eligibility','What you need to apply'],['classes','Classes you need','classNote'],['also','Other classes','alsoNote'],['submit','What to send in'],['after','After you are accepted']]
 const requirementsFor=i=>requirementLists[[rows[i][0],rows[i][3],rows[i][1],rows[i][2]].join('|')]
