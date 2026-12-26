@@ -336,7 +336,7 @@ AZ|BSN|Arizona State University|Phoenix|https://www.asu.edu/
 AZ|MSN|Arizona State University|Phoenix|https://www.asu.edu/
 AZ|ADN|Arizona Western College|Yuma|https://www.azwestern.edu/
 AZ|LVN|Arizona Western College|Yuma|https://www.azwestern.edu/
-AZ|BSN|Brookline College|Phoenix|https://www.brooklinecollege.edu/
+AZ|BSN|Unitek College of Nursing|Phoenix|https://www.unitekcollege.edu/
 AZ|ADN|Carrington College|Mesa|https://carrington.edu/
 AZ|ADN|Carrington College|Phoenix|https://carrington.edu/
 AZ|ADN|Carrington College|Tucson|https://carrington.edu/
@@ -983,12 +983,12 @@ ID|LVN|College of Eastern Idaho|Idaho Falls|https://www.cei.edu/
 ID|ADN|College of Southern Idaho|Twin Falls|https://www.csi.edu/
 ID|LVN|College of Southern Idaho|Twin Falls|https://www.csi.edu/
 ID|ADN|College of Western Idaho|Nampa|https://cwi.edu/
-ID|BSN|Eagle Gate College|Boise|https://www.eaglegatecollege.edu/
-ID|BSN|Eagle Gate College|Idaho Falls|https://www.eaglegatecollege.edu/
-ID|LVN|Eagle Gate College|Boise|https://www.eaglegatecollege.edu/
-ID|LVN|Eagle Gate College|Idaho Falls|https://www.eaglegatecollege.edu/
-ID|MSN|Eagle Gate College|Boise|https://www.eaglegatecollege.edu/
-ID|MSN|Eagle Gate College|Idaho Falls|https://www.eaglegatecollege.edu/
+ID|BSN|Unitek College of Nursing|Boise|https://www.unitekcollege.edu/campus-locations/idaho/boise/
+ID|BSN|Unitek College of Nursing|Idaho Falls|https://www.unitekcollege.edu/campus-locations/idaho/idaho-falls/
+ID|LVN|Unitek College of Nursing|Boise|https://www.unitekcollege.edu/campus-locations/idaho/boise/
+ID|LVN|Unitek College of Nursing|Idaho Falls|https://www.unitekcollege.edu/campus-locations/idaho/idaho-falls/
+ID|MSN|Unitek College of Nursing|Boise|https://www.unitekcollege.edu/campus-locations/idaho/boise/
+ID|MSN|Unitek College of Nursing|Idaho Falls|https://www.unitekcollege.edu/campus-locations/idaho/idaho-falls/|No longer enrolling new students
 ID|ADN|Idaho State University|Pocatello|https://www.isu.edu/
 ID|LVN|Idaho State University|Pocatello|https://www.isu.edu/
 ID|BSN|Lewis-Clark State College|Lewiston|https://www.lcsc.edu/
@@ -2279,8 +2279,8 @@ NJ|LVN|Universal Training Institute|Perth Amboy|https://www.universaluti.com/
 NJ|ADN|Warren County Community College|Washington|https://www.warren.edu/
 NJ|LVN|Warren County Technical School|Washington|
 NJ|BSN|William Paterson University of New Jersey|Wayne|https://www.wpunj.edu/
-NM|BSN|Brookline College|Albuquerque|https://www.brooklinecollege.edu/
-NM|LVN|Brookline College|Albuquerque|https://www.brooklinecollege.edu/
+NM|BSN|Unitek College of Nursing|Albuquerque|https://www.unitekcollege.edu/
+NM|LVN|Unitek College of Nursing|Albuquerque|https://www.unitekcollege.edu/
 NM|ADN|Carrington College|Albuquerque|https://carrington.edu/
 NM|LVN|Carrington College|Albuquerque|https://carrington.edu/
 NM|ADN|Central New Mexico Community College|Albuquerque|https://www.cnm.edu/
@@ -3377,10 +3377,10 @@ UT|LVN|Bridgerland Technical College|Logan|https://www.btech.edu/
 UT|BSN|Brigham Young University|Provo|https://byu.edu/
 UT|LVN|Davis Technical College|Kaysville|https://www.davistech.edu/
 UT|LVN|Dixie Technical College|St. George|https://www.dixietech.edu/
-UT|LVN|Eagle Gate College-Layton|Layton|https://www.eaglegatecollege.edu/
-UT|BSN|Eagle Gate College-Murray|Murray|https://eaglegatecollege.edu/
-UT|LVN|Eagle Gate College-Murray|Murray|https://eaglegatecollege.edu/
-UT|MSN|Eagle Gate College-Murray|Murray|https://eaglegatecollege.edu/
+UT|LVN|Unitek College of Nursing|Layton|https://www.unitekcollege.edu/
+UT|BSN|Unitek College of Nursing|Murray|https://www.unitekcollege.edu/
+UT|LVN|Unitek College of Nursing|Murray|https://www.unitekcollege.edu/
+UT|MSN|Unitek College of Nursing|Murray|https://www.unitekcollege.edu/
 UT|ADN|Fortis College|Salt Lake City|https://www.fortis.edu/
 UT|ADN|Galen College of Nursing|Salt Lake City|https://galencollege.edu/
 UT|BSN|Grand Canyon University|Salt Lake City|https://www.gcu.edu/
@@ -3390,8 +3390,8 @@ UT|LVN|Mountainland Technical College|Lehi|https://mtec.edu/
 UT|ADN|Nightingale College|Salt Lake City|https://www.nightingale.edu/
 UT|BSN|Nightingale College|Salt Lake City|https://www.nightingale.edu/
 UT|LVN|Nightingale College|Salt Lake City|https://www.nightingale.edu/
-UT|BSN|Provo College|Provo|https://www.provocollege.edu/
-UT|LVN|Provo College|Provo|https://www.provocollege.edu/
+UT|BSN|Unitek College of Nursing|Provo|https://www.unitekcollege.edu/
+UT|LVN|Unitek College of Nursing|Provo|https://www.unitekcollege.edu/
 UT|BSN|Roseman University of Health Sciences|South Jordan|https://www.roseman.edu/
 UT|LVN|Salt Lake Community College|West Jordan|https://www.slcc.edu/
 UT|ADN|Snow College|Richfield|https://www.snow.edu/
@@ -3877,6 +3877,8 @@ VA|LVN|Massanutten Technical Center|Harrisonburg|
 VA|LVN|Ridgeview Practical Nursing Program|Clintwood|https://sites.google.com/dcps.k12.va.us/cte-nursing/practical-nursing
 VA|LVN|Saint Michael College of Allied Health|Alexandria|https://smcah.edu/
 VA|LVN|Unique Health School|Manassas|
+ID|Bridge|Lewis-Clark State College|Lewiston|https://www.lcsc.edu/nursing/programs/lpn-to-bsn-track
+AK|Bridge|Alaska Pacific University|Anchorage|https://www.alaskapacific.edu/academics/nursing/
 `.trim().split('\n')
 listings.forEach((line,j)=>{
  const [state,type,school,city,site,closed]=line.split('|'),i=firstListing+j,lists=boardLists[state]||[]
