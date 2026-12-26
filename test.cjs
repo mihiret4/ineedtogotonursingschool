@@ -1,8 +1,13 @@
 const fs=require('fs'),assert=require('node:assert')
 const localStorage={getItem:k=>k=='compare'?'[4,6,51]':'[]'}
-eval(['data','articles','codes','match','sac','california','app'].map(n=>fs.readFileSync('dist/'+n+'.js','utf8')).join(';\n')+`;
+eval(['data','listings','articles','codes','match','sac','california','app'].map(n=>fs.readFileSync('dist/'+n+'.js','utf8')).join(';\n')+`;
 assert.equal(articles.length,10)
-assert.equal(Object.keys(states).length,50)
+assert.equal(Object.keys(states).length,51)
+limit=60
+params=new URLSearchParams()
+assert.equal((directory().match(/class="card"/g)||[]).length,60)
+assert(directory().includes('Show more programs'))
+limit=Infinity
 for(let k in states){
 assert(fs.existsSync('dist'+stateLink(k)+'.html'))
 for(let type of ['',...Object.keys(types)]){
@@ -19,7 +24,7 @@ let p=href.split('?')[0]
 assert(p=='/'||fs.existsSync('dist'+p+'.html')||fs.existsSync('dist'+p),p)
 }}
 console.log('Passed data, filters, comparison and link checks')`)
-eval(['data','articles','codes','match','sac','california','app'].map(n=>fs.readFileSync('dist/'+n+'.js','utf8')).join(';\n')+`
+eval(['data','listings','articles','codes','match','sac','california','app'].map(n=>fs.readFileSync('dist/'+n+'.js','utf8')).join(';\n')+`
 assert.equal(codes.length,5234)
 assert.equal(new Set(codes.map(x=>x[0])).size,51)
 for(let [i,x] of Object.entries(info)){
@@ -54,7 +59,7 @@ assert.equal(sacCalc({...p,ap:'3',a2:'A',life:'3',c10:'A',c11:'A'}).points,84)
 assert.equal(sacCalc({...p,c9:'',c8:'',c7:'',c6:''}).max,0)
 console.log('Profile, evidence, science dates, grade weights, bonuses and five scoring worksheets passed')
 `)
-eval(['data','articles','codes','match','sac','california','app'].map(n=>fs.readFileSync('dist/'+n+'.js','utf8')).join(';\n')+`
+eval(['data','listings','articles','codes','match','sac','california','app'].map(n=>fs.readFileSync('dist/'+n+'.js','utf8')).join(';\n')+`
 let caIds=ids.filter(i=>rows[i][0]==='CA')
 assert.equal(caIds.length,421)
 assert.equal(new Set(caIds.map(i=>info[i].ca)).size,421)
@@ -86,8 +91,8 @@ assert(caMerit('3.05','90','2').includes('No exact row'))
 assert.equal(caIds.filter(i=>calcLink(i)).length,28)
 console.log('California sources, unique profiles, worksheet pages, maxima, invalid entries and merit thresholds passed')
 `)
-eval(['data','articles','codes','match','sac','california','app'].map(n=>fs.readFileSync('dist/'+n+'.js','utf8')).join(';\n')+`
-for(let i of rows.keys())if(info[i]?.closed){
+eval(['data','listings','articles','codes','match','sac','california','app'].map(n=>fs.readFileSync('dist/'+n+'.js','utf8')).join(';\n')+`
+for(let i of Object.keys(rows).map(Number))if(info[i]?.closed){
  assert(!ids.includes(i))
  assert(official(i).includes(info[i].closed))
 }
@@ -96,5 +101,16 @@ for(let i of ids.filter(i=>info[i]?.listing)){
  assert(info[i].limited)
  assert(rows[i][7].includes('Confirm requirements'))
 }
+assert(Object.keys(rows).filter(i=>i<firstListing).every((k,j)=>+k===j))
+assert.equal(new Set(ids.filter(i=>info[i]?.basic).map(i=>rows[i].slice(0,4).join('|'))).size,ids.filter(i=>info[i]?.basic).length)
+for(let j in listings){
+ const i=firstListing+ +j,parts=listings[j].split('|')
+ assert([5,6].includes(parts.length),listings[j])
+ assert(states[rows[i][0]]&&rows[i][1]&&rows[i][2]&&types[rows[i][3]],listings[j])
+ assert(!/["<>\\\\]/.test(listings[j]),listings[j])
+ assert(new URL(info[i].source).protocol.startsWith('http'))
+}
+for(let s in boardLists)for(let u of boardLists[s].filter(Boolean)){new URL(u);assert(boardNote(s).includes(u))}
+console.log('National listings complete and unique')
 console.log('Closed programs hidden and basic listings labeled')
 `)

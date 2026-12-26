@@ -4186,6 +4186,7 @@ function caLink(i){
 }
 function sourceTitle(i){
  const x=info[i]||{}
+ if(x.basic&&x.listing==='school')return 'Official school website'
  if(x.listing==='school')return 'Official school page'
  if(x.listing==='board')return 'State board record'
  if(x.ca==='v43')return 'Archived catalog at California BPPE'

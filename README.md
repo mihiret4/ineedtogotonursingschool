@@ -5,6 +5,7 @@ A directory that helps nursing students compare admission requirements, deadline
 ## What is here
 
 - `dist/` is the website. It holds the source files (`app.js`, `data.js`, `style.css` and others) and the pages built from them.
+- `dist/listings.js` holds the basic listings outside California: school, city, program type and website.
 - `build.cjs` builds the pages in `dist/`.
 - `test.cjs` checks the data, links and calculators.
 - `California-review.csv` lists the California programs and which ones still need checking.
@@ -28,7 +29,7 @@ Then open http://127.0.0.1:8000/. Opening `index.html` as a file does not work, 
 
 ## Editing the data
 
-Add new programs to the end of `rows` in `dist/data.js`. Do not reorder existing rows, because saved schools, tests and articles use their position.
+Add new programs to the end of `rows` in `dist/data.js`. Do not reorder existing rows, because saved schools, tests and articles use their position. The same goes for the lines in `dist/listings.js`, which start at position 1000.
 
 School requirements change. Some profiles are incomplete, so confirm details with the school.
 
