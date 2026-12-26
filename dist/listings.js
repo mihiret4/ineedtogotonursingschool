@@ -145,6 +145,10 @@ const boardLists={
   "https://commerce.utah.gov/dopl/nursing/resources/nclex-rn-pass-rates/",
   "https://commerce.utah.gov/dopl/nursing/resources/nclex-lpn-pass-rates/"
  ],
+ "VA": [
+  "",
+  "https://www.dhp.virginia.gov/Boards/Nursing/EducationPrograms/ProspectiveStudents/RNPNEducation/"
+ ],
  "WA": [
   "https://nursing.wa.gov/sites/default/files/2026-01/Approved-In-State-Nursing-Programs-2026-01-22.pdf"
  ],
@@ -161,6 +165,25 @@ const boardLists={
 }
 // Board records that name a program but aren't full lists. A blank website falls back to these.
 const boardRecords={"FL": "https://floridasnursing.gov/forms/2026-Q1-RN-Report-4%E2%80%93Jurisdiction-Program-Summary-of-all-First-Time-Candidates-Licensed-in-All-Jurisdictions.pdf"}
+// Programs whose state approval is not full, as the board listed them in December 2026.
+const boardStatus={
+ 'VA|LVN|America School of Nursing and Allied Health|Woodbridge':'Conditional',
+ 'VA|LVN|Bedford County Public Schools|Bedford':'Conditional',
+ 'VA|LVN|Chesterfield County Public Schools|Chesterfield':'Conditional',
+ 'VA|LVN|Fairfax County School of Practical Nursing|Falls Church':'Conditional',
+ 'VA|LVN|Germanna Community College|Stafford':'Conditional',
+ 'VA|LVN|Giles County Technology Center|Pearisburg':'Conditional',
+ 'VA|LVN|New River Community College|Dublin':'Conditional',
+ 'VA|LVN|Ultimate Health Institute|Manassas':'Conditional',
+ 'VA|LVN|Unique Health School|Manassas':'Conditional',
+ 'VA|LVN|American National University|Salem':'Initial',
+ 'VA|LVN|Bryant & Stratton College|Virginia Beach':'Initial',
+ 'VA|LVN|Clarys Advance Nursing Education|Sterling':'Initial',
+ 'VA|LVN|Eastern Virginia Career College|Glen Allen':'Initial',
+ 'VA|LVN|Northern Virginia Community College|Reston':'Initial',
+ 'VA|LVN|Saint Michael College of Allied Health|Alexandria':'Initial',
+ 'VA|LVN|Tidewater Community College|Virginia Beach':'Initial'
+}
 const listings=`
 AK|ADN|Alaska Pacific University|Anchorage|https://www.alaskapacific.edu/
 AK|ADN|Charter College|Anchorage|https://chartercollege.edu/
@@ -3391,7 +3414,7 @@ VA|BSN|American National University|Salem|https://www.an.edu/locations/
 VA|BSN|Averett University|Danville|https://www.averett.edu/
 VA|BSN|Averett University|Norfolk|https://www.averett.edu/
 VA|ADN|Blue Ridge Community College|Weyers Cave|https://www.brcc.edu/
-VA|LVN|Blue Ridge Community College|Weyers Cave|https://www.brcc.edu/
+VA|LVN|Blue Ridge Community College|Weyers Cave|https://www.brcc.edu/|Not on the Virginia board list
 VA|BSN|Bluefield University|Bluefield|https://www.bluefield.edu/
 VA|BSN|Bon Secours Memorial College of Nursing|Richmond|https://www.bsmcon.edu/
 VA|ADN|Brightpoint Community College|Chester|https://www.brightpoint.edu/
@@ -3435,12 +3458,12 @@ VA|ADN|Galen College of Nursing|Richmond|https://galencollege.edu/
 VA|ADN|Galen College of Nursing|Roanoke|https://www.galencollege.edu/
 VA|BSN|George Mason University|Fairfax|https://www.gmu.edu/
 VA|ADN|Germanna Community College|Locust Grove|https://www.germanna.edu/
-VA|LVN|Germanna Community College|Locust Grove|https://www.germanna.edu/
+VA|LVN|Germanna Community College|Stafford|https://www.germanna.edu/
 VA|BSN|Hampton University|Hampton|https://www.hamptonu.edu/
 VA|LVN|Henrico County-Saint Marys Hospital School of Practical Nursing|Richmond|https://cte.henricoschools.us/o/hwcd/page/practical-nursing
 VA|ADN|J Sargeant Reynolds Community College|Richmond|https://www.reynolds.edu/
-VA|LVN|J Sargeant Reynolds Community College|Mechanicsville|https://www.reynolds.edu/
-VA|LVN|J Sargeant Reynolds Community College|Richmond|https://www.reynolds.edu/
+VA|LVN|J Sargeant Reynolds Community College|Mechanicsville|https://www.reynolds.edu/|Not on the Virginia board list
+VA|LVN|J Sargeant Reynolds Community College|Richmond|https://www.reynolds.edu/|Not on the Virginia board list
 VA|BSN|James Madison University|Harrisonburg|https://www.jmu.edu/index.shtml
 VA|ADN|Laurel Ridge Community College|Middletown|https://www.laurelridge.edu/
 VA|LVN|Laurel Ridge Community College|Middletown|https://www.laurelridge.edu/
@@ -3457,7 +3480,7 @@ VA|BSN|Norfolk State University|Norfolk|https://www.nsu.edu/
 VA|BSN|Old Dominion University|Norfolk|https://www.odu.edu/
 VA|ADN|Patrick & Henry Community College|Martinsville|https://www.patrickhenry.edu/
 VA|LVN|Patrick & Henry Community College|Martinsville|https://www.patrickhenry.edu/
-VA|LVN|Patrick & Henry Community College|Rocky Mount|https://www.patrickhenry.edu/
+VA|LVN|Patrick & Henry Community College|Rocky Mount|https://www.patrickhenry.edu/|Not on the Virginia board list
 VA|ADN|Paul D Camp Community College|Franklin|https://www.pdc.edu/
 VA|LVN|Paul D Camp Community College|Suffolk|https://www.pdc.edu/
 VA|ADN|Piedmont Virginia Community College|Charlottesville|https://www.pvcc.edu/
@@ -3481,11 +3504,11 @@ VA|ADN|Southside Virginia Community College|Alberta|https://www.southside.edu/
 VA|ADN|Southside Virginia Community College|Keysville|https://www.southside.edu/
 VA|ADN|Southside Virginia Community College|South Boston|https://www.southside.edu/
 VA|LVN|Southside Virginia Community College|Alberta|https://www.southside.edu/
-VA|LVN|Southside Virginia Community College|Chase City|https://www.southside.edu/
-VA|LVN|Southside Virginia Community College|Farmville|https://www.southside.edu/
+VA|LVN|Southside Virginia Community College|Chase City|https://www.southside.edu/|Not on the Virginia board list
+VA|LVN|Southside Virginia Community College|Farmville|https://www.southside.edu/|Not on the Virginia board list
 VA|LVN|Southside Virginia Community College|South Boston|https://www.southside.edu/
 VA|ADN|Southwest Virginia Community College|Cedar Bluff|https://sw.edu/
-VA|LVN|Southwest Virginia Community College|Richlands|https://sw.edu/
+VA|LVN|Southwest Virginia Community College|Cedar Bluff|https://sw.edu/
 VA|ADN|Standard Healthcare Services-College of Nursing|Falls Church|https://www.standardcollege.edu/
 VA|ADN|Tidewater Community College|Portsmouth|https://www.tcc.edu/
 VA|LVN|Tidewater Community College|Virginia Beach|https://www.tcc.edu/
@@ -3814,12 +3837,12 @@ VA|LVN|Chesapeake School of Practical Nursing|Chesapeake|https://www.cpschools.c
 VA|LVN|Chesterfield County Public Schools|Chesterfield|https://oneccps.org/page/adult-continuing-education
 VA|LVN|Fairfax County School of Practical Nursing|Falls Church|https://fcps.edu/academics/high/career-and-technical-education/practical-nursing
 VA|LVN|Giles County Technology Center|Pearisburg|https://gcpsts.ss13.sharpschool.com/student_parent_resources/evening_adult_classes/nursing_program/
-VA|LVN|Mountain Gateway Community College|Clifton Forge|https://www.mgcc.edu/practical-nursing
+VA|LVN|Mountain Gateway Community College|Buena Vista|https://www.mgcc.edu/practical-nursing
 VA|LVN|Northern Virginia Community College|Reston|https://www.nvcc.edu/workforce/lpn/
 VA|LVN|Page County Technical Center|Luray|https://pagecounty.k12.va.us/o/pctc/page/practical-nursing
 VA|LVN|Petersburg City Public Schools|Petersburg|https://www.petersburg.k12.va.us/
 VA|LVN|Prince William County Public Schools|Manassas|https://pwcs.edu/practicalnursing
-VA|LVN|Russell County Career and Technology Center|Lebanon|https://russell.k12.va.us/o/rcctc/page/practical-nursing
+VA|LVN|Russell County Career and Technology Center|Lebanon|https://russell.k12.va.us/o/rcctc/page/practical-nursing|Not on the Virginia board list
 VA|LVN|Smyth Career and Technology Center|Marion|https://sites.google.com/scsb.org/sctc-practicalnursing/practical-nursing-home-page
 VA|LVN|Standard Healthcare Services College of Nursing|Vienna|https://www.standardcollege.edu/
 VA|LVN|Ultimate Health Institute|Manassas|https://uhi.edu/
@@ -3842,6 +3865,18 @@ VT|ADN|Vermont State University|Williston|https://vermontstate.edu/
 VT|BSN|Vermont State University|Castleton|https://vermontstate.edu/
 VA|LVN|ECPI University|Roanoke|https://www.ecpi.edu/programs/lpn
 CO|ADN|Front Range Community College|Westminster|https://www.frontrange.edu/programs-courses/program-list/nursing-program/westminster-campus-nursing
+VA|LVN|America School of Nursing and Allied Health|Woodbridge|https://asnahonline.com/
+VA|LVN|American National University|Salem|https://www.an.edu/locations/
+VA|LVN|Buchanan County Career and Technology Center|Grundy|https://bccthlc.bcpsk12.com/en-US
+VA|LVN|Charlottesville Area Technical Education Center|Charlottesville|https://catecva.sites.thrillshare.com
+VA|LVN|Clarys Advance Nursing Education|Sterling|https://www.claryslpnprogram.com/
+VA|LVN|Eastern Virginia Career College|Glen Allen|https://www.evcc.edu/
+VA|LVN|Global Health Institute|Alexandria|
+VA|LVN|Lee County Career and Technical School|Ben Hur|https://www.leectysch.com/VT/default
+VA|LVN|Massanutten Technical Center|Harrisonburg|
+VA|LVN|Ridgeview Practical Nursing Program|Clintwood|https://sites.google.com/dcps.k12.va.us/cte-nursing/practical-nursing
+VA|LVN|Saint Michael College of Allied Health|Alexandria|https://smcah.edu/
+VA|LVN|Unique Health School|Manassas|
 `.trim().split('\n')
 listings.forEach((line,j)=>{
  const [state,type,school,city,site,closed]=line.split('|'),i=firstListing+j,lists=boardLists[state]||[]
