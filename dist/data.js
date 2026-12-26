@@ -4495,7 +4495,7 @@ const rows=[
   "Confirm with admissions",
   "Confirm with admissions",
   "Use the LVN-specific application and clinical entry instructions.",
-  "Confirm requirements for your campus and intake before applying.",
+  "The college says its LVN to RN program is being revised and has no reopening date yet.",
   "https://chabotcollege.edu/nursing/lvn-to-rn.php"
  ],
  [
@@ -4635,10 +4635,10 @@ const rows=[
   "Golden West College",
   "Huntington Beach",
   "Bridge",
-  "2.75 separately for science and designated general education",
-  "Confirm with admissions",
-  "Current active LVN license. English, psychology and communication require letter grades. Lab sciences include BIO G220, G225 and G210.",
-  "Confirm requirements for your campus and intake before applying.",
+  "2.75 combined in sciences and 2.75 combined in English, psychology and communication",
+  "TEAS report required with the application. The LVN-RN page gives no minimum. The college\u2019s RN page asks for TEAS 7 \u00b7 62%.",
+  "Current unrestricted LVN license and at least 1 year of patient care work as an LVN, confirmed by an employer letter. BIO G220, G225 and G210 with labs. English, psychology and communication with letter grades.",
+  "No waitlist. Applicants who are not selected can apply again.",
   "https://www.goldenwestcollege.edu/nursing/lvn-rvn-program/index.html"
  ],
  [
@@ -4866,10 +4866,10 @@ const rows=[
   "Riverside City College",
   "Riverside",
   "Bridge",
-  "2.0 cumulative and 2.3 science",
-  "Confirm with admissions",
-  "Current active unrestricted LVN license. Advanced placement has different science thresholds.",
-  "Confirm requirements for your campus and intake before applying.",
+  "2.3 science, 2.0 cumulative. General education needs 2.5 for the ADN degree.",
+  "RCC HESI Advanced Placement Exam \u00b7 75%. Two attempts. TEAS is not listed.",
+  "Active, unrestricted LVN license. Biology 50A, 50B and 55, and Psychology 9 with a C or better. Nursing 18 and 18B for advanced placement students.",
+  "A separate 30-unit option has different rules and does not need Nursing 18 or 18B.",
   "https://rcc.edu/assets/documents/academic/nursing/2026-2027/AdPlac_InfoSheet.pdf#page=1"
  ],
  [
@@ -4954,10 +4954,10 @@ const rows=[
   "Shasta College",
   "Redding",
   "Bridge",
-  "Confirm with admissions",
-  "Confirm with admissions",
-  "Two years full-time or 4,000 hours of work within the last five years. Verify the eligible practice setting.",
-  "Confirm requirements for your campus and intake before applying.",
+  "2.5 science. 2.0 in English composition and math.",
+  "TEAS 62% composite. The eligibility page also asks for 62% in each section.",
+  "Current unrestricted LVN or LPN license. Either graduated within two years, or worked full-time for two years (or 4,000 hours) in the last five years. Anatomy, physiology, microbiology, English composition and math.",
+  "LVNs may enter semester 2 or 3. Third semester entry needs a 3-unit transition course first.",
   "https://www.shastacollege.edu/academics/divisions-departments/health-sciences-hsup/health-sciences-programs/associate-degree-in-nursing-adn-program/adn-advanced-placement/"
  ],
  [
@@ -4987,10 +4987,10 @@ const rows=[
   "Ventura College",
   "Ventura",
   "Bridge",
-  "Confirm with admissions",
-  "Confirm with admissions",
-  "Advanced entry is for semester two or three only. No fourth semester LVN placement.",
-  "Confirm requirements for your campus and intake before applying.",
+  "2.5 overall and 2.5 science",
+  "ATI TEAS 7 only \u00b7 62%. Only the first attempt counts for eligibility. Two attempts allowed.",
+  "Current California LVN license. Anatomy, physiology and microbiology with no more than one W, D or F. Human development course. Must also meet the other ADN prerequisites.",
+  "LVNs may enter semester two or three, not four. A separate 30-unit option does not lead to an associate degree and may not be recognized in other states.",
   "https://www.venturacollege.edu/departments/academic/nursing-science/advanced-placement"
  ],
  [
@@ -10649,7 +10649,8 @@ const info={
  "408": {
   "source": "https://chabotcollege.edu/nursing/lvn-to-rn.php",
   "ca": "t12",
-  "limited": true
+  "limited": true,
+  "paused": true
  },
  "409": {
   "source": "https://www.chaffey.edu/acc/hwa/hwa-academics/adn-lvn-rn.php",
@@ -10748,7 +10749,23 @@ const info={
   "source": "https://www.goldenwestcollege.edu/nursing/lvn-rvn-program/index.html",
   "age": "Seven years for sciences.",
   "ca": "t35",
-  "limited": true
+  "ranking": "Admission depends on open seats. The page does not publish a points system.",
+  "deadline": "The LVN-RN page gives no dates. The college\u2019s RN application periods are February 1\u201315 and July 1\u201315, 2027. Ask whether LVN-RN uses the same ones.",
+  "rules": {
+   "science": 2.75
+  },
+  "courses": {
+   "anatomy": {
+    "years": 7
+   },
+   "physiology": {
+    "years": 7
+   },
+   "microbiology": {
+    "years": 7
+   }
+  },
+  "extra": "https://www.goldenwestcollege.edu/nursing/application/index.html"
  },
  "422": {
   "source": "https://www.gurnick.edu/programs/lvn-bsn/",
@@ -10897,7 +10914,13 @@ const info={
  "442": {
   "source": "https://rcc.edu/assets/documents/academic/nursing/2026-2027/AdPlac_InfoSheet.pdf#page=1",
   "ca": "t73",
-  "limited": true
+  "deadline": "First business day of June to first business day of July for spring. First business day of October to first business day of November for fall.",
+  "progress": "Students with prerequisites in progress must turn in a grade verification form.",
+  "ranking": "Applicants are ranked by points out of 117, including up to 50 for GPA and 30 for the HESI exam. No waitlist.",
+  "rules": {
+   "science": 2.3,
+   "overall": 2
+  }
  },
  "443": {
   "source": "https://scc.losrios.edu/academics/nursing-program-details/lvn-to-rn-program-and-application-information",
@@ -10974,7 +10997,15 @@ const info={
  "450": {
   "source": "https://www.shastacollege.edu/academics/divisions-departments/health-sciences-hsup/health-sciences-programs/associate-degree-in-nursing-adn-program/adn-advanced-placement/",
   "ca": "t84",
-  "limited": true
+  "deadline": "June 1\u201323, 2027 and June 1\u201325, 2028. One application period a year.",
+  "progress": "No in-progress courses accepted.",
+  "ranking": "Submit a qualified multicriteria application. LVN placement then depends on open spaces and the college\u2019s priority policy.",
+  "rules": {
+   "science": 2.5,
+   "teas": 62
+  },
+  "extra": "https://www.shastacollege.edu/academics/divisions-departments/health-sciences-hsup/health-sciences-programs/associate-degree-in-nursing-adn-program/adn-information-sessions-application-eligibility-requirements/",
+  "third": "https://www.shastacollege.edu/academics/divisions-departments/health-sciences-hsup/health-sciences-programs/associate-degree-in-nursing-adn-program/adn-enrollment-through-multicriteria-selection-process/"
  },
  "451": {
   "deadline": "Spring 2028 \u00b7 Jul 12\u2013Sep 3, 2027.",
@@ -10994,7 +11025,13 @@ const info={
  "453": {
   "source": "https://www.venturacollege.edu/departments/academic/nursing-science/advanced-placement",
   "ca": "t92",
-  "limited": true
+  "deadline": "February 1\u201328 for fall. August 1\u201331 for spring.",
+  "ranking": "Placement depends on available space.",
+  "rules": {
+   "overall": 2.5,
+   "science": 2.5,
+   "teas": 62
+  }
  },
  "454": {
   "source": "https://collegenurse.com/approvals",
