@@ -208,7 +208,20 @@ const applications=(()=>{
   'CA|BSN|Unitek College|Bakersfield':{url:'https://www.unitekcollege.edu/application/',name:'Apply online',how:['Pick your campus on the form.']},
   'CA|BSN|Unitek College|Sacramento':{url:'https://www.unitekcollege.edu/application/',name:'Apply online',how:['Pick your campus on the form.']},
   'CA|BSN|Unitek College|San Jose':{url:'https://www.unitekcollege.edu/application/',name:'Apply online',how:['Pick your campus on the form.']},
-  'CA|BSN|Unitek College|Fresno':{url:'https://www.unitekcollege.edu/application/',name:'Apply online',how:['Pick your campus on the form.']}
+  'CA|BSN|Unitek College|Fresno':{url:'https://www.unitekcollege.edu/application/',name:'Apply online',how:['Pick your campus on the form.']},
+  'NV|ADN|Truckee Meadows Community College|Reno':{url:'https://www.tmcc.edu/nursing/adn/application',name:'Go to the application page',how:['Ask the school for the next dates.']},
+  'NV|LVN|College of Southern Nevada|Las Vegas':{url:'https://www.csn.edu/practical-nursing-program',name:'Go to the program page to apply',how:['Due March 1, 2027 for fall 2027.','Finish the Limited Entry Workshop first.']},
+  'NV|ADN|College of Southern Nevada|Las Vegas':{url:'https://www.csn.edu/nursing-associate-of-applied-science',name:'Go to the program page to apply',how:['Due March 1, 2027 for fall 2027. Late applications are not accepted.','Finish the Limited Entry Workshop first.']},
+  'NV|Bridge|College of Southern Nevada|Las Vegas':{url:'https://www.csn.edu/lpn-rn-bridge-aas',name:'Go to the program page to apply',how:['Due November 1 for spring, or June 1 for fall.']},
+  'NV|BSN|Nevada State University|Henderson':{url:'https://nsc.smartcatalogiq.com/en/2026-2027/undergraduate-catalog/son/admissions-requirements-to-the-nursing-program',name:'Go to the nursing admission page',dates:[['2027-02-01','2027-03-01'],['2027-06-01','2027-07-01']],how:['The first dates are for summer 2027. The second are for fall 2027.']},
+  'NV|BSN|University of Nevada-Las Vegas|Las Vegas':{url:'https://www.unlv.edu/nursing/undergraduate-studies',name:'Go to the nursing page to apply',how:['Due March 1 for summer, July 1 for fall and November 1 for spring.']},
+  'NV|MSN|University of Nevada-Las Vegas|Las Vegas':{url:'https://www.unlv.edu/graduatecollege/apply',name:'Go to the graduate application',how:['Ask the school for the deadline.']},
+  'NV|BSN|University of Nevada-Reno|Reno':{url:'https://nursingcas.liaisoncas.org/apply/',name:'Apply on NursingCAS',dates:[['2027-01-01','2027-02-08'],['2027-08-01','2027-09-07']],how:['The first dates are for fall 2027. The second are for spring 2028.','For fall 2027, take the TEAS by December 31, 2026.','Also apply to UNR.']},
+  'NV|BSN|Roseman University of Health Sciences|Henderson':{url:'https://nursingcas.liaisoncas.org/apply/',name:'Apply on NursingCAS',how:['Fall 2027 on campus closes May 28, 2027.','Hybrid closes March 26, 2027 for summer, or July 30, 2027 for fall.']},
+  'NV|BSN|Arizona College of Nursing|Las Vegas':{url:'https://apply.arizonacollege.edu/',name:'Apply online',how:['Meet with an admissions representative to start.']},
+  'NV|BSN|Unitek College|Reno':{url:'https://www.unitekcollege.edu/application/',name:'Apply online',how:['Pick your campus on the form.']},
+  'NV|LVN|Unitek College|Reno':{url:'https://www.unitekcollege.edu/application/',name:'Apply online',how:['Pick your campus on the form.']},
+  'NV|ADN|Western Nevada College|Carson City':{url:'https://catalog.wnc.edu/programs/RN-AAS',name:'Go to the nursing program page',yearly:[[[1,2],[4,1]]],how:['Apply to WNC first.']}
  }
  for(const city of ['Glendale','San Diego','Bakersfield','Riverside','West Covina'])all['CA|ADN|Marsha Fuerst School of Nursing|'+city]={url:'https://marshafuerst.com/nursing-application/',name:'Apply online',how:['The school does not list opening or closing dates. Call 1-888-740-9449 to ask about the next class.','After you apply, you attend an information session, an interview and a campus tour.']}
  return all

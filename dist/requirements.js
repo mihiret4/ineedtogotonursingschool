@@ -1523,6 +1523,117 @@ msn('Westmont College|Santa Barbara',{
  classes:['Anatomy with lab','Physiology with lab','Microbiology with lab','Any chemistry with lab','English Composition','Public Speaking','One behavioral science class, such as psychology','One social science class, such as sociology','Introduction to Statistics'],
  submit:['NursingCAS application','Official transcripts','Official TEAS score','Two recommendations from an employer, teacher or mentor','Personal statement'],
  after:clinical})
+// Nevada
+const nv=(name,lists)=>need([].concat(name).map(n=>'NV|'+n),lists)
+const noneListed={classNote:'We found no prerequisite classes listed for this program. Ask an advisor to confirm.',classes:['No prerequisite classes listed']}
+nv('ADN|Truckee Meadows Community College|Reno',{
+ eligibility:['2.75 GPA or higher in the nursing degree classes','HESI score of 75% or higher in each of the six sections. Take all six through TMCC.','NURS 130, or an approved alternative'],
+ classNote:'Finish these before you apply. The catalog does not list a minimum grade.',
+ classes:['BIOL 223 – Human Anatomy and Physiology I, 4 units','BIOL 224 – Human Anatomy and Physiology II, 4 units','BIOL 251 – General Microbiology, 4 units','MATH 124 – College Algebra or higher, 3 units'],
+ also:['BIOL 189 or BIOL 190, with lab – biology, 4 units','ENG 101 – Composition I, 3 units','ENG 102 – Composition II, 3 units','PSY 101 – General Psychology, 3 units','One humanities class, 3 units','One fine arts class, 3 units'],
+ alsoNote:'These are part of the degree.',
+ after:['Background check for clinical sites']})
+nv('LVN|College of Southern Nevada|Las Vegas',{
+ eligibility:['2.5 GPA or higher in the prerequisite classes','TEAS score of 60% or higher, from the last six years','Finished an accredited CNA program','Health Programs Orientation, advisor meeting and Limited Entry Workshop, all in the last two years'],
+ classNote:'C or better in each class. The sheet gives class numbers without full names.',
+ classes:['ENG 100, 101, 102, 110, 113 or 114 – English, 3 to 5 credits','MATH 120, 120E or higher – Math, 3 credits. MATH 122 and 123 do not count.','HHP 123 – Science, 4 credits. BIOL 223 also counts.','HHP 124 – Science, 1 credit. BIOL 224 also counts.'],
+ submit:['High school or college transcript showing you graduated','Proof you finished a CNA program','$20 application fee'],
+ after:['Active Nevada CNA certification by the end of the first semester']})
+nv('ADN|College of Southern Nevada|Las Vegas',{
+ eligibility:['2.5 GPA or higher in the prerequisite classes','TEAS scores of 75% or higher in reading, 75% or higher in math, 75% or higher in science and 70% or higher in English, from the last five years','Health Programs Orientation, advisor meeting and Limited Entry Workshop, all in the last two years'],
+ classNote:'C or better in each class. Biology must be from the last 7 years. Online biology labs count only from Nevada public colleges.',
+ classes:['BIOL 189 – Fundamentals of Life Science, 4 credits','BIOL 223 – Anatomy and Physiology I, 4 credits','BIOL 224 – Anatomy and Physiology II, 4 credits','ENG 100, 101, 110 or 113 – Composition, 3 credits','MATH 120, 120E or higher – Math, 3 credits. MATH 122 and 123 do not count.','PSY 101 – General Psychology, 3 credits'],
+ also:['BIOL 251, 4 credits','COM 101 or COM 215, 3 credits','SOC 101, 3 credits','U.S. and Nevada Constitution, 4 credits'],
+ alsoNote:'Finish BIOL 251 before the third semester. Communication and sociology are due before the fourth.',
+ submit:['Proof of every prerequisite','High school or college transcript showing you graduated','TEAS results','$20 application fee']})
+nv('Bridge|College of Southern Nevada|Las Vegas',{
+ eligibility:['Graduate of an approved practical nursing program','Current Nevada LPN license','2.5 GPA or higher in the prerequisite classes'],
+ classNote:'C or better in each class.',
+ classes:['BIOL 189 – Fundamentals of Life Science, 4 credits','BIOL 223 – Anatomy and Physiology I, 4 credits','BIOL 224 – Anatomy and Physiology II, 4 credits','ENG 100, 101 or 113 – Composition, 3 credits','MATH 120 or higher – Math, 3 credits. MATH 122 and 123 do not count.','PSY 101 – General Psychology, 3 credits'],
+ submit:['Application packet, sent to LP-RNBridgeAPP@CSN.edu','Nevada LPN license, sent to transfer.credit@csn.edu','Transcripts from other colleges','Proof of every prerequisite'],
+ after:['CPR card','Health insurance','Vaccine records and TB test','Physical exam']})
+nv('ADN|Great Basin College|Elko',{
+ eligibility:['TEAS composite score of 58.7% or higher','32 points or higher out of 44','Current Nevada CNA license'],
+ classNote:'An A or B earns 4 points and a C earns 2. The sheet gives class numbers without names.',
+ classes:['BIOL 223 – anatomy and physiology I','BIOL 224 – anatomy and physiology II','BIOL 251 – microbiology','MATH 120 or MATH 126 – math','PSY 101 – general psychology'],
+ submit:['Official grades from other colleges, sent to the GBC Registrar']})
+nv('Bridge|Great Basin College|Elko',{
+ eligibility:['Nevada LPN license, or both national and Nevada paramedic certification','One year of work as an LPN or paramedic','No entrance exam is listed'],
+ classNote:'An A or B earns 4 points and a C earns 2.',
+ classes:['BIOL 251 – microbiology. You need BIOL 100 or BIOL 190 first.','PSY 101 or PSY 208 – psychology'],
+ submit:['Official grades from other colleges, sent to the GBC Registrar']})
+nv('ADN|Western Nevada College|Carson City',{
+ eligibility:['TEAS results. There is no passing score, but higher scores earn points.','Current CNA certificate, or NURS 129 or NURS 130 in the last five years'],
+ classNote:'C or better in each class. C− does not count. Science must be from the last five years. 21 credits.',
+ classes:['BIOL 223 and BIOL 224 – Anatomy and Physiology I and II','Chemistry or cell biology','MATH 120, MATH 124 or higher – Math, 3 credits. STAT 152 also counts.','ENG 101 – English, 3 credits','PSY 101 – General Psychology, 3 credits'],
+ also:['BIOL 251 – microbiology, 4 credits','One more English class, 3 credits','U.S. and Nevada Constitutions, 3 credits: PSC 101, HIST 111 or CH 203'],
+ alsoNote:'C or better by the end of the fourth semester.',
+ submit:['WNC application and the nursing application','TEAS results','Transcripts from every college'],
+ after:['One-day orientation','Physical exam and vaccine records','American Heart Association BLS card','Health insurance','Background check and drug screen']})
+nv('BSN|Nevada State University|Henderson',{
+ eligibility:['2.5 GPA or higher overall','3.25 GPA or higher in the nursing program classes','TEAS score of 60% or higher overall and in reading, math, science and English, from the last two years'],
+ classNote:'C or better in each class. Biology must be from the last 7 years. The admission page names only the biology classes.',
+ classes:['BIOL 223 – Anatomy and Physiology I. Finish it before you apply.','BIOL 224 – Anatomy and Physiology II. It can be in progress.','BIOL 251 – Microbiology. It can be in progress.'],
+ submit:['The application','Current Degree Audit Report','TEAS scores'],
+ after:['Vaccine records and TB test','10-panel drug screen','CPR card','Background check','Physical exam','Health insurance']})
+nv('BSN|University of Nevada-Las Vegas|Las Vegas',{
+ eligibility:['3.0 GPA or higher overall','You must be a degree student at UNLV. Transfer students apply to UNLV one semester earlier.','Ask advising about the entrance exam. The current pages do not list one.'],
+ classNote:'Your last grade counts if you repeat a class. This list is from the 2026–27 transfer agreement and uses College of Southern Nevada numbers.',
+ classes:['BIOL 223 (KIN 223 at UNLV) – anatomy and physiology I, 4 credits, B or better','BIOL 224 (KIN 224 at UNLV) – anatomy and physiology II, 4 credits, B or better','BIOL 251 – microbiology, 4 credits, B or better','NURS 299, taken at UNLV, 3 credits, B or better','CHEM 108 – chemistry, 4 credits, C or better','STAT 152 – statistics, 3 credits, C or better','MATH 124 or 124E – math, 3 credits','BIOL 189 – life science, 4 credits','ENG 101 and ENG 102 – composition, 6 credits','COM 101 – communication, 3 credits','PSY 101 – psychology, 3 credits','SOC 101 – sociology, 3 credits'],
+ submit:['UNLV application','The BSN application'],
+ after:['Orientation','Background check and drug screen','Vaccine records','CPR card']})
+nv('MSN|University of Nevada-Las Vegas|Las Vegas',{
+ eligibility:['Finish every prerequisite before you start'],
+ classNote:'We could not read the class list. It is on UNLV’s catalog page for the MSN. Questions: nursing.demsn@unlv.edu.',
+ classes:['No class names or numbers found'],
+ submit:['UNLV Graduate College application']})
+nv('BSN|University of Nevada-Reno|Reno',{
+ eligibility:['2.8 GPA or higher in the required classes','TEAS score of 65% or higher, from the year before you apply. You get two attempts and the latest one counts.'],
+ classNote:'C or better in each class. The page gives class numbers without full names.',
+ classes:['BIOL 223A and L – anatomy and physiology I','BIOL 224A and L – anatomy and physiology II','BIOL 251A and L – microbiology','CHEM 121A and L – chemistry','MATH 126 or higher – math','NUTR 223 – nutrition','HDFS 201 – human development','NURS 407','One communication class'],
+ also:['ENGL 102','CH 201 or CH 202','CH 203 or U.S. Constitution','PSC 100 or Nevada Constitution','PSY 101, ANTH 101, SOC 101 or WMST 101','One fine arts class (CO7)','One global context class (CO11)','One capstone class (CO13)','Statistics'],
+ alsoNote:'C− or better in each.',
+ submit:['UNR application','NursingCAS application','Official transcripts, sent to both UNR and NursingCAS','TEAS transcript, sent by ATI to “U of NV Reno”','Professional attributes reflection and worksheets']})
+nv('BSN|Roseman University of Health Sciences|Henderson',{
+ eligibility:['2.75 GPA or higher','TEAS score of 58.7% or higher, from the last 12 months. You get up to three attempts a year.','An interview, with a short writing sample'],
+ classNote:'C or better in each class. 49 credits. The school gives subjects, not class numbers.',
+ classes:['Science, 16 credits, with 12 in anatomy, physiology and microbiology with labs','Statistics, 3 credits','English composition, 6 credits','Social science, 6 credits','Humanities, 6 credits','U.S. or Nevada Constitution, 3 credits','Electives, 9 credits'],
+ submit:['NursingCAS application and fee','Transcripts','TEAS results, sent by ATI','Social Security number, for the background check'],
+ after:['$250 deposit within 14 days','Background check']})
+nv('BSN|Grand Canyon University|Henderson',{
+ eligibility:['A bachelor’s degree in another field, or at least 60 college credits, depending on the site','3.0 GPA or higher in your last 60 credits','3.25 GPA or higher in the prerequisites','HESI A2: 80% or higher in reading, vocabulary and grammar, 80% or higher in math, and 75% or higher in anatomy and physiology. You get up to four attempts.'],
+ classNote:'C or better in each class, from the last 7 years. 24 credits.',
+ classes:['BIO-202 and 202L – Human Anatomy and Physiology II with lab, 4 credits','BIO-205 and 205L – Microbiology with lab, 4 credits','BIO-319 – Applied Nutrition, 4 credits','BIO-322 – Applied Pathophysiology, 4 credits','CHM-101 and 101L – General, Organic and Biochemistry with lab, 4 credits','PSY-357 – Lifespan Development, 4 credits'],
+ submit:['The online application','Official transcripts from every college','HESI A2 scores','GCU background check','Fingerprint clearance card, if your state needs one'],
+ after:['Drug screen before your first clinical']})
+nv('BSN|Arizona College of Nursing|Las Vegas',{
+ eligibility:['2.75 GPA or higher from high school or college. This is waived if your HESI A2 score is 75% or higher.','HESI A2 weighted score of 60% or higher','High school diploma or GED'],
+ classNote:'You take general education at the school. Earlier college classes may transfer.',classes:['No prerequisite classes listed'],
+ submit:['The online application','High school or college transcripts']})
+nv(['ADN|Carrington College|Las Vegas','ADN|Carrington College|Reno'],{
+ eligibility:['TEAS combined score of 58% or higher','One associate degree nursing information session'],...noneListed,
+ after:['Vaccine records']})
+nv('BSN|Chamberlain University|Las Vegas',{
+ eligibility:['HESI A2, TEAS, ACT or SAT results from the last five years. The page does not list a passing score.','High school diploma or GED'],
+ classNote:'The school says you do not need any classes first.',classes:['No prerequisite classes needed'],
+ submit:['The application','Transcripts from every school','Test results'],
+ after:['Drug screen, background check and fingerprints']})
+nv('ADN|Galen College of Nursing|Las Vegas',{
+ eligibility:['One of these from the last five years: ACT 19 or higher, SAT 1030 or higher, PAX 95 or higher, or TEAS 55 or higher. A bachelor’s degree may also count.','High school diploma or GED'],...noneListed})
+nv('BSN|Galen College of Nursing|Las Vegas',{
+ eligibility:['One of these from the last five years: ACT 20 or higher, SAT 1100 or higher, PAX 101 or higher, or TEAS 58.7 or higher. A bachelor’s degree may also count.','High school diploma or GED'],...noneListed})
+nv('Bridge|Galen College of Nursing|Las Vegas',{
+ eligibility:['A practical nursing license','ACT, SAT, HESI A2 or TEAS. No Las Vegas score is listed.'],...noneListed})
+nv('ADN|Nevada Career Institute|Las Vegas',{
+ eligibility:['Wonderlic Scholastic Level Exam. The passing score is not published.','High school diploma or equivalent'],...noneListed,
+ submit:['Proof of high school completion','$100 application fee']})
+nv('LVN|Unitek College|Reno',{
+ eligibility:['Age 17 or older','High school diploma or GED','An entrance exam. The page does not list a passing score.'],
+ classNote:'75% or higher. You may retake it once.',classes:['The school’s own practical nursing prerequisite course'],
+ submit:['The application','Proof of high school completion','Valid ID','Social Security number or federal tax ID']})
+nv('BSN|Unitek College|Reno',{
+ eligibility:['Age 17 or older','High school diploma or GED','An entrance exam and interview. The page does not list a passing score.'],...noneListed,
+ submit:['The application','Proof of high school completion','Valid ID','Social Security number or federal tax ID']})
 })()
 const requirementSections=[['eligibility','What you need to apply'],['classes','Classes you need','classNote'],['also','Other classes','alsoNote'],['submit','What to send in'],['after','After you are accepted']]
 const requirementsFor=i=>requirementLists[[rows[i][0],rows[i][3],rows[i][1],rows[i][2]].join('|')]
