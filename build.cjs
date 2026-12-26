@@ -1,5 +1,5 @@
 const fs=require('fs')
-const files=['data','listings','articles','codes','match','sac','california','app'].map(x=>fs.readFileSync('dist/'+x+'.js','utf8')).join(';\n')
+const files=['data','listings','details','articles','codes','match','sac','california','app'].map(x=>fs.readFileSync('dist/'+x+'.js','utf8')).join(';\n')
 eval(files+';('+build.toString()+')()')
 function build(){
 let urls=[]
@@ -10,7 +10,7 @@ function page(url,title,desc,html,wide=false){
 let name=url||'index'
 urls.push('/'+url)
 fs.mkdirSync('dist/blog',{recursive:true})
-fs.writeFileSync('dist/'+name+'.html',`<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${title} | I Need to Go to Nursing School</title><meta name="description" content="${escapeText(desc)}"><link rel="stylesheet" href="/style.css"><link rel="icon" href="/icon.svg">${analytics}</head><body>${header}<main class="${wide?'':'wrap page'}">${html}</main>${footer}<script src="/data.js"></script><script src="/listings.js"></script><script src="/articles.js"></script><script src="/codes.js"></script><script src="/match.js"></script><script src="/sac.js"></script><script src="/california.js"></script><script src="/app.js"></script></body></html>`)
+fs.writeFileSync('dist/'+name+'.html',`<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${title} | I Need to Go to Nursing School</title><meta name="description" content="${escapeText(desc)}"><link rel="stylesheet" href="/style.css"><link rel="icon" href="/icon.svg">${analytics}</head><body>${header}<main class="${wide?'':'wrap page'}">${html}</main>${footer}<script src="/data.js"></script><script src="/listings.js"></script><script src="/details.js"></script><script src="/articles.js"></script><script src="/codes.js"></script><script src="/match.js"></script><script src="/sac.js"></script><script src="/california.js"></script><script src="/app.js"></script></body></html>`)
 }
 fs.writeFileSync('dist/icon.svg',brand.match(/<svg.*?<\/svg>/)[0].replace('<svg','<svg xmlns="http://www.w3.org/2000/svg" fill="none"'))
 page('','Compare Nursing School Admission Requirements by State','Find nursing schools by state, city and pathway. Compare prerequisites, GPA and entrance exams for LVN, LPN, ADN, BSN and bridge programs.',home(),true)

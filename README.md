@@ -6,6 +6,7 @@ A directory that helps nursing students compare admission requirements, deadline
 
 - `dist/` is the website. It holds the source files (`app.js`, `data.js`, `style.css` and others) and the pages built from them.
 - `dist/listings.js` holds the basic listings outside California: school, city, program type and website.
+- `dist/details.js` holds the entry requirements we have checked for programs in `listings.js`.
 - `build.cjs` builds the pages in `dist/`.
 - `test.cjs` checks the data, links and calculators.
 - `California-review.csv` lists the California programs and which ones still need checking.
