@@ -139,6 +139,7 @@ for(let k in requirementLists){
  assert(lists.classes?.length&&lists.classNote,k)
  const names=requirementSections.flat()
  for(let part in lists){assert(names.includes(part),k+' '+part);for(let text of [].concat(lists[part]))assert(text&&!/[<>"]/.test(text),k+' '+text)}
+ for(let text of [...lists.classes,...lists.also||[]])assert(!/\\b[A-Z&]{2,} [A-Z]?\\d+[A-Z]* [A-Z][a-z]/.test(text),k+' needs a dash: '+text)
  assert(prerequisites(found[0]).includes(lists.classes[0]),k)
 }
 console.log('National listings complete and unique')
