@@ -4222,19 +4222,24 @@ function caMerit(g,e,n){
  let threshold=meritTable[Number(g).toFixed(1)]?.[n]
  return 'Merit index '+(1.181*g+.16*e-.568*n).toFixed(3)+' · '+(Number(g)===Number(Number(g).toFixed(1))&&threshold!=null?'Chart minimum '+threshold+'% · '+(+e>=threshold?'meets chart score':'below chart score'):'No exact row in the chart. Ask admissions for your threshold.')
 }
+const rubricFields=r=>r.fields.map(([l,opts],j)=>'<label>'+escapeText(l)+(Array.isArray(opts)?'<select>'+(opts.length===1&&r.key!=='b77'?'':'<option value="">Choose or leave blank</option>')+opts.map(([v,t])=>'<option value="'+v+'">'+escapeText(String(t))+' ('+v+' pts)</option>').join('')+'</select>':'<input type="number" min="'+(r.key==='b51'?62:0)+'" max="'+opts+'" step="any" placeholder="Up to '+opts+'">')+'</label>').join('')
+function rubricResult(r,values){
+ const score=caScore(r,values)
+ return score.error||(score.missing?'Subtotal · ':'Estimate · ')+score.points+' / '+r.max+' points'+(score.missing?' · '+score.missing+' unanswered':'')
+}
 function initCalifornia(){
  const r=caLookup.get(params.get('program'))
  if(!r)return
  const i=ids.find(j=>info[j]?.ca===r.key),x=info[i],m=document.querySelector('main')
- const fields=r.key==='b0'?['Cumulative GPA (2–4)','Exam percent (0–100)','Science repeats'].map((l,j)=>'<label>'+l+'<input type="number" min="0" step="'+(j===2?1:'any')+'"></label>').join(''):r.fields.map(([l,opts],j)=>'<label>'+escapeText(l)+(Array.isArray(opts)?'<select>'+(opts.length===1&&r.key!=='b77'?'':'<option value="">Choose or leave blank</option>')+opts.map(([v,t])=>'<option value="'+v+'">'+escapeText(String(t))+' ('+v+' pts)</option>').join('')+'</select>':'<input type="number" min="'+(r.key==='b51'?62:0)+'" max="'+opts+'" step="any" placeholder="Up to '+opts+'">')+'</label>').join('')
+ const fields=r.key==='b0'?['Cumulative GPA (2–4)','Exam percent (0–100)','Science repeats'].map((l,j)=>'<label>'+l+'<input type="number" min="0" step="'+(j===2?1:'any')+'"></label>').join(''):rubricFields(r)
  m.innerHTML=caIndexLink+'<h1>'+rows[i][1]+'</h1><span class="tag">'+types[rows[i][3]]+'</span><p>'+escapeText(r.note)+'</p><div class="flex"><a class="link" target="_blank" rel="noopener" href="'+r.url+'">Read the scoring rules</a><button class="link" onclick="detail('+i+')">Full requirements</button></div><section class="box"><h3>How selection works</h3><p>'+ruleValues(i)[5]+'</p><p>'+ruleValues(i)[3]+'</p><p>'+ruleValues(i)[4]+'</p></section><form class="box" id="ca-form"><h3>Your worksheet</h3><p>Only select a band you qualify for. Leave unknowns blank. A subtotal may exclude required items or school review.</p><div class="inputs">'+fields+'</div><div class="line"><strong aria-live="polite" id="ca-result"></strong><button type="reset" class="link">Reset</button></div></form><p>'+context(i)+'</p><p>This estimate cannot establish eligibility, rank among current applicants or admission probability. Confirm the rubric for your entry term.</p>'+official(i)
  let f=document.getElementById('ca-form'),out=document.getElementById('ca-result')
  function update(){
   let inputs=[...f.querySelectorAll('input,select')],v=inputs.map(el=>el.value)
   if(inputs.some(el=>el.validity.badInput)){out.textContent='Check your entries.';return}
   if(r.key==='b0'){out.textContent=caMerit(...v);return}
-  let score=caScore(r,v)
-  out.textContent=score.error||((score.missing?'Subtotal · ':'Estimate · ')+score.points+' / '+r.max+' points'+(score.missing?' · '+score.missing+' unanswered':r.key==='b68'?score.points>=85?' · at or above the fall 2026 ranked range minimum':score.points>=70?' · within the fall 2026 lottery range':' · below both fall 2026 ranges':r.key==='b133'?' · '+(score.points-67)+' vs fall 2024 cutoff':r.key==='b77'?score.points>=75?' · meets lottery point threshold':' · below lottery point threshold':''))
+  const score=caScore(r,v)
+  out.textContent=rubricResult(r,v)+(score.error||score.missing||!pastScores[r.key]?'':' · '+scoreChance(r.key,score.points))
  }
  f.oninput=update;f.onreset=()=>setTimeout(update);f.onsubmit=e=>e.preventDefault();update()
 }
