@@ -1490,7 +1490,7 @@ const rows=[
   "Chico",
   "BSN",
   "3.0 cumulative, 3.5 prerequisites",
-  "Casper from fall 2026",
+  "Casper required. TEAS is not used.",
   "Complete at least three courses each in science, foundation and health studies before applying.",
   "The school may consider the last 60 units for cumulative GPA eligibility. Check the intake-specific testing policy. Each science needs a lab and four semester or five quarter units. No survey or introductory courses. Transferable online labs accepted. Highest repeat grade for eligibility.",
   "https://www.csuchico.edu/_assets/documents/office/nsci/admission-criteria-point-fall2026.pdf#page=1"
@@ -1831,7 +1831,7 @@ const rows=[
   "Los Angeles",
   "ADN",
   "2.5 GPA. College transcript at 12 semester or 16 quarter credits, otherwise high school.",
-  "HESI or 58.7 cumulative TEAS in California.",
+  "The program page lists HESI \u00b7 75%. The catalog also lists a TEAS option at 58.7 in California, so confirm.",
   "Interview with nursing faculty or program director. GED without college credit is assigned 2.5.",
   "California admissions criteria differ from Texas.",
   "https://americancareercollege.edu/catalog/current/licensurecertification-requirements/admissions-information/additional-admission-requirements-for-programs/additional-admissions-requirements-for-associate-degree-programs"
@@ -1887,7 +1887,7 @@ const rows=[
   "ADN",
   "Confirm with admissions",
   "HESI Admission Assessment 75% cumulative.",
-  "High school diploma or GED and college application.",
+  "High school diploma or GED and college application. The college says no prerequisite courses are required.",
   "Confirm requirements for your campus and intake before applying.",
   "https://californiacareercollege.edu/associate-degree-in-nursing-program/"
  ],
@@ -1897,7 +1897,7 @@ const rows=[
   "Rancho Mirage",
   "ADN",
   "Confirm with admissions",
-  "NEX for ADN. NACE for the vocational nurse bridge.",
+  "NEX entrance exam for the RN program. NACE for the vocational nurse bridge. The passing scores are not published.",
   "Admissions interview and a passing entrance score. Verify any additional science requirements with an advisor.",
   "Confirm requirements for your campus and intake before applying.",
   "https://cnei.edu/registered-nurse-rn-program/"
@@ -2106,7 +2106,7 @@ const rows=[
   "Monterey Park",
   "ADN",
   "2.5 cumulative and science.",
-  "ATI TEAS 7, 62% in each of the four sections.",
+  "ATI TEAS 7, 62% in each of the four sections. Only your first score counts.",
   "Age 18 or older. Anatomy and physiology labs or approved combined coursework.",
   "Confirm requirements for your campus and intake before applying.",
   "https://www.elac.edu/academics/pathways/hs/nursing-dept/eligibility-requirements"
@@ -2138,11 +2138,11 @@ const rows=[
   "Fresno City College",
   "Fresno",
   "ADN",
-  "2024\u201325 guide lists 2.5 across prerequisites and general education. Confirm current requirements.",
-  "Prior guide required TEAS 62% and allowed two attempts.",
-  "Check the current equivalents of eight program prerequisites plus associate general education.",
-  "Historical school sheet. Verify the current intake before relying on these details.",
-  "https://www.fresnocitycollege.edu/uploaded-files/documents/academics/major-sheets/2024-2025/aa-as/registered-nursing-as.pdf#page=2"
+  "2.5 across the eight prerequisites and required general education",
+  "ATI TEAS \u00b7 62%. Two attempts at most, 90 days apart.",
+  "Eight prerequisites: BIOL 31, CHEM 3A, anatomy and physiology, English, statistics or transfer math, psychology, and sociology or anthropology.",
+  "You must reapply each year. Course substitutions can take two to three months.",
+  "https://www.fresnocitycollege.edu/academics/divisions/apa-division/registered-nursing/rn-apply.html"
  ],
  [
   "CA",
@@ -2260,7 +2260,7 @@ const rows=[
   "Los Angeles",
   "ADN",
   "2.5 combined science and 2.5 cumulative.",
-  "TEAS 7 score of 62% or higher.",
+  "ATI TEAS \u00b7 62% composite. If you do not pass, finish a remediation plan within one year before a retake.",
   "Minimum age 18. Upload all college transcripts and supporting documentation.",
   "Confirm requirements for your campus and intake before applying.",
   "https://www.lacc.edu/academics/pathways/hs/nursing-dept/admission-requirements"
@@ -2281,9 +2281,9 @@ const rows=[
   "Los Angeles Harbor College",
   "Wilmington",
   "ADN",
-  "Confirm with admissions",
-  "TEAS 62% on first attempt. Independent test must be complete by deadline.",
-  "Use the current cycle application forms and upload all required documents.",
+  "2.5 cumulative and 2.5 science",
+  "TEAS 7 \u00b7 62% on your first attempt. If you do not pass at Harbor, one retake may be allowed after remediation.",
+  "Anatomy, physiology, microbiology, English 101, Psychology 1 and 41, and math. Attend an information session.",
   "Confirm requirements for your campus and intake before applying.",
   "https://www.lahc.edu/academics/pathways/hhsps/nursing/prospective-students"
  ],
@@ -2292,9 +2292,9 @@ const rows=[
   "Los Angeles Pierce College",
   "Woodland Hills",
   "ADN",
-  "2.5 biology and 2.5 across prerequisites.",
-  "TEAS page specifies 62% per category. Confirm section and composite requirements.",
-  "Anatomy, physiology, microbiology and Math 125 placement or equivalent.",
+  "2.5 science and 2.5 cumulative",
+  "TEAS 7 \u00b7 62% in all four sections on your first attempt. One retake after remediation is possible only if you tested at Pierce.",
+  "Anatomy, physiology, microbiology, general psychology, lifespan psychology, English 101 and Math 125 or higher. Science labs must be in person.",
   "Confirm requirements for your campus and intake before applying.",
   "https://www.lapc.edu/academics/pathways/stem/nursing/application-requirements"
  ],
@@ -2303,7 +2303,7 @@ const rows=[
   "Los Angeles Southwest College",
   "Los Angeles",
   "ADN",
-  "2.5 science and overall prerequisite GPA.",
+  "2.5 in the sciences and 2.5 in associate degree general education",
   "ATI TEAS 7, first attempt 62%. Additional conditions apply to retests.",
   "Attend the mandatory application session and obtain counselor GPA verification.",
   "Confirm requirements for your campus and intake before applying.",
@@ -2315,9 +2315,9 @@ const rows=[
   "Los Angeles",
   "ADN",
   "2.5 cumulative and science",
-  "TEAS 7 \u00b7 62%",
-  "Check the program checklist.",
-  "After remediation, one exam retake is allowed.",
+  "TEAS 7 \u00b7 62%. Two attempts at most. The second needs 62% in each section.",
+  "Anatomy, physiology and microbiology with labs, English composition, introductory psychology and lifespan psychology.",
+  "The nursing page says the waitlist is 3 to 4 semesters. Parts of that page are old, so confirm.",
   "https://www.lattc.edu/academics/aos/nursing-registered"
  ],
  [
@@ -2326,8 +2326,8 @@ const rows=[
   "Valley Glen",
   "ADN",
   "Confirm with admissions",
-  "Confirm with admissions",
-  "First five courses total at least 16 semester or 24 quarter units. Submit external transcripts to the college before counseling review.",
+  "The program page lists TEAS 7 at 62% and accepts only the first score. That page shows 2024 dates, so confirm.",
+  "Anatomy, physiology, microbiology, English 101, Psychology 1 and 41, chemistry with lab and transfer-level math placement. Labs must be in person.",
   "Confirm requirements for your campus and intake before applying.",
   "https://www.lavc.edu/academics/pathways/hps/nursing-program"
  ],
@@ -2807,13 +2807,13 @@ const rows=[
  [
   "CA",
   "Angeles University",
-  "Los Angeles",
+  "Glendale",
   "BSN",
   "Confirm with admissions",
-  "Transfer science credit requires TEAS 60% overall and 54% science.",
+  "TEAS \u00b7 60% overall to enter the program. Transferring science credit also needs 54% in science.",
   "Anatomy, physiology and microbiology with labs. Intermediate algebra and biostatistics for math transfer.",
-  "Board lists Angeles University. The Angeles College catalog describes transfer credit, not guaranteed admission. Confirm the current catalog.",
-  "https://www.angelescollege.edu/wp-content/SchoolCatalog.pdf#page=184"
+  "The university\u2019s site lists the BSN at its Glendale campus. Confirm transfer credit rules in the current catalog.",
+  "https://angelesuniversity.edu/degrees-programs/bachelor-of-science-in-nursing-program/"
  ],
  [
   "CA",
@@ -3162,7 +3162,7 @@ const rows=[
   "Irvine",
   "BSN",
   "Transfer \u00b7 cumulative UC-transferable GPA 3.0",
-  "Confirm with admissions",
+  "TEAS and HESI are not required.",
   "Transfers complete general chemistry for one year, biology with lab, genetics, human physiology with lab, microbiology with lab, anatomy with lab and statistics.",
   "Consult the Nursing Science major section of the transfer requirements.",
   "https://www.admissions.uci.edu/apply/transfer-students/requirements.php"
@@ -3208,7 +3208,7 @@ const rows=[
   "Confirm with admissions",
   "HESI 76, TEAS 52, SAT 835 or ACT 16 within three years of enrollment.",
   "High school completion or equivalent and admissions interview.",
-  "California criteria apply to BSN and LVN-to-BSN. Foreign credentials require approved evaluation.",
+  "Two exam attempts at least one week apart. After that, wait one month and show remediation. Foreign credentials require approved evaluation.",
   "https://westcoastuniversity.edu/programs/bachelor-science-nursing/los-angeles"
  ],
  [
@@ -3316,8 +3316,8 @@ const rows=[
   "San Francisco",
   "MSN",
   "3.0 last 60 semester units",
-  "Confirm with admissions",
-  "California residents only. Bachelor\u2019s degree from a regionally accredited institution and evidence of healthcare experience.",
+  "No admission test is listed.",
+  "California residents only. Bachelor\u2019s degree, health-related work or volunteer experience and three references. Anatomy, physiology, chemistry and microbiology with labs, plus statistics.",
   "Confirm requirements for your campus and intake before applying.",
   "https://www.nursing.sfsu.edu/elmsn"
  ],
@@ -3337,11 +3337,11 @@ const rows=[
   "University of California, Irvine",
   "Irvine",
   "MSN",
-  "3.0 bachelor\u2019s in the fall 2025 guide",
-  "Confirm with admissions",
-  "Non-nursing bachelor\u2019s. Historical information session only. Verify the current criteria with the nursing school.",
-  "Confirm requirements for your campus and intake before applying.",
-  "https://nursing.uci.edu/files/2025/07/Fall25_MEPN-Info-Session_SelfGuided.pdf#page=13"
+  "3.0 cumulative in your bachelor\u2019s degree",
+  "No nursing entrance test is listed.",
+  "Bachelor\u2019s degree, statistics, psychology, sociology or cultural anthropology, anatomy, physiology and microbiology with labs, and chemistry. Online courses and labs are accepted.",
+  "Letters of recommendation are not used. A virtual interview may be required.",
+  "https://nursing.uci.edu/degrees-and-programs/masters-entry-program-in-nursing/admissions/"
  ],
  [
   "CA",
@@ -3372,9 +3372,9 @@ const rows=[
   "MSN",
   "3.0 cumulative undergraduate",
   "Confirm with admissions",
-  "Accredited non-nursing bachelor\u2019s degree. Allow time for official documents to arrive.",
+  "Accredited non-nursing bachelor\u2019s degree, two letters of recommendation, personal statement and r\u00e9sum\u00e9 through NursingCAS.",
   "Confirm requirements for your campus and intake before applying.",
-  "https://palace.sandiego.edu/nursing/programs/masters/mepn/admissions.php"
+  "https://www.sandiego.edu/nursing/programs/masters/mepn/admissions.php"
  ],
  [
   "CA",
@@ -3392,9 +3392,9 @@ const rows=[
   "University of the Pacific",
   "Sacramento",
   "MSN",
-  "3.2 prerequisite",
-  "Confirm with admissions",
-  "NursingCAS transcripts, accredited bachelor\u2019s degree and three academic or professional references.",
+  "3.0 overall, 3.2 in the last 60 units and 3.2 in prerequisites",
+  "No standardized test is listed. The faculty interview includes a one-hour writing portion.",
+  "Bachelor\u2019s degree, three references, anatomy, physiology and microbiology with labs, statistics, nutrition, sociology, psychology and six units of communication.",
   "Confirm requirements for your campus and intake before applying.",
   "https://www.pacific.edu/healthsciences/programs/nursing/admission"
  ],
@@ -3405,7 +3405,7 @@ const rows=[
   "MSN",
   "2.75 minimum",
   "TEAS listed in fee schedule. Confirm cutoff.",
-  "Bachelor\u2019s or higher in any field. Confirm which prerequisites are required for your cohort.",
+  "Bachelor\u2019s or higher in any field. Nine prerequisites including chemistry, anatomy and physiology I and II, and microbiology with labs, psychology and statistics.",
   "Confirm requirements for your campus and intake before applying.",
   "https://www.westcliff.edu/nursing/elm/"
  ],
@@ -5987,14 +5987,13 @@ const info={
     "years": 7
    }
   },
-  "extra": "https://www.csuchico.edu/nurs/_assets/documents/frequently-asked-questions.pdf#page=1",
+  "extra": "https://www.csuchico.edu/_assets/documents/office/nsci/admission-criteria-point.pdf",
   "source": "https://www.csuchico.edu/_assets/documents/office/nsci/admission-criteria-point-fall2026.pdf#page=1",
   "deadline": "NursingCAS runs January 1\u2013March 1 for fall and August 15\u2013October 8 for spring. Casper has separate test dates.",
   "progress": "Complete at least three of four courses in each group by application, totaling nine of twelve prerequisites.",
-  "ranking": "Fall 2026 criteria give experience credit based on documented hours, credentials and employment. Local or Chico State preference may also apply.",
+  "ranking": "Points decide who is offered a seat. Casper up to 30%, health experience up to 30%, local or Chico State preference up to 30%, second language up to 5% and military service 5%.",
   "datesURL": "https://www.csuchico.edu/academics/college/natural-sciences/departments/school-nursing/bsn.shtml",
   "ca": "b106",
-  "recheck": true,
   "alternate": "https://www.csuchico.edu/academics/college/natural-sciences/departments/school-nursing/bsn.shtml"
  },
  "136": {
@@ -7612,7 +7611,7 @@ const info={
  },
  "166": {
   "source": "https://americancareercollege.edu/catalog/current/licensurecertification-requirements/admissions-information/additional-admission-requirements-for-programs/additional-admissions-requirements-for-associate-degree-programs",
-  "extra": "https://americancareercollege.edu/catalog/current/licensurecertification-requirements/admissions-information/teas-testing-policy",
+  "extra": "https://americancareercollege.edu/programs/associates-degree-nursing",
   "rules": {},
   "ca": "b1",
   "limited": true
@@ -7712,7 +7711,6 @@ const info={
   "courses": {},
   "ca": "b8",
   "limited": true,
-  "recheck": true,
   "alternate": "https://cnei.edu/admission-requirements/"
  },
  "173": {
@@ -8044,8 +8042,8 @@ const info={
   "extra": "https://www.elac.edu/academics/pathways/hs/nursing-dept/faq",
   "grade": "C minimum on prerequisites.",
   "progress": "Prerequisites must be complete.",
-  "ranking": "Point-based review.",
-  "deadline": "Fall and spring cycles. Check current application dates.",
+  "ranking": "Seats are filled by the college\u2019s multicriteria worksheet. No waitlist is kept.",
+  "deadline": "Twice a year. The last period shown was August 25\u2013September 29, 2025 for spring 2026. Check for current dates.",
   "rules": {
    "overall": 2.5,
    "science": 2.5,
@@ -8066,7 +8064,7 @@ const info={
    }
   },
   "ca": "b29",
-  "recheck": true
+  "datesURL": "https://www.elac.edu/academics/pathways/hs/nursing-dept/application"
  },
  "192": {
   "source": "https://www.elcamino.edu/academics/divisions/health-care/nursing/entrance-requirements.php",
@@ -8109,12 +8107,27 @@ const info={
   "ca": "b31"
  },
  "194": {
-  "source": "https://www.fresnocitycollege.edu/uploaded-files/documents/academics/major-sheets/2024-2025/aa-as/registered-nursing-as.pdf#page=2",
-  "extra": "https://www.fresnocitycollege.edu/uploaded-files/documents/academics/major-sheets/2024-2025/aa-as/nursing-info-sheet_2024-2025.pdf#page=1",
-  "ranking": "Prior guide describes a modified lottery.",
-  "rules": {},
+  "source": "https://www.fresnocitycollege.edu/academics/divisions/apa-division/registered-nursing/rn-apply.html",
+  "extra": "https://www.fresnocitycollege.edu/academics/divisions/apa-division/registered-nursing/rn%20teas%20.html",
+  "ranking": "You need at least 50 points on the screening rubric. Seats are then filled partly by highest points and partly at random.",
+  "rules": {
+   "teas": 62
+  },
   "ca": "b32",
-  "recheck": true
+  "deadline": "The last listed period was January 14\u2013February 11, 2026. The 2027 dates were not on the page.",
+  "grade": "C or better in each prerequisite.",
+  "progress": "No in-progress courses.",
+  "courses": {
+   "anatomy": {
+    "grade": "C"
+   },
+   "physiology": {
+    "grade": "C"
+   },
+   "microbiology": {
+    "grade": "C"
+   }
+  }
  },
  "195": {
   "source": "https://www.gavilan.edu/academic/nursing/adn-admission-info.php",
@@ -8320,16 +8333,27 @@ const info={
  "205": {
   "source": "https://www.lacc.edu/academics/pathways/hs/nursing-dept/admission-requirements",
   "extra": "https://www.lacc.edu/academics/pathways/hs/nursing-dept/faq",
-  "progress": "Prerequisite and eligibility conditions due by published deadlines. General education corequisites are recommended before entry.",
+  "progress": "Prerequisites must be completed before the filing period.",
   "deadline": "Two filing windows per year. Confirm current dates.",
   "rules": {
    "overall": 2.5,
    "science": 2.5,
    "teas": 62
   },
-  "courses": {},
+  "courses": {
+   "anatomy": {
+    "grade": "C"
+   },
+   "physiology": {
+    "grade": "C"
+   },
+   "microbiology": {
+    "grade": "C"
+   }
+  },
   "ca": "b44",
-  "recheck": true
+  "grade": "C or better in each prerequisite, posted on your transcript.",
+  "ranking": "Approved applications go into a random lottery."
  },
  "206": {
   "source": "https://www.dhs.lacounty.gov/es/college-of-nursing-and-allied-health/home/school-of-nursing/prospective-students/prospective-student-admission-requirements/",
@@ -8359,21 +8383,42 @@ const info={
  "207": {
   "source": "https://www.lahc.edu/academics/pathways/hhsps/nursing/prospective-students",
   "extra": "https://www.lahc.edu/academics/pathways/hhsps/nursing/prospective-students/multi-criteria",
-  "ranking": "Half of seats use multi-criteria review and half use random selection.",
+  "ranking": "Half of seats use a 75-point review and half use a random lottery. TEAS up to 20 points, science GPA 15 and cumulative GPA 15.",
   "deadline": "Fall 2027 \u00b7 Feb 1\u201319, 2027 at 4:30 pm.",
-  "rules": {},
-  "courses": {},
+  "rules": {
+   "overall": 2.5,
+   "science": 2.5,
+   "teas": 62
+  },
+  "courses": {
+   "anatomy": {
+    "grade": "C"
+   },
+   "physiology": {
+    "grade": "C"
+   },
+   "microbiology": {
+    "grade": "C"
+   }
+  },
   "ca": "b46",
-  "recheck": true
+  "grade": "C or better. C minus is not accepted. Only one D or F repeat across the three sciences.",
+  "age": "No recency requirement.",
+  "progress": "No in-progress courses.",
+  "datesURL": "https://www.lahc.edu/academics/pathways/hhsps/nursing/prospective-students"
  },
  "208": {
   "source": "https://www.lapc.edu/academics/pathways/stem/nursing/application-requirements",
   "extra": "https://www.lapc.edu/academics/pathways/stem/nursing/admissions",
-  "grade": "C minimum in the sciences. No more than one science repeat.",
+  "grade": "C or better in the sciences and English 101. One repeat of each science at most. A withdrawal counts as an attempt.",
   "ranking": "Eligible applicants enter a random lottery.",
   "rules": {
+   "overall": 2.5,
    "science": 2.5,
-   "prereq": 2.5
+   "reading": 62,
+   "math": 62,
+   "bio": 62,
+   "english": 62
   },
   "courses": {
    "anatomy": {
@@ -8387,13 +8432,16 @@ const info={
    }
   },
   "ca": "b47",
-  "recheck": true
+  "deadline": "February 15\u2013March 1 for fall. September 15\u2013October 1 for spring. No year is given, so confirm.",
+  "age": "No recency policy.",
+  "progress": "Every prerequisite needs a posted grade before you apply.",
+  "datesURL": "https://www.lapc.edu/academics/departments/nursing-dept/application-procedure"
  },
  "209": {
   "source": "https://www.lasc.edu/academics/aos/nursing/prerequisites",
   "extra": "https://www.lasc.edu/academics/aos/nursing/application",
-  "grade": "C or better in required prerequisites.",
-  "progress": "Complete required courses under the E-10 guideline before application review.",
+  "grade": "C or better in required prerequisites. No more than one repeat in the sciences, and withdrawals count.",
+  "progress": "Grades must be posted when you apply. No in-progress courses.",
   "ranking": "Counselor and staff screen grades, repeat policy and deadlines.",
   "rules": {
    "science": 2.5,
@@ -8411,10 +8459,10 @@ const info={
    }
   },
   "ca": "b48",
-  "recheck": true
+  "deadline": "January 15\u2013February 15 for fall. July 15\u2013August 15 for the next spring. No year is given, so confirm."
  },
  "210": {
-  "extra": "https://www.lattc.edu/academics/pathways/hrs/nursing-dept",
+  "extra": "https://www.lattc.edu/sites/lattc.edu/files/2024-09/LATTC%20RN%20FAQs%20.pdf",
   "progress": "Complete all prerequisites before applying.",
   "rules": {
    "overall": 2.5,
@@ -8423,7 +8471,10 @@ const info={
   },
   "source": "https://www.lattc.edu/academics/aos/nursing-registered",
   "ca": "b49",
-  "recheck": true
+  "deadline": "No deadlines. Applications are accepted all year.",
+  "grade": "One low-grade repeat allowed across the three sciences combined. Withdrawals do not count as repeats.",
+  "age": "No recency requirement.",
+  "ranking": "First come, first served. No points or lottery."
  },
  "211": {
   "extra": "https://www.lavc.edu/sites/lavc.edu/files/2025-08/2026_Nursing%20Prerequisite%20Evaluation.pdf#page=1",
@@ -8431,7 +8482,8 @@ const info={
   "deadline": "Spring 2027 evaluation requests opened Aug 3, 2026. Confirm the next cycle.",
   "source": "https://www.lavc.edu/academics/pathways/hps/nursing-program",
   "ca": "b50",
-  "recheck": true
+  "recheck": true,
+  "ranking": "The 2024 page requires a score of 80 on the state\u2019s nursing formula, then a random drawing if there are too many applicants. No waitlist."
  },
  "212": {
   "grade": "B or higher in each lab science. B\u2212 does not qualify. General education courses require C or better.",
@@ -9267,12 +9319,14 @@ const info={
   "ca": "b97"
  },
  "255": {
-  "source": "https://www.angelescollege.edu/wp-content/SchoolCatalog.pdf#page=184",
-  "extra": "https://www.angelescollege.edu/wp-content/SchoolCatalog.pdf#page=27",
+  "source": "https://angelesuniversity.edu/degrees-programs/bachelor-of-science-in-nursing-program/",
+  "extra": "https://angelesuniversity.edu/wp-content/uploads/University-Catalog.pdf",
   "grade": "B\u2212 in transferred sciences and math. C in general education.",
   "age": "Transferred sciences and math within five years before the start date.",
   "ca": "b98",
-  "recheck": true
+  "rules": {
+   "teas": 60
+  }
  },
  "256": {
   "source": "https://arizonacollege.edu/admissions/",
@@ -9745,7 +9799,7 @@ const info={
  },
  "287": {
   "source": "https://www.admissions.uci.edu/apply/transfer-students/requirements.php",
-  "extra": "https://catalogue.uci.edu/sueandbillgrossschoolofnursing/nursingscience_bs/",
+  "extra": "https://nursing.uci.edu/degrees-and-programs/undergraduate-nursing-science/admissions/",
   "grade": "B or higher in all designated major preparation courses.",
   "courses": {
    "anatomy": {
@@ -9762,7 +9816,9 @@ const info={
    }
   },
   "ca": "b140",
-  "recheck": true
+  "recheck": true,
+  "deadline": "November 30 each year for the UC application.",
+  "progress": "Up to three prerequisites may be finished in the summer before a fall start."
  },
  "288": {
   "source": "https://www.nursing.ucla.edu/programs-admissions/academic-programs/bachelor-of-science/apply",
@@ -9907,10 +9963,30 @@ const info={
   "ca": "b157"
  },
  "301": {
-  "progress": "Degree required when applying.",
+  "progress": "Degree required when applying. Prerequisites must be complete by the NursingCAS deadline.",
   "source": "https://www.nursing.sfsu.edu/elmsn",
   "ca": "b158",
-  "recheck": true
+  "deadline": "October 1\u2013January 15 on Cal State Apply and December 15\u2013January 17 on NursingCAS. No year is given, so confirm.",
+  "grade": "C or better in each prerequisite.",
+  "age": "Prerequisites within seven years.",
+  "courses": {
+   "anatomy": {
+    "grade": "C",
+    "years": 7
+   },
+   "physiology": {
+    "grade": "C",
+    "years": 7
+   },
+   "microbiology": {
+    "grade": "C",
+    "years": 7
+   },
+   "chemistry": {
+    "grade": "C",
+    "years": 7
+   }
+  }
  },
  "302": {
   "deadline": "Summer 2027 \u00b7 Aug 6\u2013Nov 1, 2026 at 11:59 pm ET. Confirm next intake.",
@@ -9925,10 +10001,29 @@ const info={
   "ca": "b159"
  },
  "303": {
-  "grade": "C or better per prerequisite in the linked cohort.",
-  "source": "https://nursing.uci.edu/files/2025/07/Fall25_MEPN-Info-Session_SelfGuided.pdf#page=13",
+  "grade": "C or better in each prerequisite.",
+  "source": "https://nursing.uci.edu/degrees-and-programs/masters-entry-program-in-nursing/admissions/",
   "ca": "b160",
-  "recheck": true
+  "deadline": "Fall 2027 closed on November 30, 2026. The application opened October 1.",
+  "age": "Anatomy, physiology and microbiology within five years of applying.",
+  "progress": "Degree and prerequisites must be complete by December 31 before the start.",
+  "rules": {
+   "overall": 3
+  },
+  "courses": {
+   "anatomy": {
+    "grade": "C",
+    "years": 5
+   },
+   "physiology": {
+    "grade": "C",
+    "years": 5
+   },
+   "microbiology": {
+    "grade": "C",
+    "years": 5
+   }
+  }
  },
  "304": {
   "deadline": "Fall 2027 application closed Nov 1, 2026.",
@@ -9954,13 +10049,14 @@ const info={
   "paused": true
  },
  "306": {
-  "deadline": "All documents and application due by 8:59 pm Pacific on the posted deadline. Confirm date.",
-  "source": "https://palace.sandiego.edu/nursing/programs/masters/mepn/admissions.php",
+  "deadline": "January 5\u2013March 4, 2027 for spring 2028. August 6\u2013October 1, 2027 for fall 2028. Closes at 8:59 pm Pacific.",
+  "source": "https://www.sandiego.edu/nursing/programs/masters/mepn/admissions.php",
   "rules": {
    "overall": 3
   },
   "ca": "b163",
-  "recheck": true
+  "progress": "All prerequisites complete by the deadline, except one that may be in progress.",
+  "ranking": "Holistic review."
  },
  "307": {
   "progress": "Complete prerequisite coursework before the semester begins.",
@@ -9969,20 +10065,38 @@ const info={
   "ca": "b164"
  },
  "308": {
-  "deadline": "Sep 1, 2027 deadline. Priority applicants may receive an earlier interview.",
-  "progress": "Degree due at least six weeks before classes.",
-  "ranking": "Priority review and potential interview.",
+  "deadline": "Fall 2027: priority January 5, 2027, final March 1, 2027. Spring 2028: opens May 1, priority June 1, final September 1, 2027.",
+  "progress": "Degree and prerequisites due at least six weeks before classes.",
+  "ranking": "Holistic review. Interviews are in person in Sacramento and not guaranteed.",
   "source": "https://www.pacific.edu/healthsciences/programs/nursing/admission",
   "rules": {
+   "overall": 3,
    "prereq": 3.2
   },
-  "ca": "b165",
-  "recheck": true
+  "ca": "b165"
  },
  "309": {
   "source": "https://www.westcliff.edu/nursing/elm/",
   "ca": "b166",
-  "limited": true
+  "limited": true,
+  "grade": "B minus or higher in each prerequisite.",
+  "rules": {
+   "overall": 2.75
+  },
+  "courses": {
+   "anatomy": {
+    "grade": "B-"
+   },
+   "physiology": {
+    "grade": "B-"
+   },
+   "microbiology": {
+    "grade": "B-"
+   },
+   "chemistry": {
+    "grade": "B-"
+   }
+  }
  },
  "310": {
   "deadline": "Extended to Jan 5, 2027.",
