@@ -4481,11 +4481,11 @@ const rows=[
   "Cerritos College",
   "Norwalk",
   "Bridge",
-  "Confirm with admissions",
-  "Confirm with admissions",
-  "Option C mobility. Review repeat rules for A&P 150, A&P 151, ENGL 100 and MICR 200.",
-  "Confirm requirements for your campus and intake before applying.",
-  "https://www.cerritos.edu/registered-nurse/OPTIONCApplicationProcessAugust2018.pdf#page=1"
+  "2.5 in prerequisites and 2.5 cumulative",
+  "TEAS 7 \u00b7 62% or HESI \u00b7 70% with the science section.",
+  "California LVN license and at least one year of direct patient care as an LVN in skilled nursing or acute care, within the prior two years. A&P 150, A&P 151, ENGL 100 and MICR 200. Only one of these may be repeated because of a failing grade.",
+  "Called Option C. Includes bridge courses. Entry depends on open space and is never guaranteed.",
+  "https://www.cerritos.edu/registered-nurse/option-c.htm"
  ],
  [
   "CA",
@@ -4526,9 +4526,9 @@ const rows=[
   "Kentfield",
   "Bridge",
   "Confirm with admissions",
-  "Confirm with admissions",
-  "Advanced placement applicants must satisfy the full nursing eligibility criteria.",
-  "Confirm requirements for your campus and intake before applying.",
+  "TEAS 7 \u00b7 62%. The first passing score from the last 365 days is used. Then a nursing fundamentals exam and a drug calculation exam at 75% or higher, or proficiency level 2.",
+  "Meet all nursing program eligibility criteria and finish the prerequisites before applying.",
+  "LVNs who qualify may enter semester two or three. A separate 30-unit option prepares you for the RN license but does not lead to an associate degree.",
   "https://academics.marin.edu/program/ne/advanced-placement"
  ],
  [
@@ -4547,21 +4547,21 @@ const rows=[
   "College of the Redwoods",
   "Eureka",
   "Bridge",
-  "Confirm with admissions",
-  "Confirm with admissions",
-  "Separate paramedic and LVN career mobility packet. Verify current cohort availability.",
-  "Confirm requirements for your campus and intake before applying.",
-  "https://www.redwoods.edu/academics/ho/rn/documents/26-27%20RN%20Handbook.pdf#page=28"
+  "2.5 in science prerequisites and 2.5 overall. No rounding.",
+  "ATI TEAS 7 only \u00b7 62% composite. Retests need approved remediation and a 90-day wait. Without approval the first score is used.",
+  "Valid California LVN license. Microbiology, anatomy and physiology with labs, college composition and nutrition, each with a C or better.",
+  "One year of work as an LVN is strongly recommended before applying.",
+  "https://www.redwoods.edu/academics/ho/career-mobility/index.php"
  ],
  [
   "CA",
   "College of the Sequoias",
   "Visalia",
   "Bridge",
-  "Confirm with admissions",
-  "Confirm with admissions",
-  "Additional graduation courses require C or higher and can be completed during the program. Check the entry courses separately.",
-  "Confirm requirements for your campus and intake before applying.",
+  "2.5 overall and 2.5 in biology prerequisites",
+  "ATI TEAS \u00b7 62% within your first two attempts, at least 45 days apart.",
+  "Current California LVN license. Anatomy, physiology, microbiology and English 1 with a C or better. A repeat or withdrawal counts, and only one repeat is allowed per biology course.",
+  "An LVN transition course is recommended. Without one, you must complete the college\u2019s transition study module.",
   "https://catalog.cos.edu/areas-study/nursing/associate-science-registered-nursing-advanced-placement/"
  ],
  [
@@ -4569,11 +4569,11 @@ const rows=[
   "Contra Costa College",
   "San Pablo",
   "Bridge",
-  "3.0 prerequisites",
-  "Confirm with admissions",
-  "C or higher in each prerequisite. Verify current packet dates.",
-  "Confirm requirements for your campus and intake before applying.",
-  "https://www.contracosta.edu/wp-content/uploads/2025/01/ADV-Placement-30-Unit-Option-Bulletin.pdf#page=2"
+  "3.0 in each science and nursing prerequisite, and 3.0 cumulative in general education prerequisites.",
+  "Drug dosage calculation exam. The LVN section does not mention the TEAS.",
+  "Current LVN or LPN license. Anatomy, physiology, microbiology, drug dosage calculations and pharmacology, plus English, psychology, sociology or anthropology, communication and developmental psychology.",
+  "A separate 30-unit option has fewer prerequisites but does not give a degree, and that license is valid only in selected states.",
+  "https://www.contracosta.edu/academics/departments/nursing/nursing-applicant-bulletin-2026-2027/"
  ],
  [
   "CA",
@@ -4624,11 +4624,11 @@ const rows=[
   "Glendale Community College",
   "Glendale",
   "Bridge",
-  "Confirm with admissions",
-  "Confirm with admissions",
-  "Use the LVN advanced placement packet and request a detailed foreign transcript evaluation early if applicable.",
-  "Confirm requirements for your campus and intake before applying.",
-  "https://www.glendale.edu/home/showpublisheddocument/66160/638882712233300000#page=4"
+  "2.5 overall and 2.0 science",
+  "TEAS 7 is offered to eligible applicants. The nursing program\u2019s eligibility page lists 62%, but the LVN page gives no score.",
+  "Active California LVN license. Anatomy, physiology and microbiology with labs, freshman English, general psychology and intermediate algebra eligibility. The application page also lists public speaking and statistics.",
+  "No more than one low grade or withdrawal across the three sciences in the last seven years.",
+  "https://www.glendale.edu/academics/academic-divisions/health-sciences/nursing/military-personnel-advanced-placement/lvn-rn-career-ladder/index.html"
  ],
  [
   "CA",
@@ -4681,8 +4681,8 @@ const rows=[
   "Bridge",
   "Confirm with admissions",
   "Confirm with admissions",
-  "Advanced placement plan includes statistics and NURS 50 Nurse Role Transition. Ask when transition seats open.",
-  "Confirm requirements for your campus and intake before applying.",
+  "Valid, unencumbered vocational nurse license and California IV therapy certification. 22 units: microbiology, anatomy, physiology, English, statistics and NURS 50.",
+  "NURS 50 Nurse Role Transition is offered only in some terms. The prerequisite sheet gives no GPA, exam score or dates.",
   "https://www.lassencollege.edu/wp-content/uploads/2026/03/Registered-Nursing-Advanced-Placement-Prerequisite-CA-Spring-2026.pdf#page=1"
  ],
  [
@@ -4690,11 +4690,11 @@ const rows=[
   "Long Beach City College",
   "Long Beach",
   "Bridge",
-  "Confirm with admissions",
-  "Department examination 75%",
-  "Check the department exam sequence in the LVN to RN plan.",
-  "Confirm requirements for your campus and intake before applying.",
-  "https://www.lbcc.edu/sites/main/files/file-attachments/nursingcareerladderlvntorn.pdf#page=2"
+  "2.5 overall and 2.5 life science",
+  "TEAS not required for LVN to RN.",
+  "Current LVN license. English 1, anatomy, physiology, microbiology, psychology and sociology. Online science labs are not accepted.",
+  "The application page lists no work experience requirement.",
+  "https://www.lbcc.edu/pod/lvn-rn-application-info"
  ],
  [
   "CA",
@@ -4778,10 +4778,10 @@ const rows=[
   "Mt. San Antonio College",
   "Walnut",
   "Bridge",
-  "Confirm with admissions",
-  "Confirm with admissions",
-  "Use the catalog\u2019s licensed vocational nurse transition route and confirm equivalencies.",
-  "Confirm requirements for your campus and intake before applying.",
+  "2.5 across anatomy, physiology and microbiology, and 2.5 cumulative.",
+  "Admission assessment test. The catalog does not name the test or a score.",
+  "Anatomy, physiology, microbiology and freshman composition. Only one science may be repeated. A current vocational nurse license is needed before the NURS 70 role transition course.",
+  "Start with a counselor eligibility check. NURS 70 must be passed before you enter the program.",
   "https://catalog.mtsac.edu/programs/programsaz/nursing/licensed-vocational-nurse-lvn-to-registered-nurse-rn-option-degree/licensed-vocational-nurse-lvn-to-registered-nurse-rn-option-degree.pdf#page=1"
  ],
  [
@@ -4824,9 +4824,9 @@ const rows=[
   "Bridge",
   "Confirm with admissions",
   "Confirm with admissions",
-  "Review the LVN placement section of the handbook before applying for an advanced semester.",
-  "Confirm requirements for your campus and intake before applying.",
-  "https://www.paloverde.edu/academics/nursing/docs/Associate%20Degree%20in%20Nursing%20Student%20Handbook%202025-26.pdf#page=32"
+  "Prerequisites may be finished alongside the transition course, but must be complete before you begin the program.",
+  "The LVN to ADN transition course is taken in the fall semester before you would enter the second year.",
+  "https://paloverde.edu/academics/nursing/lvntoadn.html"
  ],
  [
   "CA",
@@ -4888,10 +4888,10 @@ const rows=[
   "San Bernardino Valley College",
   "San Bernardino",
   "Bridge",
-  "Confirm with admissions",
-  "Confirm with admissions",
-  "Active LVN license without disciplinary action. Social Security or tax ID required by the school.",
-  "Confirm requirements for your campus and intake before applying.",
+  "2.8 science and 3.0 general education",
+  "ATI TEAS \u00b7 62%. Points are based on your first attempt.",
+  "Active LVN license without disciplinary action. At least one year (2,080 hours) of direct patient care in the last five years. Microbiology, anatomy and physiology, plus the general education prerequisites.",
+  "LVNs take a transition course, NURS 140. Social Security or tax ID required by the school.",
   "https://webdev.valleycollege.edu/academics/pathways/hwa/nursing/lvn-to-rn.php"
  ],
  [
@@ -4899,10 +4899,10 @@ const rows=[
   "San Diego City College",
   "San Diego",
   "Bridge",
-  "Confirm with admissions",
-  "Confirm with admissions",
-  "Apply through the LVN placement page. Confirm current transition course openings.",
-  "Confirm requirements for your campus and intake before applying.",
+  "2.5 science and 2.5 general education",
+  "TEAS 7 \u00b7 62%",
+  "Current unencumbered LVN license. Anatomy, physiology and microbiology. More than one repeat across these in five years makes you ineligible.",
+  "A transition course (NRSE 235) is taken in spring before starting in the fall.",
   "https://www.sdcity.edu/academics/schools-programs/math-sci-nurse/nursing/nursing-lvn-rn.aspx"
  ],
  [
@@ -4922,9 +4922,9 @@ const rows=[
   "Santa Ana",
   "Bridge",
   "Confirm with admissions",
-  "TEAS 7",
-  "California LVN license, TEAS report and signed prerequisite verification form.",
-  "Confirm requirements for your campus and intake before applying.",
+  "The advanced placement page does not mention a test. Confirm with admissions.",
+  "California LVN license. Microbiology, physiology, anatomy and freshman composition. Send transcripts and the signed prerequisite verification form.",
+  "LVNs enter in the third semester.",
   "https://www.sac.edu/division/smhs/nursing/advancedplaced"
  ],
  [
@@ -10641,10 +10641,16 @@ const info={
   "limited": true
  },
  "407": {
-  "source": "https://www.cerritos.edu/registered-nurse/OPTIONCApplicationProcessAugust2018.pdf#page=1",
+  "source": "https://www.cerritos.edu/registered-nurse/option-c.htm",
   "ca": "t11",
-  "limited": true,
-  "recheck": true
+  "extra": "https://www.cerritos.edu/academics/divisions/health-occupations/registered-nurse/_includes/docs/OPTIONCInformationSheetJan2026_ua.pdf",
+  "deadline": "January 25, 2027 at 8 am\u2013February 19, 2027 at 4 pm. The page labels this the spring 2026 cycle, so confirm.",
+  "age": "Science courses within six years are recommended but not required.",
+  "ranking": "Eligible applicants join a waitlist that can take up to four or five semesters.",
+  "rules": {
+   "prereq": 2.5,
+   "overall": 2.5
+  }
  },
  "408": {
   "source": "https://chabotcollege.edu/nursing/lvn-to-rn.php",
@@ -10688,7 +10694,13 @@ const info={
  "411": {
   "source": "https://academics.marin.edu/program/ne/advanced-placement",
   "ca": "t16",
-  "limited": true
+  "deadline": "November 1, 2026\u2013February 1, 2027 for fall 2027.",
+  "age": "The 30-unit option has no age limit on prerequisites. Ask about the degree route.",
+  "ranking": "Passing applicants join an advanced placement waitlist and are admitted when space opens.",
+  "rules": {
+   "teas": 62
+  },
+  "extra": "https://academics.marin.edu/program/ne/application-process"
  },
  "412": {
   "deadline": "Spring 2027 application closed Oct 30, 2026.",
@@ -10696,21 +10708,72 @@ const info={
   "ca": "t18"
  },
  "413": {
-  "source": "https://www.redwoods.edu/academics/ho/rn/documents/26-27%20RN%20Handbook.pdf#page=28",
+  "source": "https://www.redwoods.edu/academics/ho/career-mobility/index.php",
   "ca": "t20",
-  "limited": true
+  "extra": "https://www.redwoods.edu/academics/ho/career-mobility/documents/Career_Mobility_Instructions_%202026.pdf",
+  "deadline": "September 1\u201315 each year for a spring start. The 2026 period has closed and the next application is due to open in September 2027.",
+  "grade": "C or better in each prerequisite. C minus is not accepted.",
+  "progress": "No in-progress coursework accepted.",
+  "ranking": "Seats go to the highest scoring eligible applicants. Ties are broken at random. No waitlist in the 2025 instructions.",
+  "rules": {
+   "science": 2.5,
+   "overall": 2.5,
+   "teas": 62
+  },
+  "courses": {
+   "anatomy": {
+    "grade": "C"
+   },
+   "physiology": {
+    "grade": "C"
+   },
+   "microbiology": {
+    "grade": "C"
+   }
+  }
  },
  "414": {
   "source": "https://catalog.cos.edu/areas-study/nursing/associate-science-registered-nursing-advanced-placement/",
   "ca": "t21",
-  "limited": true,
-  "recheck": true
+  "deadline": "February 1 for fall. July 15 for spring. Transcripts are due the same day.",
+  "grade": "C or better in each prerequisite.",
+  "progress": "Prerequisites must be completed before applying.",
+  "ranking": "The LVN to RN page describes ten advanced placement openings. The 30-unit option is by available space.",
+  "rules": {
+   "overall": 2.5,
+   "science": 2.5,
+   "teas": 62
+  },
+  "courses": {
+   "anatomy": {
+    "grade": "C"
+   },
+   "physiology": {
+    "grade": "C"
+   },
+   "microbiology": {
+    "grade": "C"
+   }
+  },
+  "extra": "https://www.cos.edu/en-us/academics/nursing-allied-health/lvn-rn-program"
  },
  "415": {
-  "source": "https://www.contracosta.edu/wp-content/uploads/2025/01/ADV-Placement-30-Unit-Option-Bulletin.pdf#page=2",
+  "source": "https://www.contracosta.edu/academics/departments/nursing/nursing-applicant-bulletin-2026-2027/",
   "ca": "t24",
-  "limited": true,
-  "recheck": true
+  "deadline": "September 1\u2013October 1.",
+  "grade": "B or better in each science and nursing prerequisite. C or better in general education prerequisites. The 30-unit option asks for a C or better and a 3.0 overall.",
+  "ranking": "Faculty review by available space. Grades, repeats, withdrawals and current healthcare work are considered. Applications stay on file for two years.",
+  "courses": {
+   "anatomy": {
+    "grade": "B"
+   },
+   "physiology": {
+    "grade": "B"
+   },
+   "microbiology": {
+    "grade": "B"
+   }
+  }
  },
  "416": {
   "source": "https://www.cmccd.edu/wp-content/uploads/2024/07/RN-AP-ADMISSION-POLICY-VER-06.2024-FINAL.pdf#page=3",
@@ -10740,10 +10803,27 @@ const info={
   "ca": "t31"
  },
  "420": {
-  "source": "https://www.glendale.edu/home/showpublisheddocument/66160/638882712233300000#page=4",
+  "source": "https://www.glendale.edu/academics/academic-divisions/health-sciences/nursing/military-personnel-advanced-placement/lvn-rn-career-ladder/index.html",
   "ca": "t34",
-  "limited": true,
-  "recheck": true
+  "extra": "https://www.glendale.edu/academics/academic-divisions/health-sciences/nursing/application-information/index.html",
+  "datesURL": "https://www.glendale.edu/academics/academic-divisions/health-sciences/nursing/application-information/index.html",
+  "deadline": "August 1\u201315. The next cohort listed is summer or fall 2027. Confirm which intake each window covers.",
+  "grade": "C or better in each prerequisite.",
+  "rules": {
+   "overall": 2.5,
+   "science": 2
+  },
+  "courses": {
+   "anatomy": {
+    "grade": "C"
+   },
+   "physiology": {
+    "grade": "C"
+   },
+   "microbiology": {
+    "grade": "C"
+   }
+  }
  },
  "421": {
   "source": "https://www.goldenwestcollege.edu/nursing/lvn-rvn-program/index.html",
@@ -10795,10 +10875,30 @@ const info={
   "limited": true
  },
  "426": {
-  "source": "https://www.lbcc.edu/sites/main/files/file-attachments/nursingcareerladderlvntorn.pdf#page=2",
+  "source": "https://www.lbcc.edu/pod/lvn-rn-application-info",
   "ca": "t43",
-  "limited": true,
-  "recheck": true
+  "deadline": "Once a year in June. The last listed period was June 8\u201311, 2026. The next dates are not posted.",
+  "grade": "C or better in the sciences, psychology and sociology.",
+  "age": "Sciences within seven years for LVNs.",
+  "ranking": "Based only on overall and life science GPA. Half of seats go to 3.5\u20134.0, a quarter to 3.0\u20133.5 and a quarter to 2.5\u20133.0.",
+  "rules": {
+   "overall": 2.5,
+   "science": 2.5
+  },
+  "courses": {
+   "anatomy": {
+    "grade": "C",
+    "years": 7
+   },
+   "physiology": {
+    "grade": "C",
+    "years": 7
+   },
+   "microbiology": {
+    "grade": "C",
+    "years": 7
+   }
+  }
  },
  "427": {
   "source": "https://dhs.lacounty.gov/fr/Coll%C3%A8ge-des-sciences-infirmi%C3%A8res-et-param%C3%A9dical/accueil/%C3%A9cole-d%27infirmi%C3%A8res/placement-avanc%C3%A9-pour-lvn-option-ii/",
@@ -10863,8 +10963,28 @@ const info={
  "434": {
   "source": "https://catalog.mtsac.edu/programs/programsaz/nursing/licensed-vocational-nurse-lvn-to-registered-nurse-rn-option-degree/licensed-vocational-nurse-lvn-to-registered-nurse-rn-option-degree.pdf#page=1",
   "ca": "t62",
-  "limited": true,
-  "recheck": true
+  "grade": "C or better. C minus is not accepted.",
+  "age": "Sciences no older than seven years when you apply.",
+  "progress": "Prerequisites cannot be in progress when you apply.",
+  "ranking": "First come, first served after eligibility and the assessment test.",
+  "rules": {
+   "science": 2.5,
+   "overall": 2.5
+  },
+  "courses": {
+   "anatomy": {
+    "grade": "C",
+    "years": 7
+   },
+   "physiology": {
+    "grade": "C",
+    "years": 7
+   },
+   "microbiology": {
+    "grade": "C",
+    "years": 7
+   }
+  }
  },
  "435": {
   "source": "https://msjc.edu/nursingandalliedhealth/adn/LVN-to-RN.html",
@@ -10888,9 +11008,11 @@ const info={
   "ca": "t68"
  },
  "438": {
-  "source": "https://www.paloverde.edu/academics/nursing/docs/Associate%20Degree%20in%20Nursing%20Student%20Handbook%202025-26.pdf#page=32",
+  "source": "https://paloverde.edu/academics/nursing/lvntoadn.html",
   "ca": "t69",
-  "limited": true
+  "limited": true,
+  "extra": "https://paloverde.edu/academics/nursing/docs/ADN.CourseRequirements2026-2027.pdf",
+  "deadline": "May 1\u201330 every year for the LVN to ADN bridge."
  },
  "439": {
   "source": "https://www.pasadena.edu/academics/divisions/health-sciences/nursing-programs/career-ladder/admissions.php",
@@ -10949,12 +11071,38 @@ const info={
  "444": {
   "source": "https://webdev.valleycollege.edu/academics/pathways/hwa/nursing/lvn-to-rn.php",
   "ca": "t76",
-  "limited": true
+  "deadline": "The college\u2019s RN application page lists March 15\u201330 for fall and September 15\u201330 for spring. The LVN page gives no dates, so confirm.",
+  "progress": "All prerequisite grades must be posted when you apply.",
+  "ranking": "Same 100-point system as other RN applicants, with up to 30 points each for science GPA and TEAS.",
+  "rules": {
+   "science": 2.8,
+   "teas": 62
+  },
+  "extra": "https://webdev.valleycollege.edu/academics/pathways/hwa/nursing/applicant-selection-critera.php",
+  "datesURL": "https://webdev.valleycollege.edu/academics/pathways/hwa/nursing/application.php"
  },
  "445": {
   "source": "https://www.sdcity.edu/academics/schools-programs/math-sci-nurse/nursing/nursing-lvn-rn.aspx",
   "ca": "t77",
-  "limited": true
+  "grade": "C or better.",
+  "age": "Science courses do not expire.",
+  "ranking": "Points system. A committee sets the acceptance number each time.",
+  "rules": {
+   "science": 2.5,
+   "teas": 62
+  },
+  "courses": {
+   "anatomy": {
+    "grade": "C"
+   },
+   "physiology": {
+    "grade": "C"
+   },
+   "microbiology": {
+    "grade": "C"
+   }
+  },
+  "extra": "https://www.sdcity.edu/academics/schools-programs/math-sci-nurse/nursing/docs/San%20Diego%20City%20College%20Nursing%20General%20Information%20Packet.pdf"
  },
  "446": {
   "source": "https://static.sjvc.edu/_downloads/applications/ADS236-LVN-RN-Application-Rev-5-23.pdf#page=3",
@@ -10964,7 +11112,9 @@ const info={
  "447": {
   "source": "https://www.sac.edu/division/smhs/nursing/advancedplaced",
   "ca": "t80",
-  "limited": true
+  "limited": true,
+  "deadline": "Accepted all year, but the LVN to RN waitlist closes at 50 students and then stays closed until further notice. Ask if it is open.",
+  "ranking": "Waitlist."
  },
  "448": {
   "ranking": "Multicriteria scoring.",
