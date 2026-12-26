@@ -123,6 +123,16 @@ for(let k in listingDetails){
  assert(!/[<>"]/.test([d.gpa,d.exam,d.prereq,d.note,d.deadline,d.ranking].join(' ')),k)
  assert(d.source.startsWith('https://'),k)
 }
+for(let k in examFormulas){
+ const i=ids.find(i=>formulaFor(i)===examFormulas[k])
+ assert(i!==undefined&&fieldValue(i,0).includes('gpatool'),k)
+}
+const hancock=examFormulas['CA|Bridge|Allan Hancock College|Santa Maria']
+for(let gpa in meritTable)meritTable[gpa].forEach((score,n)=>{if(score!=null)assert.equal(Number(examNeeded(hancock,gpa,n)),score,gpa+' '+n)})
+assert.equal(examAnswer(hancock,'3.0',0),'You need 61.3% or higher on the exam.')
+assert(examAnswer(hancock,'3',5).includes('cannot apply'))
+assert(examAnswer(hancock,'1.9',0).includes('starts at'))
+assert(examAnswer(hancock,'34',0).includes('Enter a GPA'))
 for(let k in requirementLists){
  const lists=requirementLists[k],found=ids.filter(i=>requirementsFor(i)===lists&&[rows[i][0],rows[i][3],rows[i][1],rows[i][2]].join('|')===k)
  assert.equal(found.length,1,k)

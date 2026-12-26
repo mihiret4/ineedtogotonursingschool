@@ -30,4 +30,25 @@ function prerequisites(i){
  if(!lists)return rows[i][6]
  return requirementSections.filter(([k])=>lists[k]).map(([k,title,note])=>'<div class="req"><b>'+title+'</b>'+(lists[note]?'<p>'+lists[note]+'</p>':'')+'<ul>'+lists[k].map(x=>'<li>'+x+'</li>').join('')+'</ul></div>').join('')
 }
-const fieldValue=(i,j)=>j===2?prerequisites(i):rows[i][j+4]
+// Schools whose published formula ties the exam score you need to your GPA. gpa, exam and repeat are the school's weights.
+// pass is the total that reproduces every score in the school's chart. The chart covers GPAs from lowest to 4.0.
+const examFormulas={
+ 'CA|Bridge|Allan Hancock College|Santa Maria':{gpa:1.181,exam:.16,repeat:.568,pass:13.355,lowest:2,repeats:4,note:'Uses the college’s formula and its 2015 chart. Confirm the current passing score with the department.'}
+}
+const formulaFor=i=>examFormulas[[rows[i][0],rows[i][3],rows[i][1],rows[i][2]].join('|')]
+const examNeeded=(f,gpa,repeats)=>((f.pass-f.gpa*gpa+f.repeat*repeats)/f.exam).toFixed(1)
+function gpaTool(i){
+ const f=formulaFor(i)
+ if(!f)return ''
+ return '<div class="gpatool" oninput="showExamNeeded(this,'+i+')"><b>What exam score do I need?</b><div class="gparow"><label>Your GPA<input type="number" inputmode="decimal" min="'+f.lowest+'" max="4" step="0.01" placeholder="Type your GPA"></label><label>Science repeats<select>'+Array.from({length:f.repeats+1},(_,n)=>'<option value="'+n+'">'+n+'</option>').join('')+'<option value="'+(f.repeats+1)+'">'+(f.repeats+1)+' or more</option></select></label></div><p class="answer" role="status">Type your GPA to see the score.</p><small>Science repeats are the times you retook anatomy, physiology or microbiology. '+f.note+'</small></div>'
+}
+function examAnswer(f,typed,repeats){
+ const gpa=Number(typed)
+ if(typed==='')return 'Type your GPA to see the score.'
+ if(!(gpa>=0&&gpa<=4))return 'Enter a GPA from '+f.lowest.toFixed(1)+' to 4.0.'
+ if(repeats>f.repeats)return 'More than '+f.repeats+' science repeats means you cannot apply.'
+ if(gpa<f.lowest)return 'The college’s chart starts at a '+f.lowest.toFixed(1)+' GPA. Ask the department about a lower one.'
+ return 'You need '+examNeeded(f,gpa,repeats)+'% or higher on the exam.'
+}
+function showExamNeeded(box,i){box.querySelector('.answer').textContent=examAnswer(formulaFor(i),box.querySelector('input').value,Number(box.querySelector('select').value))}
+const fieldValue=(i,j)=>j===2?prerequisites(i):rows[i][j+4]+(j===0?gpaTool(i):'')

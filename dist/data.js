@@ -1819,7 +1819,7 @@ const rows=[
   "Allan Hancock College",
   "Santa Maria",
   "Bridge",
-  "No single minimum. Your GPA sets the exam score you need. With no science repeats, a 3.0 needs 61.3 and a 2.5 needs 65.0 on the 2015 table.",
+  "No single minimum. The higher your GPA, the lower the exam score you need.",
   "Merit-based admission test built on the NCLEX-PN. The 2026 packet names the ATI PN Predictor. You get two attempts, with a remediation plan after the first miss.",
   "ENGL C1000, any Math 100-level class, PSYC C1000, BIOL 124 Anatomy, BIOL 125 Physiology and BIOL 128 Microbiology, plus a California LVN license.",
   "One RN class starts each spring. Dates and fees can change, so download the newest packet before you apply.",
