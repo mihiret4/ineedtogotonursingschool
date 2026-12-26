@@ -3448,8 +3448,8 @@ const rows=[
   "Santa Maria",
   "LVN",
   "Confirm with admissions",
-  "Confirm with admissions",
-  "BIOL 124 anatomy and BIOL 125 physiology. Use the vocational section of the combined requirements page.",
+  "The requirements page does not list an entrance exam.",
+  "Current California CNA certificate or psychiatric technician license. English 101, Math 331 or higher, Psychology 101, Biology 124 anatomy and Biology 125 physiology. Age 18 and high school completion.",
   "Confirm requirements for your campus and intake before applying.",
   "https://www.hancockcollege.edu/pathways/health-sciences/prerequisites.php"
  ],
@@ -3481,8 +3481,8 @@ const rows=[
   "Artesia",
   "LVN",
   "Confirm with admissions",
-  "Entrance test",
-  "Diploma or GED required. Pass the test before the financial aid appointment.",
+  "School entrance exam and a written essay. The passing score is not published.",
+  "Age 17 or older. High school diploma or GED, transcripts, identification and a background check.",
   "Confirm requirements for your campus and intake before applying.",
   "https://www.angelesinstitute.edu/admissions/process"
  ],
@@ -3582,7 +3582,7 @@ const rows=[
   "Confirm with admissions",
   "Wonderlic SLE-Q 18",
   "Age 17, high school diploma or GED, valid identification and program interview.",
-  "Confirm requirements for your campus and intake before applying.",
+  "The school also lists a Hawthorne campus. A background check and drug screening follow enrollment.",
   "https://calinstitute.edu/vocational-nursing-program/"
  ],
  [
@@ -3690,9 +3690,9 @@ const rows=[
   "Los Angeles",
   "LVN",
   "Confirm with admissions",
-  "TEAS",
-  "Review section thresholds on the admissions page. The catalog and program materials describe different scores.",
-  "Confirm requirements for your campus and intake before applying.",
+  "TEAS-based exam \u00b7 65% in math, reading and English. Two attempts at most.",
+  "Completed nurse assistant training, high school diploma or GED, letter to the director and two recommendation letters. Age 17, with limited exceptions.",
+  "The catalog and program materials have described different scores, and the page still shows 2023 dates. Confirm before testing.",
   "https://clementcareercollege.net/licensed-vocational-nurse-program"
  ],
  [
@@ -3790,7 +3790,7 @@ const rows=[
   "LVN",
   "Confirm with admissions",
   "Confirm with admissions",
-  "High school completion, current California CNA and anatomy. Medical terminology NRAD 222 required starting January 2027.",
+  "High school completion, current California CNA and anatomy. Medical terminology (NRAD 222) is required from the January 2027 application.",
   "Confirm requirements for your campus and intake before applying.",
   "https://www.cuesta.edu/academics/divisions/nah/nursingdept/lvn-info/lvn-application-information/LVN-Program-Eligibility-Reqs-Prereqs.html"
  ],
@@ -4064,9 +4064,9 @@ const rows=[
   "Los Angeles",
   "LVN",
   "Confirm with admissions",
-  "Entrance exam",
-  "Age 17 or older, education documents and personal interview.",
-  "Confirm requirements for your campus and intake before applying.",
+  "Wonderlic SLE 20, math questionnaire 5 and essay 10.",
+  "Age 17 or older. High school diploma, GED, HiSET or TASC, or an evaluated foreign equivalent. Personal interview.",
+  "First retest after at least one week. The second is at least six months after the last failed test, and later ones after a year.",
   "https://www.mariancollege.edu/lvn-program-admission/"
  ],
  [
@@ -4083,12 +4083,12 @@ const rows=[
  [
   "CA",
   "Medical Career College",
-  "Check campus",
+  "Fremont",
   "LVN",
   "Confirm with admissions",
-  "School entrance exam at least 70%, $20 testing fee.",
-  "At least 17 with parental consent. Physical exam and TB clearance within 60 days before admission.",
-  "Confirm requirements for your campus and intake before applying.",
+  "Wonderlic \u00b7 17 out of 50 on the program page. The 2026 catalog described a school exam at 70%, so confirm.",
+  "Age 17 or older, with a parent or guardian signing if 17. High school completion, California ID, background screening, physical exam, TB test and BLS card.",
+  "The page asks for U.S. citizenship or permanent residency with a Social Security number.",
   "https://medcc.edu/vocational-nursing-program/"
  ],
  [
@@ -4152,9 +4152,9 @@ const rows=[
   "Los Angeles",
   "LVN",
   "Confirm with admissions",
-  "SLE and TEAS",
-  "High school diploma or equivalent. Confirm the required test sequence and valid score dates.",
-  "Confirm requirements for your campus and intake before applying.",
+  "SLE 21 or higher and TEAS 45% or higher.",
+  "High school diploma or equivalent, California residency, personal interview and campus tour.",
+  "The page lists a $75 nonrefundable registration fee.",
   "https://nccusa.edu/programs/vn-program-los-angeles/"
  ],
  [
@@ -4182,12 +4182,12 @@ const rows=[
  [
   "CA",
   "Northern California Nursing Academy",
-  "Check campus",
+  "Daly City",
   "LVN",
   "Confirm with admissions",
   "Confirm with admissions",
-  "Academy-wide requirements include high school completion, GED or evaluated foreign equivalent and background check. Confirm any additional VN prerequisite course.",
-  "Before clinical rotations, submit a physical exam, vaccination records and TB test or chest X-ray.",
+  "Age 18 at program start, high school completion or equivalent, identification, background check and proof of good health. Confirm any extra VN prerequisites.",
+  "The academy also lists a Vallejo campus. Confirm which one offers vocational nursing.",
   "https://ncnursingacademy.com/apply/admission-requirements/"
  ],
  [
@@ -4208,19 +4208,19 @@ const rows=[
   "LVN",
   "Confirm with admissions",
   "Wonderlic SLE-Q 17",
-  "The program director may recognize equivalent preparation.",
-  "Confirm requirements for your campus and intake before applying.",
+  "Age 17 or older and an interview with the program director. Required general education courses must be finished before nursing courses.",
+  "Background check, drug screen and health screening are required for clinicals.",
   "https://www.pacific-college.edu/admission-requirements-vn"
  ],
  [
   "CA",
   "Pacific Times Healthcare College",
-  "Check campus",
+  "Corona",
   "LVN",
   "Confirm with admissions",
   "Confirm with admissions",
   "Review the school\u2019s vocational program and request the intake checklist.",
-  "Confirm requirements for your campus and intake before applying.",
+  "The school lists its main campus in Corona and a branch in Moreno Valley. Its page shows 2025 dates and no entry requirements, so ask for the current checklist.",
   "https://pthcedu.com/school-vocational-nursing-program/"
  ],
  [
@@ -4330,7 +4330,7 @@ const rows=[
   "Confirm with admissions",
   "Confirm with admissions",
   "Proof of high school completion or GED.",
-  "Confirm requirements for your campus and intake before applying.",
+  "The school lists campuses in San Bernardino and Monterey Park. The page does not mention an entrance exam.",
   "https://mysoutheastcollege.com/vocational-nursing/"
  ],
  [
@@ -4361,9 +4361,9 @@ const rows=[
   "Irvine",
   "LVN",
   "Confirm with admissions",
-  "Confirm with admissions",
-  "Official high school, GED or qualifying college transcript. Alternate status is limited to 10% of authorized enrollment.",
-  "Confirm requirements for your campus and intake before applying.",
+  "Next Generation ACCUPLACER \u00b7 reading 232 and arithmetic 212.",
+  "High school diploma, GED or higher degree, background screening and the program readiness survey.",
+  "Three tries at least 48 hours apart, then a two-month wait before three more. The policy page does not name campuses, so confirm yours.",
   "https://catalog.stanbridge.edu/programs/aosvn-program/aosvn-admission-policies/"
  ],
  [
@@ -4418,7 +4418,7 @@ const rows=[
   "Confirm with admissions",
   "Confirm with admissions",
   "Foreign high school transcripts require equivalency review. Use the cohort-specific information sheet.",
-  "Confirm requirements for your campus and intake before applying.",
+  "Dates may change. Ask for the information sheet for your cohort.",
   "https://vas.vusd.org/programs/career-technical-education/medical-cte/vocational-nursing-program"
  ],
  [
@@ -5439,9 +5439,9 @@ const rows=[
   "Centinela",
   "LVN",
   "Confirm with admissions",
-  "Confirm with admissions",
-  "Check the program checklist.",
-  "Shared school material only. Confirm whether these policies apply at this location.",
+  "Wonderlic SLE-Q 18",
+  "Age 17, high school diploma or GED, valid identification and program interview.",
+  "The program page names Anaheim and Hawthorne as its campuses. Confirm this location with the school.",
   "https://calinstitute.edu/vocational-nursing-program/"
  ],
  [
@@ -5483,9 +5483,9 @@ const rows=[
   "Van Nuys",
   "LVN",
   "Confirm with admissions",
-  "Confirm with admissions",
-  "Check the program checklist.",
-  "Shared school material only. Confirm whether these policies apply at this location.",
+  "Wonderlic SLE 20, math questionnaire 5 and essay 10.",
+  "Age 17 or older. High school diploma, GED, HiSET or TASC, or an evaluated foreign equivalent. Personal interview.",
+  "First retest after at least one week. The second is at least six months after the last failed test, and later ones after a year.",
   "https://www.mariancollege.edu/lvn-program-admission/"
  ],
  [
@@ -5516,9 +5516,9 @@ const rows=[
   "Los Angeles",
   "LVN",
   "Confirm with admissions",
-  "Confirm with admissions",
-  "Check the program checklist.",
-  "Shared school material only. Confirm whether these policies apply at this location.",
+  "Next Generation ACCUPLACER \u00b7 reading 232 and arithmetic 212.",
+  "High school diploma, GED or higher degree, background screening and the program readiness survey.",
+  "Three tries at least 48 hours apart, then a two-month wait before three more. The policy page does not name campuses, so confirm yours.",
   "https://catalog.stanbridge.edu/programs/aosvn-program/aosvn-admission-policies/"
  ],
  [
@@ -5527,9 +5527,9 @@ const rows=[
   "Riverside",
   "LVN",
   "Confirm with admissions",
-  "Confirm with admissions",
-  "Check the program checklist.",
-  "Shared school material only. Confirm whether these policies apply at this location.",
+  "Next Generation ACCUPLACER \u00b7 reading 232 and arithmetic 212.",
+  "High school diploma, GED or higher degree, background screening and the program readiness survey.",
+  "Three tries at least 48 hours apart, then a two-month wait before three more. The policy page does not name campuses, so confirm yours.",
   "https://catalog.stanbridge.edu/programs/aosvn-program/aosvn-admission-policies/"
  ]
 ];
@@ -10118,7 +10118,16 @@ const info={
  "313": {
   "source": "https://www.hancockcollege.edu/pathways/health-sciences/prerequisites.php",
   "ca": "v1",
-  "limited": true
+  "deadline": "April 1\u2013June 30 every year.",
+  "grade": "C or better in each prerequisite.",
+  "courses": {
+   "anatomy": {
+    "grade": "C"
+   },
+   "physiology": {
+    "grade": "C"
+   }
+  }
  },
  "314": {
   "source": "https://www.amhsinc.com/assets/docs/catalog_comb.pdf#page=6",
@@ -10133,7 +10142,8 @@ const info={
  "316": {
   "source": "https://www.angelesinstitute.edu/admissions/process",
   "ca": "v6",
-  "limited": true
+  "limited": true,
+  "ranking": "An interview reviews grades, exam and essay scores, motivation and schedule. Admission depends on open space."
  },
  "317": {
   "source": "https://angelesuniversity.edu/wp-content/SchoolCatalog.pdf#page=132",
@@ -10190,7 +10200,8 @@ const info={
   "c": "v16:0",
   "source": "https://calinstitute.edu/vocational-nursing-program/",
   "ca": "v16",
-  "limited": true
+  "limited": true,
+  "deadline": "Rolling admissions. New groups start throughout the year."
  },
  "326": {
   "source": "https://cnei.edu/programs/licensed-vocational-nurse-lvn/",
@@ -10318,7 +10329,15 @@ const info={
  "344": {
   "source": "https://www.cuesta.edu/academics/divisions/nah/nursingdept/lvn-info/lvn-application-information/LVN-Program-Eligibility-Reqs-Prereqs.html",
   "ca": "v50",
-  "limited": true
+  "limited": true,
+  "deadline": "Applications are taken in January. Exact dates are not on this page.",
+  "grade": "C or better in each prerequisite.",
+  "progress": "Prerequisites must be finished by December 31 before the January application.",
+  "courses": {
+   "anatomy": {
+    "grade": "C"
+   }
+  }
  },
  "345": {
   "source": "https://dalradacareerinstitute.com/faq/",
@@ -10488,8 +10507,7 @@ const info={
  "369": {
   "source": "https://www.mariancollege.edu/lvn-program-admission/",
   "ca": "v88",
-  "limited": true,
-  "recheck": true
+  "limited": true
  },
  "370": {
   "source": "https://medicalallied.edu/vocationalnursing/",
@@ -10503,7 +10521,6 @@ const info={
   "extra": "https://medcc.edu/wp-content/uploads/2026/05/Catalog-Revised-01-01-26-rev-5-2026.pdf#page=11",
   "ca": "v91",
   "limited": true,
-  "recheck": true,
   "alternate": "https://medcc.edu/wp-content/uploads/2026/05/Catalog-Revised-01-01-26-rev-5-2026.pdf#page=11"
  },
  "372": {
@@ -10550,7 +10567,10 @@ const info={
  "377": {
   "source": "https://nccusa.edu/programs/vn-program-los-angeles/",
   "ca": "v97",
-  "limited": true
+  "limited": true,
+  "rules": {
+   "teas": 45
+  }
  },
  "378": {
   "deadline": "The site lists both June and July 2027 starts. Confirm the date.",
@@ -10585,8 +10605,7 @@ const info={
  "383": {
   "source": "https://pthcedu.com/school-vocational-nursing-program/",
   "ca": "v111",
-  "limited": true,
-  "recheck": true
+  "limited": true
  },
  "384": {
   "source": "https://paloverde.edu/academics/nursing/vn.html",
@@ -10683,7 +10702,8 @@ const info={
  "396": {
   "source": "https://catalog.stanbridge.edu/programs/aosvn-program/aosvn-admission-policies/",
   "ca": "v127",
-  "limited": true
+  "limited": true,
+  "ranking": "Qualified applicants are offered seats in the order they finish all requirements. Up to 10% of a cohort may be admitted as alternates."
  },
  "397": {
   "source": "https://summitcollege.edu/academic-catalog-html/",
@@ -10712,7 +10732,8 @@ const info={
  "401": {
   "source": "https://vas.vusd.org/programs/career-technical-education/medical-cte/vocational-nursing-program",
   "ca": "v141",
-  "limited": true
+  "limited": true,
+  "deadline": "Registration for the listed cohorts opened October 16, 2026 at 4 pm."
  },
  "402": {
   "source": "https://xavier-college.com/admissions/",
@@ -11592,7 +11613,8 @@ const info={
  "494": {
   "source": "https://calinstitute.edu/vocational-nursing-program/",
   "limited": true,
-  "ca": "v17"
+  "ca": "v17",
+  "deadline": "Rolling admissions. New groups start throughout the year."
  },
  "495": {
   "source": "https://hdmc.edu/wp-content/uploads/HDMC-Catalog-Updated-8-25-2026.pdf#page=24",
@@ -11612,8 +11634,7 @@ const info={
  "498": {
   "source": "https://www.mariancollege.edu/lvn-program-admission/",
   "limited": true,
-  "ca": "v89",
-  "recheck": true
+  "ca": "v89"
  },
  "499": {
   "source": "https://www.pacific-college.edu/admission-requirements-vn",
@@ -11628,11 +11649,13 @@ const info={
  "501": {
   "source": "https://catalog.stanbridge.edu/programs/aosvn-program/aosvn-admission-policies/",
   "limited": true,
-  "ca": "v128"
+  "ca": "v128",
+  "ranking": "Qualified applicants are offered seats in the order they finish all requirements. Up to 10% of a cohort may be admitted as alternates."
  },
  "502": {
   "source": "https://catalog.stanbridge.edu/programs/aosvn-program/aosvn-admission-policies/",
   "limited": true,
-  "ca": "v129"
+  "ca": "v129",
+  "ranking": "Qualified applicants are offered seats in the order they finish all requirements. Up to 10% of a cohort may be admitted as alternates."
  }
 }
