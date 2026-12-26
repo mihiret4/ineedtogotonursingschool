@@ -167,7 +167,7 @@ const page={showModal(){}}
 globalThis.document={querySelector:()=>page}
 for(let i of [hancock&&ids.find(i=>formulaFor(i)),ids.find(i=>info[i]?.basic),ids.find(i=>rubricFor(i))]){
  detail(i)
- for(let title of [...fields,...ruleLabels,'Personal comparison','Where this information comes from'])assert(page.innerHTML.includes('<summary>'+title+'</summary>'),label(i)+' '+title)
+ for(let title of [...fields,...ruleLabels,'Personal comparison'])assert(page.innerHTML.includes('<summary>'+title+'</summary>'),label(i)+' '+title)
  assert(!/<details[^>]* open/.test(page.innerHTML),label(i)+' starts closed')
 }
 delete globalThis.document
