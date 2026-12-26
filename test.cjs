@@ -1,6 +1,6 @@
 const fs=require('fs'),assert=require('node:assert')
 const localStorage={getItem:k=>k=='compare'?'[4,6,51]':'[]'}
-eval(['data','listings','details','requirements','articles','codes','match','sac','california','app'].map(n=>fs.readFileSync('dist/'+n+'.js','utf8')).join(';\n')+`;
+eval(['data','listings','details','requirements','links','articles','codes','match','sac','california','app'].map(n=>fs.readFileSync('dist/'+n+'.js','utf8')).join(';\n')+`;
 assert.equal(articles.length,10)
 assert.equal(Object.keys(states).length,51)
 limit=60
@@ -24,7 +24,7 @@ let p=href.split('?')[0]
 assert(p=='/'||fs.existsSync('dist'+p+'.html')||fs.existsSync('dist'+p),p)
 }}
 console.log('Passed data, filters, comparison and link checks')`)
-eval(['data','listings','details','requirements','articles','codes','match','sac','california','app'].map(n=>fs.readFileSync('dist/'+n+'.js','utf8')).join(';\n')+`
+eval(['data','listings','details','requirements','links','articles','codes','match','sac','california','app'].map(n=>fs.readFileSync('dist/'+n+'.js','utf8')).join(';\n')+`
 assert.equal(codes.length,5234)
 assert.equal(new Set(codes.map(x=>x[0])).size,51)
 for(let [i,x] of Object.entries(info)){
@@ -59,7 +59,7 @@ assert.equal(sacCalc({...p,ap:'3',a2:'A',life:'3',c10:'A',c11:'A'}).points,84)
 assert.equal(sacCalc({...p,c9:'',c8:'',c7:'',c6:''}).max,0)
 console.log('Profile, evidence, science dates, grade weights, bonuses and five scoring worksheets passed')
 `)
-eval(['data','listings','details','requirements','articles','codes','match','sac','california','app'].map(n=>fs.readFileSync('dist/'+n+'.js','utf8')).join(';\n')+`
+eval(['data','listings','details','requirements','links','articles','codes','match','sac','california','app'].map(n=>fs.readFileSync('dist/'+n+'.js','utf8')).join(';\n')+`
 let caIds=ids.filter(i=>rows[i][0]==='CA')
 assert.equal(caIds.length,422)
 assert.equal(new Set(caIds.map(i=>info[i].ca)).size,422)
@@ -91,7 +91,7 @@ assert(caMerit('3.05','90','2').includes('No exact row'))
 assert.equal(caIds.filter(i=>calcLink(i)).length,28)
 console.log('California sources, unique profiles, worksheet pages, maxima, invalid entries and merit thresholds passed')
 `)
-eval(['data','listings','details','requirements','articles','codes','match','sac','california','app'].map(n=>fs.readFileSync('dist/'+n+'.js','utf8')).join(';\n')+`
+eval(['data','listings','details','requirements','links','articles','codes','match','sac','california','app'].map(n=>fs.readFileSync('dist/'+n+'.js','utf8')).join(';\n')+`
 for(let i of Object.keys(rows).map(Number))if(info[i]?.closed){
  assert(!ids.includes(i))
  assert(official(i).includes(info[i].closed))
@@ -142,6 +142,23 @@ for(let k in requirementLists){
  for(let text of [...lists.classes,...lists.also||[]])assert(!/\\b[A-Z&]{2,} [A-Z]?\\d+[A-Z]* [A-Z][a-z]/.test(text),k+' needs a dash: '+text)
  assert(prerequisites(found[0]).includes(lists.classes[0]),k)
 }
+for(let i of ids){
+ const names=sourceNames(i),k=label(i)
+ assert.equal(new Set(names).size,names.length,k+' has two links with one name: '+names)
+ assert(names.every(Boolean)&&!sourceLinks(i).includes('Supporting source'),k)
+ assert(!info[i]?.closed||applyBox(i)==='',k)
+}
+for(let k in applications){
+ const a=applications[k],i=ids.find(i=>[rows[i][0],rows[i][3],rows[i][1],rows[i][2]].join('|')===k)
+ assert(i!==undefined&&applyBox(i).includes(a.name),k)
+ for(let url of [a.url,...a.links.map(l=>l[1])])assert(url.startsWith('https://'),k)
+}
+const yearly={opens:[6,1],closes:[7,31]},winter={opens:[11,1],closes:[1,15]}
+assert.equal(windowStatus(yearly,new Date(2026,11,26)),'Closed right now. Opens June 1, 2027 and closes July 31, 2027.')
+assert.equal(windowStatus(yearly,new Date(2027,6,31)),'Open now. Closes July 31, 2027.')
+assert.equal(windowStatus(yearly,new Date(2027,2,1)),'Closed right now. Opens June 1, 2027 and closes July 31, 2027.')
+assert.equal(windowStatus(winter,new Date(2026,11,26)),'Open now. Closes January 15, 2027.')
+assert.equal(windowStatus(winter,new Date(2027,0,3)),'Open now. Closes January 15, 2027.')
 console.log('National listings complete and unique')
 console.log('Closed programs hidden and basic listings labeled')
 `)

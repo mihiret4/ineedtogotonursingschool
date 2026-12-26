@@ -8,7 +8,6 @@ let share={7:[80,401,'admitted'],12:[140,408,'invited'],130:[88,414,'accepted'],
 return (info[i]?.competitive||'No verified competitive figures in this profile.')+(share?' That cohort’s '+share[2]+' share was '+(100*share[0]/share[1]).toFixed(1)+'% of the cited applicant pool. This is a group statistic only.':'')
 }
 const ruleValues=i=>[info[i]?.grade||'Confirm the minimum for each science with admissions.',info[i]?.age||'Recency not verified. Ask before registering or repeating a class.',context(i),info[i]?.deadline||'Dates not yet verified. Check the current intake.',info[i]?.progress||'Confirm whether grades must post before applying.',info[i]?.ranking||'Selection method not verified.']
-const sourceLinks=i=>[...new Set([info[i]?.source,rows[i][8],info[i]?.extra,info[i]?.third,info[i]?.datesURL].filter(Boolean))].map((url,j)=>`<a href="${url}" target="_blank" rel="noopener">${j?'Supporting source '+(j+1):sourceTitle(i)}</a>`).join(' · ')
 function extraDetail(i){return (calcLink(i)?'<dt>'+calcLink(i)+'</dt>':'')+ruleLabels.map((l,j)=>'<dt>'+l+'</dt><dd>'+ruleValues(i)[j]+'</dd>').join('')+'<dt>Personal comparison</dt><dd>'+singleFit(i)+'</dd>'}
 function singleFit(i){
 let p=typeof currentProfile!=="undefined"&&currentProfile?currentProfile:typeof localStorage==='undefined'?null:JSON.parse(localStorage.getItem('myMatch')||'null')
