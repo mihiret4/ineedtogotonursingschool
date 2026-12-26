@@ -2920,7 +2920,7 @@ const rows=[
   "San Bernardino",
   "BSN",
   "3.5 overall and 3.0 prerequisites",
-  "Two TEAS attempts in the published window. Fall 2027 tests Jan 4, 2026\u2013Feb 3, 2027. Spring 2028 tests Jun 10, 2026\u2013Jul 15, 2027.",
+  "TEAS 70% or higher. Two attempts in the published window. Fall 2027 tests Jan 4, 2026\u2013Feb 3, 2027. Spring 2028 tests Jun 10, 2026\u2013Jul 15, 2027.",
   "Four science and four other prerequisites. Attend a qualifying information session.",
   "Credit grades are excluded from GPA calculation.",
   "https://www.csusb.edu/nursing/prospective-students/don-bsn-admissions"
@@ -5927,7 +5927,7 @@ const rows=[
   "Palm Desert",
   "BSN",
   "3.5 overall and 3.0 prerequisites",
-  "Two TEAS attempts in the published window. Fall 2027 tests Jan 4, 2026\u2013Feb 3, 2027. Spring 2028 tests Jun 10, 2026\u2013Jul 15, 2027.",
+  "TEAS 70% or higher. Two attempts in the published window. Fall 2027 tests Jan 4, 2026\u2013Feb 3, 2027. Spring 2028 tests Jun 10, 2026\u2013Jul 15, 2027.",
   "Four science and four other prerequisites. Attend a qualifying information session.",
   "The school lists the same dates for Palm Desert and San Bernardino. GPA rules are not listed by campus.",
   "https://www.csusb.edu/nursing/prospective-students/don-bsn-admissions"
