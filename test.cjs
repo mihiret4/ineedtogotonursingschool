@@ -1,6 +1,6 @@
 const fs=require('fs'),assert=require('node:assert')
 const localStorage={getItem:k=>k=='compare'?'[4,6,51]':'[]'}
-eval(['data','listings','details','requirements','links','articles','codes','match','sac','california','app'].map(n=>fs.readFileSync('dist/'+n+'.js','utf8')).join(';\n')+`;
+eval(['data','listings','details','requirements','links','articles','codes','match','sac','california','ranking','app'].map(n=>fs.readFileSync('dist/'+n+'.js','utf8')).join(';\n')+`;
 assert.equal(articles.length,10)
 assert.equal(Object.keys(states).length,51)
 limit=60
@@ -39,7 +39,7 @@ let p=href.split('?')[0]
 assert(p=='/'||fs.existsSync('dist'+p+'.html')||fs.existsSync('dist'+p),p)
 }}
 console.log('Passed data, filters, comparison and link checks')`)
-eval(['data','listings','details','requirements','links','articles','codes','match','sac','california','app'].map(n=>fs.readFileSync('dist/'+n+'.js','utf8')).join(';\n')+`
+eval(['data','listings','details','requirements','links','articles','codes','match','sac','california','ranking','app'].map(n=>fs.readFileSync('dist/'+n+'.js','utf8')).join(';\n')+`
 assert.equal(codes.length,5234)
 assert.equal(new Set(codes.map(x=>x[0])).size,51)
 for(let [i,x] of Object.entries(info)){
@@ -80,7 +80,7 @@ assert.equal(sacCalc({...p,ap:'3',a2:'A',life:'3',c10:'A',c11:'A'}).points,84)
 assert.equal(sacCalc({...p,c9:'',c8:'',c7:'',c6:''}).max,0)
 console.log('Profile, evidence, science dates, grade weights, bonuses and five scoring worksheets passed')
 `)
-eval(['data','listings','details','requirements','links','articles','codes','match','sac','california','app'].map(n=>fs.readFileSync('dist/'+n+'.js','utf8')).join(';\n')+`
+eval(['data','listings','details','requirements','links','articles','codes','match','sac','california','ranking','app'].map(n=>fs.readFileSync('dist/'+n+'.js','utf8')).join(';\n')+`
 let caIds=ids.filter(i=>rows[i][0]==='CA')
 assert.equal(caIds.length,422)
 assert.equal(new Set(caIds.map(i=>info[i].ca)).size,422)
@@ -112,7 +112,7 @@ assert(caMerit('3.05','90','2').includes('No exact row'))
 assert.equal(caIds.filter(i=>calcLink(i)).length,28)
 console.log('California sources, unique profiles, worksheet pages, maxima, invalid entries and merit thresholds passed')
 `)
-eval(['data','listings','details','requirements','links','articles','codes','match','sac','california','app'].map(n=>fs.readFileSync('dist/'+n+'.js','utf8')).join(';\n')+`
+eval(['data','listings','details','requirements','links','articles','codes','match','sac','california','ranking','app'].map(n=>fs.readFileSync('dist/'+n+'.js','utf8')).join(';\n')+`
 for(let i of Object.keys(rows).map(Number))if(info[i]?.closed){
  assert(!ids.includes(i))
  assert(official(i).includes(info[i].closed))
@@ -146,7 +146,7 @@ for(let k in listingDetails){
 }
 for(let k in examFormulas){
  const i=ids.find(i=>formulaFor(i)===examFormulas[k])
- assert(i!==undefined&&fieldValue(i,0).includes('gpatool'),k)
+ assert(i!==undefined&&fieldValue(i,1).includes('gpatool')&&!fieldValue(i,0).includes('gpatool'),k)
 }
 const hancock=examFormulas['CA|Bridge|Allan Hancock College|Santa Maria']
 for(let gpa in meritTable)meritTable[gpa].forEach((score,n)=>{if(score!=null)assert.equal(Number(examNeeded(hancock,gpa,n)),score,gpa+' '+n)})
@@ -174,6 +174,27 @@ for(let k in applications){
  assert(i!==undefined&&applyBox(i).includes(a.name),k)
  for(let url of [a.url,...a.links.map(l=>l[1])])assert(url.startsWith('https://'),k)
 }
+const rn=ids.find(i=>admissionToolFor(i)?.groups),lvn=ids.find(i=>admissionToolFor(i)?.seats)
+assert.equal(ids.filter(admissionToolFor).length,Object.keys(admissionTools).length)
+assert(admissionResult(rn,['3.0','61.3','0','1']).includes('You qualify')&&admissionResult(rn,['3.0','61.3','0','1']).includes('lottery'))
+assert(admissionResult(rn,['3.0','61.2','0','0']).includes('qualify yet'))
+assert(admissionResult(rn,['3.0','90','5','0']).includes('cannot apply'))
+assert(admissionResult(rn,['3','','0','0'])===rankStart&&admissionResult(rn,['3','101','0','0']).includes('0 to 100'))
+assert(admissionResult(lvn,['']).includes('the lottery')&&admissionResult(lvn,['35']).includes('next class')&&admissionResult(lvn,['36']).includes('about 2 classes')&&admissionResult(lvn,['0']).includes('whole number'))
+for(let i of ids){
+ const box=rankTool(i)
+ assert.equal(box.includes('ranktool'),hasRankTool(i))
+ if(rubricFor(i))assert.equal((box.match(/<label>/g)||[]).length,rubricFor(i).fields.length,label(i))
+}
+assert(admissionTools['CA|Bridge|Allan Hancock College|Santa Maria'].how.includes(hancock.pass))
+for(let k in pastScores)assert(caLookup.has(k)&&pastScores[k].at(-1)[0]===0,k)
+assert(scoreChance('b133',71).startsWith('Good')&&scoreChance('b133',67).startsWith('Fair')&&scoreChance('b133',66).startsWith('Low'))
+const pickedAt=(school,type)=>howPicked(ids.find(i=>rows[i][1]===school&&rows[i][3]===type&&rows[i][0]==='CA'))
+assert(pickedAt('Butte Community College','ADN').includes('<b>Lottery'))
+assert(pickedAt('Merced College','ADN').includes('Merit and lottery'))
+assert(pickedAt('Citrus College','ADN').includes('<b>Merit.'))
+assert(pickedAt('Los Angeles Trade-Tech College','ADN').includes('In order'))
+assert(pickedAt('Los Medanos College','ADN').includes('<b>Merit.'))
 const yearly={opens:[6,1],closes:[7,31]},winter={opens:[11,1],closes:[1,15]}
 assert.equal(windowStatus(yearly,new Date(2026,11,26)),'Closed right now. Opens June 1, 2027 and closes July 31, 2027.')
 assert.equal(windowStatus(yearly,new Date(2027,6,31)),'Open now. Closes July 31, 2027.')
