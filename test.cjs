@@ -163,6 +163,14 @@ for(let k in requirementLists){
  for(let text of [...lists.classes,...lists.also||[]])assert(!/\\b[A-Z&]{2,} [A-Z]?\\d+[A-Z]* [A-Z][a-z]/.test(text),k+' needs a dash: '+text)
  assert(prerequisites(found[0]).includes(lists.classes[0]),k)
 }
+const page={showModal(){}}
+globalThis.document={querySelector:()=>page}
+for(let i of [hancock&&ids.find(i=>formulaFor(i)),ids.find(i=>info[i]?.basic),ids.find(i=>rubricFor(i))]){
+ detail(i)
+ for(let title of [...fields,...ruleLabels,'Personal comparison'])assert(page.innerHTML.includes('<summary>'+title+'</summary>'),label(i)+' '+title)
+ assert(!/<details[^>]* open/.test(page.innerHTML),label(i)+' starts closed')
+}
+delete globalThis.document
 for(let i of ids){
  const names=sourceNames(i),k=label(i)
  assert.equal(new Set(names).size,names.length,k+' has two links with one name: '+names)

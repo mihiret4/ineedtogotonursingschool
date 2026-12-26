@@ -8,7 +8,7 @@ let share={7:[80,401,'admitted'],12:[140,408,'invited'],130:[88,414,'accepted'],
 return (info[i]?.competitive||'No verified competitive figures in this profile.')+(share?' That cohort’s '+share[2]+' share was '+(100*share[0]/share[1]).toFixed(1)+'% of the cited applicant pool. This is a group statistic only.':'')
 }
 const ruleValues=i=>[info[i]?.grade||'Confirm the minimum for each science with admissions.',info[i]?.age||'Recency not verified. Ask before registering or repeating a class.',context(i),info[i]?.deadline||'Dates not yet verified. Check the current intake.',info[i]?.progress||'Confirm whether grades must post before applying.',info[i]?.ranking||'Selection method not verified.']
-function extraDetail(i){return (calcLink(i)&&!hasRankTool(i)?'<dt>'+calcLink(i)+'</dt>':'')+ruleLabels.map((l,j)=>'<dt>'+l+'</dt><dd>'+(j===5&&rankTool(i)||ruleValues(i)[j])+'</dd>').join('')+'<dd>'+applyBox(i)+'</dd><dt>Personal comparison</dt><dd>'+singleFit(i)+'</dd>'}
+function extraDetail(i){return (calcLink(i)&&!hasRankTool(i)?'<p>'+calcLink(i)+'</p>':'')+ruleLabels.map((l,j)=>dropdown(l,j===5&&rankTool(i)||ruleValues(i)[j])).join('')+applyBox(i)+dropdown('Personal comparison',singleFit(i))}
 function singleFit(i){
 let p=typeof currentProfile!=="undefined"&&currentProfile?currentProfile:typeof localStorage==='undefined'?null:JSON.parse(localStorage.getItem('myMatch')||'null')
 return (p?fitText(assess(i,p)):'')+'<a class="link" href="/match">Check my profile</a>'
