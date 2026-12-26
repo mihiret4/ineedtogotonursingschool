@@ -9,17 +9,17 @@ const footer=`<footer><div class="wrap">${brand}<div class="flex">${nav}<a href=
 const opts=(obj,v)=>Object.entries(obj).map(([k,t])=>`<option value="${k}" ${k==v?'selected':''}>${t}</option>`).join('')
 const escapeText=s=>s.replaceAll('&','&amp;').replaceAll('"','&quot;').replaceAll('<','&lt;')
 const joinWords=a=>a.length<2?a.join(''):a.slice(0,-1).join(', ')+' and '+a.at(-1)
-const stateSummary=s=>!s.length?'All states':s.length===1?states[s[0]]:s.length+' states'
-const statePicker=s=>`<details class="statepick"><summary><span>State</span><span class="chosen">${stateSummary(s)}</span></summary><div class="statelist"><p>Pick one or more states.</p><div class="stateopts" role="group" aria-label="States">${Object.entries(states).map(([k,v])=>`<label><input type="checkbox" name="state" value="${k}" ${s.includes(k)?'checked':''}> ${v}</label>`).join('')}</div><div class="line"><button type="button" class="link" data-states="clear">Clear</button><button type="button" class="btn" data-states="done">Done</button></div></div></details>`
+const stateSummary=(s,any)=>!s.length?any:s.length===1?states[s[0]]:s.length+' states'
+const statePicker=(s,any='All states')=>`<details class="statepick" data-any="${any}"><summary><span>State</span><span class="chosen">${stateSummary(s,any)}</span></summary><div class="statelist"><p>Pick one or more states.</p><div class="stateopts" role="group" aria-label="States">${Object.entries(states).map(([k,v])=>`<label><input type="checkbox" name="state" value="${k}" ${s.includes(k)?'checked':''}> ${v}</label>`).join('')}</div><div class="line"><button type="button" class="link" data-states="clear">Clear</button><button type="button" class="btn" data-states="done">Done</button></div></div></details>`
 // Keeps the closed state box in step with the ticked states, and closes it on Done, Escape or a click elsewhere.
 function initStatePicker(){
-const show=box=>box.querySelector('.chosen').textContent=stateSummary([...box.querySelectorAll('input:checked')].map(x=>x.value))
+const show=box=>box.querySelector('.chosen').textContent=stateSummary([...box.querySelectorAll('input:checked')].map(x=>x.value),box.dataset.any)
 const close=box=>{box.open=false;box.querySelector('summary').focus()}
 document.addEventListener('change',e=>{const box=e.target.closest('.statepick');if(box)show(box)})
 document.addEventListener('click',e=>{
 const box=e.target.closest('.statepick'),action=e.target.dataset?.states
 document.querySelectorAll('.statepick[open]').forEach(x=>{if(x!==box)x.open=false})
-if(action==='clear'){box.querySelectorAll('input').forEach(x=>x.checked=false);show(box)}
+if(action==='clear'){box.querySelectorAll('input').forEach(x=>x.checked=false);show(box);box.dispatchEvent(new Event('input',{bubbles:true}))}
 if(action==='done')close(box)
 })
 document.addEventListener('keydown',e=>{const box=document.querySelector('.statepick[open]');if(e.key==='Escape'&&box)close(box)})
