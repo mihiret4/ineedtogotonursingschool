@@ -111,6 +111,10 @@ for(let j in listings){
  assert(new URL(info[i].source).protocol.startsWith('http'))
 }
 for(let s in boardLists)for(let u of boardLists[s].filter(Boolean)){new URL(u);assert(boardNote(s).includes(u))}
+for(let k in boardStatus){
+ const i=ids.find(i=>[rows[i][0],rows[i][3],rows[i][1],rows[i][2]].join('|')===k)
+ assert(official(i).includes(boardStatus[k]+' state approval'),k)
+}
 for(let k in listingDetails){
  const d=listingDetails[k],found=listings.findIndex(l=>l.split('|').slice(0,4).join('|')===k)
  assert(found>=0,k)
