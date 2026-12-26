@@ -72,7 +72,7 @@ const rows=[
   "ADN",
   "3.0 science, 2.5 non-science",
   "TEAS 7 \u00b7 62%",
-  "Anatomy, physiology, microbiology, English, psychology and nutrition.",
+  "BIOL 430, 431 and 440 or 442, English composition, nutrition (NUTRI 300) and introductory psychology.",
   "Allow at least 90 days between TEAS attempts. Seek approval for unlisted course equivalents.",
   "https://arc.losrios.edu/arc/main/doc/ARC-Instruction/ARC-Health-and-Education-Division/ARC-Nursing/Checklist-PS.pdf"
  ],
@@ -2567,11 +2567,11 @@ const rows=[
   "Sacramento City College",
   "Sacramento",
   "ADN",
-  "3.0 science and 2.5 remaining prerequisite group",
-  "Current version of ATI TEAS required.",
-  "BIOL 430, 431 and 440. Also psychology, English, communication and ethnic studies.",
-  "Confirm requirements for your campus and intake before applying.",
-  "https://scc.losrios.edu/catalog/compiled-catalog/scc-catalog-a_20470.pdf#page=524"
+  "3.0 science, 2.5 non-science",
+  "ATI TEAS 7 only \u00b7 62%. Highest passing score used.",
+  "BIOL 430, 431 and 440. Also one communication course, English composition, introductory psychology and an ethnic studies or social science course from the school\u2019s list.",
+  "Plus and minus grades are not counted in the GPA. Confirm requirements for your intake before applying.",
+  "https://scc.losrios.edu/academics/nursing-program-details/rn-program-details-and-application-requirements"
  ],
  [
   "CA",
@@ -4877,11 +4877,11 @@ const rows=[
   "Sacramento City College",
   "Sacramento",
   "Bridge",
-  "Confirm with admissions",
-  "Confirm with admissions",
-  "Include license documentation and approved substitution petitions with the nursing application.",
-  "Confirm requirements for your campus and intake before applying.",
-  "https://scc.losrios.edu/scc/main/doc/3-Academics/2-Programs-and-Majors/Nursing/nursing-RN-and-LVN-to-RN-Application%20Instructions.pdf#page=4"
+  "3.0 science, 2.5 non-science",
+  "ATI TEAS 7 only \u00b7 62%. Highest passing score used.",
+  "BIOL 430, 431 and 440. Also one communication course, English composition, introductory psychology and an ethnic studies or social science course from the school\u2019s list. Include a copy of your current California license.",
+  "For licensed LVNs. Ask how much of the program your license lets you skip. The application materials do not say.",
+  "https://scc.losrios.edu/academics/nursing-program-details/lvn-to-rn-program-and-application-information"
  ],
  [
   "CA",
@@ -5306,9 +5306,9 @@ const rows=[
   "Sacramento City College",
   "Sacramento",
   "LVN",
-  "3.0 science and 2.5 non-science",
-  "ATI TEAS 7 only. Send electronic transcript and upload individual performance profile.",
-  "High school graduation or equivalent. Provide all prerequisite transcripts, worksheet and equivalency approvals. Foreign records require NACES or AICE evaluation.",
+  "3.0 science, 2.5 non-science",
+  "ATI TEAS 7 only \u00b7 62%. Send electronic transcript and upload individual performance profile.",
+  "Medical terminology, anatomy and physiology, human development, English composition, nutrition and introductory psychology. High school graduation or equivalent. Foreign records require NACES or AICE evaluation.",
   "Confirm requirements for your campus and intake before applying.",
   "https://scc.losrios.edu/scc/main/doc/3-Academics/2-Programs-and-Majors/Nursing/nursing-VN-Application-Instructions.pdf#page=1"
  ],
@@ -5588,8 +5588,8 @@ const info={
   "ca": "v34"
  },
  "6": {
-  "grade": "C or better in each science.",
-  "age": "No expiration for prerequisites.",
+  "grade": "C or better in each prerequisite. Plus and minus grades are not counted in the GPA.",
+  "age": "No course age limit appears in the September 2025 application packet. Confirm with the nursing office.",
   "rules": {
    "science": 3,
    "teas": 62
@@ -5597,12 +5597,12 @@ const info={
   "courses": {},
   "competitive": "The prescreening rubric awards 30 science points at 3.30\u20134.00 and 15 at 3.00\u20133.29. TEAS scores of 92% or higher earn 30 points.",
   "extra": "https://arc.losrios.edu/arc/main/doc/ARC-Instruction/ARC-Health-and-Education-Division/ARC-Nursing/Checklist-PS.pdf",
-  "source": "https://apps.arc.losrios.edu/NursingApplication/Home/Guidelines",
+  "source": "https://arc.losrios.edu/nursing-application-instructions-and-forms",
   "progress": "Final grades for every prerequisite must appear on the transcript.",
   "ranking": "At least 70 prescreening points are required to enter the random draw. A higher total does not guarantee selection.",
-  "datesURL": "https://arc.losrios.edu/arc/main/doc/ARC-Instruction/ARC-Health-and-Education-Division/ARC-Nursing/Checklist-PS.pdf#page=4",
+  "datesURL": "https://arc.losrios.edu/nursing-application-instructions-and-forms",
   "ca": "b2",
-  "recheck": true
+  "deadline": "Applications open each February for fall and each September for spring. The spring 2027 window was September 1\u2013October 5, 2026. Confirm the next dates."
  },
  "7": {
   "grade": "C or better in each science.",
@@ -8849,11 +8849,12 @@ const info={
   "ca": "b72"
  },
  "233": {
-  "source": "https://scc.losrios.edu/catalog/compiled-catalog/scc-catalog-a_20470.pdf#page=524",
-  "grade": "C or better in both groups.",
-  "progress": "In-progress prerequisite grades not accepted.",
+  "source": "https://scc.losrios.edu/academics/nursing-program-details/rn-program-details-and-application-requirements",
+  "grade": "C or better in each prerequisite.",
+  "progress": "No in-progress coursework accepted.",
   "rules": {
-   "science": 3
+   "science": 3,
+   "teas": 62
   },
   "courses": {
    "anatomy": {
@@ -8867,7 +8868,9 @@ const info={
    }
   },
   "ca": "b74",
-  "recheck": true
+  "deadline": "February 1\u201328, 2027 \u00b7 for fall 2027 and spring 2028 entry. Outside transcripts due February 28.",
+  "ranking": "At least 70 criterion points required. Eligible applicants are then chosen by random lottery. No waitlist.",
+  "extra": "https://scc.losrios.edu/scc/main/doc/3-Academics/2-Programs-and-Majors/Nursing/nursing-RN-and-LVN-to-RN-Application-Instructions.pdf"
  },
  "234": {
   "extra": "https://catalog.valleycollege.edu/degree-certificate-program-index/nursing/nursing.pdf#page=1",
@@ -10897,10 +10900,28 @@ const info={
   "limited": true
  },
  "443": {
-  "source": "https://scc.losrios.edu/scc/main/doc/3-Academics/2-Programs-and-Majors/Nursing/nursing-RN-and-LVN-to-RN-Application%20Instructions.pdf#page=4",
+  "source": "https://scc.losrios.edu/academics/nursing-program-details/lvn-to-rn-program-and-application-information",
   "ca": "t74",
-  "limited": true,
-  "recheck": true
+  "grade": "C or better in each prerequisite.",
+  "deadline": "February 1\u201328, 2027 \u00b7 for fall 2027 and spring 2028 entry. Outside transcripts due February 28.",
+  "progress": "No in-progress coursework accepted.",
+  "ranking": "At least 70 criterion points required. Eligible applicants are then chosen by random lottery. No waitlist.",
+  "rules": {
+   "science": 3,
+   "teas": 62
+  },
+  "courses": {
+   "anatomy": {
+    "grade": "C"
+   },
+   "physiology": {
+    "grade": "C"
+   },
+   "microbiology": {
+    "grade": "C"
+   }
+  },
+  "extra": "https://scc.losrios.edu/scc/main/doc/3-Academics/2-Programs-and-Majors/Nursing/nursing-RN-and-LVN-to-RN-Application-Instructions.pdf"
  },
  "444": {
   "source": "https://webdev.valleycollege.edu/academics/pathways/hwa/nursing/lvn-to-rn.php",
@@ -11165,14 +11186,17 @@ const info={
   "alternate": "https://www.gurnick.edu/programs/vocational-nurse/"
  },
  "482": {
-  "grade": "P and CR, including AP, count as C. Convert quarter units to semester units first.",
-  "deadline": "February 1\u201328, 2027 \u00b7 online application",
+  "grade": "C or better in each prerequisite. P and CR, including AP, count as C. Convert quarter units to semester units first.",
+  "deadline": "February 1\u201328, 2027 \u00b7 online application. The instructions list a spring 2028 start.",
   "source": "https://scc.losrios.edu/scc/main/doc/3-Academics/2-Programs-and-Majors/Nursing/nursing-VN-Application-Instructions.pdf#page=1",
   "rules": {
-   "science": 3
+   "science": 3,
+   "teas": 62
   },
   "ca": "v120",
-  "recheck": true
+  "progress": "No in-progress coursework accepted.",
+  "ranking": "Eligible applicants are chosen by random lottery. The program page asks for 60 criterion points and the April 2026 instructions ask for 65. Confirm with the nursing office.",
+  "extra": "https://scc.losrios.edu/academics/nursing-program-details/vn-program-and-application-information"
  },
  "483": {
   "source": "https://bppe.ca.gov/webapplications/annualReports/2024/document/2de57293-6942-4f7b-9843-b183a4354207#page=6",
