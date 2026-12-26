@@ -4186,6 +4186,9 @@ function caLink(i){
 }
 function sourceTitle(i){
  const x=info[i]||{}
+ if(x.basic&&x.listing==='school')return 'Official school website'
+ if(x.listing==='school')return 'Official school page'
+ if(x.listing==='board')return 'State board record'
  if(x.ca==='v43')return 'Archived catalog at California BPPE'
  if(x.ca==='b65')return 'School department · rules unverified'
  if(x.limited)return 'School source · limited details'
@@ -4193,10 +4196,10 @@ function sourceTitle(i){
 }
 function official(i){
  const x=info[i]||{}
- return '<div class="schoolref">'+(x.paused?'<b>Intake on hold · confirm reopening</b><br>':'')+'<a class="link" rel="noopener" target="_blank" href="'+escapeText(x.source||rows[i][8])+'">'+sourceTitle(i)+'</a>'+(x.recheck?'<small>Could not reopen this link during review. '+(x.alternate?'<a class="link" target="_blank" rel="noopener" href="'+x.alternate+'">Alternate school source</a>':'Confirm with the department.')+'</small>':'')+'</div>'
+ return '<div class="schoolref">'+(x.closed?'<b>'+x.closed+'</b><br>':'')+(x.paused?'<b>Intake on hold · confirm reopening</b><br>':'')+'<a class="link" rel="noopener" target="_blank" href="'+escapeText(x.source||rows[i][8])+'">'+sourceTitle(i)+'</a>'+(x.recheck?'<small>Could not reopen this link during review. '+(x.alternate?'<a class="link" target="_blank" rel="noopener" href="'+x.alternate+'">Alternate school source</a>':'Confirm with the department.')+'</small>':'')+'</div>'
 }
 function caSummary(){
- return '<div class="flex shortcuts">'+caIndexLink+'<a class="link" href="/schools?state=CA&type=Bridge">LVN to RN</a></div><details class="ca-note"><summary>Which California programs are covered?</summary><p>We used the <a href="https://www.rn.ca.gov/education/rnprograms.shtml">RN board directory</a> and the <a href="https://www.bvnpt.ca.gov/pdf/vn_pass_rates.pdf">2021–25 vocational exam report</a>. A campus or bridge route can have its own profile. Some schools share one catalog across campuses. Historical listings may have closed or changed. Check <a href="https://www.bvnpt.ca.gov/education/vocational_nursing_programs.shtml">current vocational approval</a> before applying.</p><p>School links open the closest available checklist, catalog or program page. Coverage varies. Confirm missing rules and current dates with the school.</p></details>'
+ return '<div class="flex shortcuts">'+caIndexLink+'<a class="link" href="/schools?state=CA&type=Bridge">LVN to RN</a></div><details class="ca-note"><summary>Which California programs are covered?</summary><p>We used the <a href="https://www.rn.ca.gov/education/rnprograms.shtml">RN board directory</a> and the <a href="https://www.bvnpt.ca.gov/pdf/vn_pass_rates.pdf">2021–25 vocational exam report</a>. We also used vocational board decisions through July 2026 to add newer programs. A campus or bridge route can have its own profile. Some schools share one catalog across campuses. Historical listings may have closed or changed. Check <a href="https://www.bvnpt.ca.gov/education/vocational_nursing_programs.shtml">current vocational approval</a> before applying.</p><p>School links open the closest available checklist, catalog or program page. Coverage varies. Confirm missing rules and current dates with the school.</p></details>'
 }
 function caPage(){
  const list=ids.filter(i=>i===4||caLink(i))
