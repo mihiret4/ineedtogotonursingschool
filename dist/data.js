@@ -2349,9 +2349,9 @@ const rows=[
   "Bridge",
   "Previous packet \u00b7 2.5 cumulative",
   "Previous packet \u00b7 TEAS 62%",
-  "LVN preparation required for this bridge.",
-  "The available school packet is for 2024\u201325. Confirm all requirements for the next intake. Separate 30-unit nondegree option requires counseling.",
-  "https://www.maderacollege.edu/_documents/academics/lvn-to-rn-application-and-program-info-2024-2025.pdf#page=2"
+  "Complete the program prerequisites and non-nursing breadth requirements, plus RN 160, a summer transition course, before entering.",
+  "The 2.5 GPA and TEAS 62% come from the 2024\u201325 packet. A newer packet exists but could not be opened. Confirm all requirements for the next intake.",
+  "https://www.maderacollege.edu/academics/courses/nursing-rn.html"
  ],
  [
   "CA",
@@ -2614,7 +2614,7 @@ const rows=[
   "2.5 general education prerequisites",
   "One ATI TEAS exam per application period. Check eligibility to use a prior score within one year.",
   "At least 34 general education units including lab sciences, English, math, psychology, sociology or cultural anthropology, communication and humanities.",
-  "Confirm requirements for your campus and intake before applying.",
+  "SJVC says its nursing programs are moving to its sister school, Carrington College, on the same campuses. New students join Carrington. Confirm requirements with Carrington before applying.",
   "https://www.sjvc.edu/wp-content/uploads/2025/04/ADS383-RN-Application-Process-Generic-RN-Rev-4.24.pdf#page=5"
  ],
  [
@@ -4592,20 +4592,20 @@ const rows=[
   "Cupertino",
   "Bridge",
   "Confirm with admissions",
-  "Confirm with admissions",
-  "Review transition eligibility and complete the listed coursework with at least C.",
-  "Confirm requirements for your campus and intake before applying.",
-  "https://www.deanza.edu/nursing/documents/Advanced%20Placement%20LVN%20to%20RN.6.10.19.pdf#page=1"
+  "HESI Admission Assessment, taken by the last day of the application period.",
+  "Current California LVN license and IV certification. Core biology courses within seven years. C or better in prerequisites.",
+  "The nursing director decides your placement. Prior acute care experience affects it.",
+  "https://www.deanza.edu/career-training/nursing.html"
  ],
  [
   "CA",
   "East Los Angeles College",
   "Monterey Park",
   "Bridge",
+  "2.5 in anatomy, physiology and microbiology for the degree option",
   "Confirm with admissions",
-  "Confirm with admissions",
-  "C or higher in the required college courses before entry.",
-  "Confirm requirements for your campus and intake before applying.",
+  "Current California vocational nurse license. C or better in the required courses. The 30-unit option asks for physiology and microbiology with labs.",
+  "The college marks the LVN to RN associate degree as not currently offered. A 30-unit option without a degree is also listed. Ask what is open now.",
   "https://www.elac.edu/academics/pathways/hs/nursing-dept/lvn-rn"
  ],
  [
@@ -4646,11 +4646,11 @@ const rows=[
   "Gurnick Academy of Medical Arts",
   "Fresno",
   "Bridge",
-  "2.5 cumulative",
-  "Confirm with admissions",
-  "LVN-to-BSN option. RN 180 transition is recommended. Confirm campus and start date.",
-  "Confirm requirements for your campus and intake before applying.",
-  "https://www.gurnick.edu/programs/lvn-bsn/"
+  "2.5 in non-biology prerequisites and 2.5 in math and science",
+  "TEAS 7 \u00b7 64%. The page conflicts on whether two or three attempts are allowed in a year.",
+  "LVN to RN associate degree in Fresno. One year of full-time LVN work in the last three years, or graduated within the last year, or a refresher program. 33 general education units.",
+  "Gurnick\u2019s LVN to BSN program is separate and lists Concord and San Jose.",
+  "https://www.gurnick.edu/programs/lvn-rn/"
  ],
  [
   "CA",
@@ -4701,11 +4701,11 @@ const rows=[
   "Los Angeles County College of Nursing & Allied Health",
   "Los Angeles",
   "Bridge",
-  "Confirm with admissions",
-  "Confirm with admissions",
-  "Option II advanced placement for California LVNs. County program instructions available on the linked site.",
-  "Confirm requirements for your campus and intake before applying.",
-  "https://dhs.lacounty.gov/fr/Coll%C3%A8ge-des-sciences-infirmi%C3%A8res-et-param%C3%A9dical/accueil/%C3%A9cole-d%27infirmi%C3%A8res/placement-avanc%C3%A9-pour-lvn-option-ii/"
+  "2.5 overall and 3.0 in college science courses",
+  "TEAS results are used for advisement only for LVN Option II.",
+  "Physiology and microbiology, both with labs.",
+  "The requirements table is labeled as effective from January 2021, so confirm it is still current.",
+  "https://lahs.lacounty.gov/college-of-nursing-and-allied-health/home/school-of-nursing/prospective-students/prospective-student-admission-requirements/"
  ],
  [
   "CA",
@@ -4713,9 +4713,9 @@ const rows=[
   "Los Angeles",
   "Bridge",
   "Confirm with admissions",
-  "Confirm with admissions",
-  "Review the LVN and military placement criteria and course sequence separately from regular entry.",
-  "Confirm requirements for your campus and intake before applying.",
+  "TEAS 7 \u00b7 62% on the first attempt. Extra section rules apply after a failed second attempt. A challenge exam and skills check are also required.",
+  "Current California LVN license and at least one year of verifiable LVN work. Same prerequisites as the regular ADN program.",
+  "LVNs enter in the second semester. A 30-unit option needs physiology and microbiology with a C or better.",
   "https://www.lasc.edu/academics/aos/nursing/lvn-rn-bridge"
  ],
  [
@@ -4910,11 +4910,11 @@ const rows=[
   "San Joaquin Valley College",
   "Visalia",
   "Bridge",
-  "2.5 prerequisites",
-  "Confirm with admissions",
-  "C or above in each prerequisite. Verify the intake and exam version in the current packet.",
-  "Confirm requirements for your campus and intake before applying.",
-  "https://static.sjvc.edu/_downloads/applications/ADS236-LVN-RN-Application-Rev-5-23.pdf#page=3"
+  "Previous SJVC packet \u00b7 2.5 prerequisites",
+  "A nursing entrance exam such as the ATI TEAS. Carrington\u2019s page gives no minimum score.",
+  "Current, unencumbered LVN license. The previous SJVC packet asked for a C or better in each prerequisite.",
+  "SJVC says its nursing programs are moving to its sister school, Carrington College, on the same campuses. New students join Carrington. Confirm that Visalia offers this bridge.",
+  "https://carrington.edu/program/nursing-bridge/"
  ],
  [
   "CA",
@@ -8458,10 +8458,11 @@ const info={
   "ca": "b51"
  },
  "213": {
-  "source": "https://www.maderacollege.edu/_documents/academics/lvn-to-rn-application-and-program-info-2024-2025.pdf#page=2",
+  "source": "https://www.maderacollege.edu/academics/courses/nursing-rn.html",
   "ca": "b52",
   "limited": true,
-  "recheck": true
+  "extra": "https://www.maderacollege.edu/_documents/academics/lvn-to-rn-application-and-program-info-2024-2025.pdf#page=2",
+  "deadline": "The 2026\u201327 application opened December 1, 2025. Dates for the next year are not posted. Old forms are not accepted."
  },
  "214": {
   "rules": {
@@ -8941,7 +8942,9 @@ const info={
   "rules": {
    "prereq": 2.5
   },
-  "ca": "b79"
+  "ca": "b79",
+  "alternate": "https://www.sjvc.edu/alignment/",
+  "recheck": true
  },
  "238": {
   "source": "https://sac.edu/division/smhs/nursing/registration",
@@ -10787,15 +10790,35 @@ const info={
   }
  },
  "417": {
-  "source": "https://www.deanza.edu/nursing/documents/Advanced%20Placement%20LVN%20to%20RN.6.10.19.pdf#page=1",
+  "source": "https://www.deanza.edu/career-training/nursing.html",
   "ca": "t28",
-  "limited": true
+  "limited": true,
+  "extra": "https://www.deanza.edu/nursing/announcements.html",
+  "datesURL": "https://www.deanza.edu/nursing/announcements.html",
+  "deadline": "November 15, 2026\u2013January 15, 2027 for the nursing department. The page does not give separate LVN to RN dates, so confirm.",
+  "grade": "C or better in prerequisites.",
+  "age": "Core biology within seven years of the application deadline.",
+  "ranking": "Accepted applicants usually join a waiting list.",
+  "courses": {
+   "anatomy": {
+    "grade": "C",
+    "years": 7
+   },
+   "physiology": {
+    "grade": "C",
+    "years": 7
+   },
+   "microbiology": {
+    "grade": "C",
+    "years": 7
+   }
+  }
  },
  "418": {
   "source": "https://www.elac.edu/academics/pathways/hs/nursing-dept/lvn-rn",
   "ca": "t29",
   "limited": true,
-  "recheck": true
+  "grade": "C or better in required courses."
  },
  "419": {
   "ranking": "Bridge is exempt from the two-year ADN scoring grid.",
@@ -10848,9 +10871,14 @@ const info={
   "extra": "https://www.goldenwestcollege.edu/nursing/application/index.html"
  },
  "422": {
-  "source": "https://www.gurnick.edu/programs/lvn-bsn/",
+  "source": "https://www.gurnick.edu/programs/lvn-rn/",
   "ca": "t37",
-  "limited": true
+  "extra": "https://www.gurnick.edu/programs/lvn-bsn/",
+  "deadline": "September 3, 2027 for the January 2028 start.",
+  "ranking": "130-point system. TEAS up to 40, coursework 30, interview 20, prior education 20, essay 10, healthcare background 5 and admissions evaluation 5.",
+  "rules": {
+   "teas": 64
+  }
  },
  "423": {
   "ranking": "Science GPA and introductory pathophysiology contribute.",
@@ -10901,16 +10929,20 @@ const info={
   }
  },
  "427": {
-  "source": "https://dhs.lacounty.gov/fr/Coll%C3%A8ge-des-sciences-infirmi%C3%A8res-et-param%C3%A9dical/accueil/%C3%A9cole-d%27infirmi%C3%A8res/placement-avanc%C3%A9-pour-lvn-option-ii/",
+  "source": "https://lahs.lacounty.gov/college-of-nursing-and-allied-health/home/school-of-nursing/prospective-students/prospective-student-admission-requirements/",
   "ca": "t45",
-  "limited": true,
-  "recheck": true
+  "age": "No recency requirement for LVN Option II.",
+  "rules": {
+   "overall": 2.5,
+   "science": 3
+  }
  },
  "428": {
   "source": "https://www.lasc.edu/academics/aos/nursing/lvn-rn-bridge",
   "ca": "t48",
   "limited": true,
-  "recheck": true
+  "deadline": "Applications open twice a year. The LVN page gives no exact dates.",
+  "ranking": "By available space. Admission is not guaranteed."
  },
  "429": {
   "ranking": "Lottery stage after qualifying review.",
@@ -11105,9 +11137,10 @@ const info={
   "extra": "https://www.sdcity.edu/academics/schools-programs/math-sci-nurse/nursing/docs/San%20Diego%20City%20College%20Nursing%20General%20Information%20Packet.pdf"
  },
  "446": {
-  "source": "https://static.sjvc.edu/_downloads/applications/ADS236-LVN-RN-Application-Rev-5-23.pdf#page=3",
+  "source": "https://carrington.edu/program/nursing-bridge/",
   "ca": "t79",
-  "limited": true
+  "limited": true,
+  "extra": "https://www.sjvc.edu/alignment/"
  },
  "447": {
   "source": "https://www.sac.edu/division/smhs/nursing/advancedplaced",
