@@ -1,6 +1,6 @@
 const fs=require('fs'),assert=require('node:assert')
 const localStorage={getItem:k=>k=='compare'?'[4,6,51]':'[]'}
-eval(['data','listings','articles','codes','match','sac','california','app'].map(n=>fs.readFileSync('dist/'+n+'.js','utf8')).join(';\n')+`;
+eval(['data','listings','details','articles','codes','match','sac','california','app'].map(n=>fs.readFileSync('dist/'+n+'.js','utf8')).join(';\n')+`;
 assert.equal(articles.length,10)
 assert.equal(Object.keys(states).length,51)
 limit=60
@@ -24,7 +24,7 @@ let p=href.split('?')[0]
 assert(p=='/'||fs.existsSync('dist'+p+'.html')||fs.existsSync('dist'+p),p)
 }}
 console.log('Passed data, filters, comparison and link checks')`)
-eval(['data','listings','articles','codes','match','sac','california','app'].map(n=>fs.readFileSync('dist/'+n+'.js','utf8')).join(';\n')+`
+eval(['data','listings','details','articles','codes','match','sac','california','app'].map(n=>fs.readFileSync('dist/'+n+'.js','utf8')).join(';\n')+`
 assert.equal(codes.length,5234)
 assert.equal(new Set(codes.map(x=>x[0])).size,51)
 for(let [i,x] of Object.entries(info)){
@@ -59,7 +59,7 @@ assert.equal(sacCalc({...p,ap:'3',a2:'A',life:'3',c10:'A',c11:'A'}).points,84)
 assert.equal(sacCalc({...p,c9:'',c8:'',c7:'',c6:''}).max,0)
 console.log('Profile, evidence, science dates, grade weights, bonuses and five scoring worksheets passed')
 `)
-eval(['data','listings','articles','codes','match','sac','california','app'].map(n=>fs.readFileSync('dist/'+n+'.js','utf8')).join(';\n')+`
+eval(['data','listings','details','articles','codes','match','sac','california','app'].map(n=>fs.readFileSync('dist/'+n+'.js','utf8')).join(';\n')+`
 let caIds=ids.filter(i=>rows[i][0]==='CA')
 assert.equal(caIds.length,421)
 assert.equal(new Set(caIds.map(i=>info[i].ca)).size,421)
@@ -91,7 +91,7 @@ assert(caMerit('3.05','90','2').includes('No exact row'))
 assert.equal(caIds.filter(i=>calcLink(i)).length,28)
 console.log('California sources, unique profiles, worksheet pages, maxima, invalid entries and merit thresholds passed')
 `)
-eval(['data','listings','articles','codes','match','sac','california','app'].map(n=>fs.readFileSync('dist/'+n+'.js','utf8')).join(';\n')+`
+eval(['data','listings','details','articles','codes','match','sac','california','app'].map(n=>fs.readFileSync('dist/'+n+'.js','utf8')).join(';\n')+`
 for(let i of Object.keys(rows).map(Number))if(info[i]?.closed){
  assert(!ids.includes(i))
  assert(official(i).includes(info[i].closed))
@@ -111,6 +111,14 @@ for(let j in listings){
  assert(new URL(info[i].source).protocol.startsWith('http'))
 }
 for(let s in boardLists)for(let u of boardLists[s].filter(Boolean)){new URL(u);assert(boardNote(s).includes(u))}
+for(let k in listingDetails){
+ const d=listingDetails[k],found=listings.findIndex(l=>l.split('|').slice(0,4).join('|')===k)
+ assert(found>=0,k)
+ const i=firstListing+found
+ assert(rows[i].every(Boolean)&&!info[i].basic&&!info[i].listing,k)
+ assert(!/[<>"]/.test([d.gpa,d.exam,d.prereq,d.note,d.deadline,d.ranking].join(' ')),k)
+ assert(d.source.startsWith('https://'),k)
+}
 console.log('National listings complete and unique')
 console.log('Closed programs hidden and basic listings labeled')
 `)

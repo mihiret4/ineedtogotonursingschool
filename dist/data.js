@@ -27,9 +27,9 @@ const rows=[
   "Phoenix",
   "ADN",
   "2.0 introductory courses",
-  "Confirm with school",
+  "HESI A2 \u00b7 80% English composite and 75% math, within 24 months. Three attempts a year, 60 days apart.",
   "Biology, anatomy and physiology I, chemistry with lab, English and math.",
-  "Qualifying for the cohort queue does not guarantee an immediate seat.",
+  "Applications are accepted all year. The college district estimates a wait of two to three semesters. Qualifying does not guarantee an immediate seat.",
   "https://gatewaycc.catalog.maricopa.edu/programs/3812-GWC03/program-requirements-TCjHU"
  ],
  [
