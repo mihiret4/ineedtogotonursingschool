@@ -4306,7 +4306,7 @@ const rows=[
   "Santa Barbara",
   "LVN",
   "Confirm with admissions",
-  "ATI TEAS 7",
+  "ATI TEAS 7 \u00b7 62% overall, 62% in math and 66% in reading, or higher.",
   "Send official results to SBCC PN. The highest score is used across multiple attempts.",
   "Confirm requirements for your campus and intake before applying.",
   "https://it.sbcc.edu/nursing/vn/applicationprocedure.php"

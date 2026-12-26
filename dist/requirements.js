@@ -815,6 +815,298 @@ need('CA|Bridge|Butte Community College|Oroville',{
  eligibility:['2.5 GPA or higher in the two classes together'],
  classNote:'C or better in each class, with no more than one repeat of each.',
  classes:['BIOL 15 – Introduction to Microbiology','BIOL 21 – Human Physiology']})
+// LVN programs at colleges
+const lvn=(name,lists)=>need([].concat(name).map(n=>'CA|LVN|'+n),lists)
+const hs='High school diploma or GED',cnaCard='Current California CNA certificate'
+lvn('City College of San Francisco|San Francisco',{
+ eligibility:['Age 18 or older',hs+', or a college degree','2.5 GPA or higher in the science classes','One LVN program orientation','BLS card from the American Heart Association or Red Cross'],
+ classNote:'C or better in each class. Anatomy and physiology, nutrition and child development must be from the 5 years before you start.',
+ classes:['BIOL 106 – Anatomy and Physiology, or both BIOL 108 and BIOL 112, 4 to 8 units','BIOL 134 – Nutrition','CDEV 53, CDEV 67 or PSYC 21 – Child Growth and Development','ENGL C1000 – Academic Reading and Writing (was ENGL 1A)','One college math class, MATH 70 to 95 or higher'],
+ after:['Physical exam','Proof of immunity']})
+lvn('Pasadena City College|Pasadena',{
+ eligibility:['High school transcript, GED or equivalent','Current, unrestricted California CNA license','2.0 GPA or higher in the prerequisite classes. 3.0 is preferred.','No TEAS needed'],
+ classNote:'C or better in each class. Classes in progress may be considered.',
+ classes:['NURS 103 – Certified Nursing Assistant','NUTR 011 – Human Nutrition','PSYC 024 – Lifespan Psychology','ANAT 025 – Human Anatomy','PHYSO 001 – Human Physiology'],
+ submit:['The online application','High school transcript or GED, as a PDF','Official transcripts from every college, one PDF for each','Proof you finished a CNA course','Copy of your CNA license'],
+ after:['Physical exam and vaccine records','Background check','American Heart Association CPR card','Malpractice insurance','Social Security number']})
+lvn('Long Beach City College|Long Beach',{
+ eligibility:[hs,cnaCard,'2.0 GPA or higher in the life science classes together','2.0 GPA or higher overall'],
+ classNote:'C or better in each class. Life sciences must be from the 7 years before the deadline.',
+ classes:['BIO 60 – Human Biology 1, or both ANAT 1 – Human Anatomy and PHYS 1 – Human Physiology','VN 225 or ADN 225 – Pharmacology'],
+ submit:['The online application','High school diploma or transcript','Copy of your CNA license','Unofficial college transcripts','DD-214, if you claim veteran status'],
+ after:['Background check, through CastleBranch']})
+lvn('Antelope Valley College|Lancaster',{
+ eligibility:['ATI TEAS version 7 score of 62% or higher. You get two attempts.','High school graduation or GED','An educational plan from a college counselor'],
+ classNote:'Classes in progress disqualify the application. The page does not list a minimum grade.',
+ classes:['BIOL 100 – Elementary Anatomy and Physiology','PSY 101 – General Psychology','NF 100 – Nutrition'],
+ submit:['Enrollment form','Official electronic high school or GED transcript','Official transcripts for the prerequisite classes','TEAS score'],
+ after:['Orientation','Background check and drug screen','Physical exam and vaccine records']})
+lvn('Bakersfield College|Bakersfield',{
+ eligibility:['High school graduation, GED or CHSPE, or a U.S. college degree','Current, active nurse assistant certificate'],
+ classNote:'C or better in each class before the program starts.',
+ classes:['BIOL B18, or both BIOL B32 and BIOL B33','PSYC B1A – General Psychology','MATH B27, TECM B40 or higher math placement','ENGL B1A – Expository Composition'],
+ submit:['Application form','Transcripts showing the prerequisite classes','Request for Evaluation form, for classes from other colleges. It takes 12 to 24 weeks.']})
+lvn('Butte College|Oroville',{
+ eligibility:['Age 17 or older','12th grade education or equivalent','No GPA minimum and no entrance exam'],
+ classNote:'C or better in each class. There is no time limit on classes.',
+ classes:['ENGL 2 or ENGL 3 – Reading and Composition','BIOL 20 – Human Anatomy','BIOL 21 – Human Physiology','FN 2 – Basic Nutrition'],
+ submit:['Butte College application, if you are new or returning','LVN application, turned in to the Nursing Office']})
+lvn(['Cerro Coso Community College|Ridgecrest','Cerro Coso Community College|Bishop'],{
+ eligibility:[hs],
+ classNote:'C or better in each class before the program starts.',
+ classes:['BIOL C125 – Survey of Anatomy and Physiology, 4 units, or both BIOL C251 – Human Anatomy and BIOL C255 – Human Physiology, 4 units each','HCRS C132 – Electronic Health Records, 1.5 units','HCRS C150 – Medical Terminology, 3 units','PSYC C1000 – Introduction to Psychology, 3 units']})
+lvn('Chaffey College|Rancho Cucamonga',{
+ eligibility:['High school transcript, GED or equivalent',cnaCard+', or NURADN 6 or higher','American Heart Association BLS card for healthcare providers'],
+ classNote:'C or better. Biology classes must be from the last 5 years.',
+ classes:['BIOL 424 – Human Anatomy and Physiology, or both BIOL 20 – Human Anatomy and BIOL 22 – Human Physiology'],
+ submit:['Application with every document, by the last business day of the period','Copy of your CNA certificate','High school transcript, sent to Admissions and Records']})
+lvn('Citrus College|Glendora',{
+ eligibility:['U.S. high school diploma or equivalent','Social Security card or ITIN','One of the highest scores in NRS 100'],
+ classNote:'Graded pass or no pass. Your score counts only for the next semester.',
+ classes:['NRS 100 – Introduction to Vocational Nursing']})
+lvn(['College of the Redwoods|Eureka','College of the Redwoods|Del Norte'],{
+ eligibility:['CNA certification, or HO 110 – Basic Patient Care','2.0 GPA or higher overall and in science. These come from the 2025 instructions, so confirm them.'],
+ classNote:'C or better in each class before the spring semester.',
+ classes:['BIO 8 – Human Biology','HO 15 – Nutrition'],
+ submit:['The online college application','Application packet, turned in to the Nursing and Healthcare Pathways office','Official transcripts from other colleges'],
+ after:['10-panel urine drug screen, 30 days before clinicals']})
+lvn('College of the Siskiyous|Yreka',{
+ eligibility:['Official high school diploma, transcript or GED','2.5 GPA or higher','Age 17 or older by the time you are licensed','Current CNA license, or 200 hours of direct patient care in the last 3 years with an employer letter'],
+ classNote:'C or better in each class, with final grades posted. This is from the 2025 packet.',
+ classes:['BIO 2700 – Human Anatomy','KINE 1011 – Nutrition','NURS 1045 – Medical Terminology','MATH 1050 – Statistics, a higher math class, or placement','ENGL 1001 – English, or placement'],
+ submit:['Checklist and Data Form','Drug screening form','Application for Clinical Practice','Official transcripts from every college','Proof of high school graduation or GED','Mail the packet. The college does not take it by hand.'],
+ after:['Background check and drug screen','CPR card','Physical exam and vaccine records']})
+lvn('Copper Mountain College|Joshua Tree',{
+ eligibility:['Age 17 or older','High school graduation, CHSPE, HiSET or GED'],
+ classNote:'B or better in each class, from the last 5 years.',
+ classes:['BIOL 022 – Human Anatomy (was BI 022), 4 units','BIOL 023 – Human Physiology with lab (was BI 023), 4 units','PSYC 003 – Developmental Psychology (was PSY 003), 3 units','HS 065 – Basic Pharmacology, 3 units'],
+ also:['PSY 001 – General Psychology, 3 units','ENG 003A – Academic Reading and Writing, 3 units','MATH 010 – College Algebra, or MATH 014 – Statistical Methods, 4 units','SOCI C1000 – Introduction to Sociology, or ANTH 002 – Cultural Anthropology, 3 units','One speech class, 3 units','One humanities class, 3 units','EGSJ 020 or EGSJ 030 – Ethnic studies, 3 units'],
+ alsoNote:'Only for the associate degree. C or better, with no time limit.',
+ submit:['Completed application','Proof of high school graduation','Official college transcripts'],
+ after:['Orientation','Health form from your doctor','Background check and drug screen']})
+lvn('Cuesta College|San Luis Obispo',{
+ eligibility:['Proof you finished 12th grade, or a college degree',cnaCard],
+ classNote:'C or better in each class by December 31 before the January application. Higher-level classes also count.',
+ classes:['BIO 212 – Human Biology, 3 units','BIO 212L – Human Biology Lab, 1 unit','ENGL 156 – College Reading and Writing, or ENGL 180, 4 units','MATH 127 – Intermediate Algebra, 5 units, or MATH 128, 6 units','NRAD 222 – Medical Terminology']})
+lvn('Feather River College|Quincy',{
+ eligibility:['Current CNA license, or proof you finished NURS 100'],
+ classNote:'B (80%) or better in each class, from the last 5 years. Applicants who have finished everything go first.',
+ classes:['BIOL 110 – Human Anatomy','BIOL 112 – Human Physiology','HES 170 – Introduction to Nutrition','NURS 100 – Nurse’s Aide','NURS 111 – Dosage Calculations for Healthcare Providers','NURS 118 – Medical Terminology'],
+ submit:['The online application','Resume','List of your prerequisites with dates and schools','Official high school and college transcripts','Essay of 1 to 2 pages']})
+lvn('Gavilan College|Gilroy',{
+ eligibility:['The page lists only the classes. See the LVN application page for the other rules.'],
+ classNote:'C or better in each class. C− does not count.',
+ classes:['AH 3 – The Person in the Life Cycle, 3 units','BIO 15 – Human Anatomy and Physiology, 5 units, or both BIO 7 – Human Anatomy and BIO 9 – Human Physiology, 9 units','AH 11 – Nutrition, 3 units','PSYC C1000 – Introduction to Psychology, 3 units','ENGL C1000 – Composition, 4 units','STAT C1000 – Introduction to Statistics (was MATH 5), 4 units']})
+lvn('Imperial Valley College|Imperial',{
+ eligibility:['Age 18 or older','U.S. high school diploma or GED','2.5 GPA or higher in the prerequisite classes','Good health and able to lift 35 pounds'],
+ classNote:'The page does not list a minimum grade for each class.',
+ classes:['BIOL 220 – General Microbiology','BIOL 200 or BIOL 204 – Human Anatomy','BIOL 202 or BIOL 206 – Human Physiology','PSY 204 – Developmental Psychology','ENGL C1000 (was ENG 105), ENG 110, ENG 101 or ESL 108','PSYC C1000 – General Psychology (was PSY 101)','AHP 100 – Medical Terminology'],
+ submit:['Application form','Multi-Criteria Grid']})
+lvn('Lassen Community College|Susanville',{
+ eligibility:['High school graduation, GED or California Proficiency Exam','CPR card','C or better in ENGL 1 and MATH 60, or placement at that level'],
+ classNote:'C or better in each class. 20 units in all.',
+ classes:['BIOL 25 and BIOL 26, or BIOL 21 and BIOL 22 – anatomy and physiology, 4 units each','HLTH 25 – Understanding Nutrition, 3 units','HO 3 – Medical Terminology, 3 units','PSY 1 – Introduction to Psychology, 3 units','PSY 18 – Life Span Development, 3 units'],
+ submit:['Application materials from the vocational nursing director: 530-257-6181, ext. 8994']})
+lvn('Los Medanos College|Pittsburg',{
+ eligibility:['U.S. high school diploma or GED','2.5 GPA or higher in the prerequisite classes','No CNA needed'],
+ classNote:'C or better in each class. This is from the 2027 handbook, so check the new one for 2028.',
+ classes:['BIOSC 30 – Introduction to Anatomy and Physiology, 4 units, or both BIOSC 40 – Human Anatomy and BIOSC 45 – Human Physiology, 10 units','MATH 30 – Intermediate Algebra or higher, 4 units','VONUR 20 – Drug Dosage Calculations, 2 units','ENGL C1000 – College Composition, 3 units','NUTRI 55 – Introduction to Nutrition, 3 units','VONUR 8 or EMS 013 – Medical Terminology, 1 or 3 units'],
+ submit:['The online LVN application','Proof of high school diploma or GED','Official college transcripts, sent to Admissions and Records'],
+ after:['Conditional Acceptance form','Background check and drug test','Physical exam, TB test and vaccine records','CPR card','Health insurance']})
+lvn('Merced College|Merced',{
+ eligibility:[hs+', or a college degree','2.0 GPA or higher in the prerequisite classes together'],
+ classNote:'C or better in each class, from the last 5 years.',
+ classes:['ALLH 67 – Medical Terminology','BIOL 50 – Survey of Anatomy and Physiology, or BIOL 16 – General Human Anatomy','NUTR 10 – Nutrition','VOCN 46A – Applied Mathematics for Pharmacology'],
+ submit:['The LVN application','Unofficial Merced College transcript','Official transcripts from other colleges','Equivalency Verification Form, if you need one'],
+ after:['Orientation']})
+lvn('MiraCosta College|Oceanside',{
+ eligibility:['High school diploma, GED or HiSET','Active California CNA certificate','From February 2028: 600 hours of CNA work in the two years before you apply'],
+ classNote:'C or better in each class.',
+ classes:['NURS 151 – Body Systems Survey for Health Professionals, BIO 210 – Human Anatomy, or BIO 220 – Human Physiology','NURS 100 – Basic Pharmacology. From February 2028, NURS 201 instead.'],
+ submit:['The online application, in SURF under Student Forms','Transcripts, sent two weeks before the deadline'],
+ after:['Orientation','Physical exam, lab tests and vaccine records, including COVID','Background check and drug screen','Social Security number or ITIN']})
+lvn('Mission College|Santa Clara',{
+ eligibility:[hs,cnaCard+', or proof you passed both state CNA exams','American Heart Association BLS Provider card'],
+ classNote:'C or better.',
+ classes:['BIO 22, or separate anatomy and physiology classes'],
+ submit:['The online application'],
+ after:['Health clearance, vaccine records and drug screen','Background check and Live Scan fingerprints','Driver’s license, car insurance and registration','Health insurance']})
+lvn('Palo Verde College|Blythe',{
+ eligibility:['ATI TEAS score of 50% or higher, from the last two years'],
+ classNote:'The page links to a separate class list (FTVN Course Requirements). Read it before you apply.',
+ classes:['No class numbers on the program page'],
+ submit:['VN application','TEAS score']})
+lvn('Rio Hondo College|Whittier',{
+ eligibility:[hs+', or a college degree','2.5 GPA or higher in all college classes','2.0 GPA or higher in the prerequisite classes'],
+ classNote:'C or better in each class. Anatomy and psychology must be from the last 5 years. Anatomy must be in person.',
+ classes:['BIOL 125 – Human Anatomy, 4 units','PSYC C1000 – Introduction to Psychology, 3 units','HS 045 or a higher math class, 1 unit'],
+ submit:['The application','Official transcripts from every college','Syllabus for your anatomy class','California driver’s license or ID that matches your application'],
+ after:['Background check and drug screen','Physical exam and vaccine records','American Heart Association Healthcare Provider CPR card','Social Security number or ITIN']})
+lvn('Riverside City College|Riverside',{
+ eligibility:['Age 17 or older','High school diploma or equivalent, or a college degree','2.0 GPA or higher in all college classes','Active, unrestricted California CNA certificate, through the whole program'],
+ classNote:'C or better in each class. 11 units.',
+ classes:['BIO 45, or both BIO 50A and BIO 50B – anatomy and physiology','NVN 55A and NVN 55B','PSYC 9 – birth to death development'],
+ submit:['The online application','Official transcripts dated within 90 days'],
+ after:['American Heart Association BLS card','Health exam','Background check and drug screen','Social Security number or ITIN']})
+lvn('Santa Barbara City College|Santa Barbara',{
+ eligibility:['ATI TEAS version 7: 62% or higher overall, 62% or higher in math and 66% or higher in reading','Active California CNA license','High school graduation or equivalent'],
+ classNote:'C or better. There is no time limit.',
+ classes:['BMS 100 – The Human Body, or both BMS 107 – Human Anatomy and BMS 108 – Human Physiology'],
+ submit:['The online application','Official high school and college transcripts','TEAS results, sent by ATI to “SBCC PN”']})
+lvn('Shasta College|Redding',{
+ eligibility:['High school diploma or equivalent','One of these: a current CNA certificate, a Shasta medical assisting certificate from the last 3 years, or more than 200 hours of direct patient care in the last 3 years'],
+ classNote:'C or better in each class, not in progress.',
+ classes:['NUTR 25 – Nutrition, 3 units','PSYC C1000 – Introduction to Psychology (was PSYC 1A), or PSYC 14 – Psychology of Personal and Social Adjustment, 3 units','BIOL 5 – Human Biology and BIOL 6 – Human Biology Lab. Anatomy and physiology can replace both.'],
+ submit:['Shasta College application','VN waitlist forms','Official sealed transcripts from other colleges','Proof of high school graduation, GED or CHSPE','Vaccine records','Work Experience Verification Form and letter, if you use work hours']})
+lvn('Southwestern College|Otay Mesa',{
+ eligibility:['ATI TEAS composite score of 58% or higher. You may retake it once.','Active CNA certification, or another California certificate the college accepts'],
+ classNote:'Anatomy, physiology and nutrition must be from the last 5 years, with in-person science labs. The sheet does not list a minimum grade.',
+ classes:['BIOL 260 – Human Anatomy, 4 units','BIOL 261 – Physiology, 4 units','HLTH 204 – Fundamentals of Nutrition, 3 units','STAT C1000 – Introduction to Statistics, 4 units, or PSYC 270 or SOC 270, 3 units','ENGL C1000 – Academic Reading and Writing, or ENGL C1001 – Critical Thinking and Writing, 4 units']})
+lvn('Sacramento City College|Sacramento',{
+ eligibility:['ATI TEAS version 7 score of 62 or higher','3.0 GPA or higher in the science classes','2.5 GPA or higher in the other classes','60 points or higher on the Criterion Form. The April 2026 instructions say 65, so ask which one applies.','High school graduation, GED or CHSPE'],
+ classNote:'C or better in each class. Classes in progress do not count.',
+ classes:['One of these: AH 311 – Medical Language for Health-Care Providers, BIOL 302 – Concepts of Human Anatomy and Physiology, BIOL 304 – Introduction to Human Anatomy and Physiology, or both BIOL 430 and BIOL 431 – Anatomy and Physiology. The two college documents differ, so ask if you need both medical terminology and anatomy.','EDUC 300 or PSYC 370 – Human Development: A Life Span, 3 units','ENGL C1000 – Academic Reading and Writing, ESLW 340 – Advanced Composition, or ENGWR 488 – Honors College Composition and Research','NUTRI 300 or NUTRI 480 – Nutrition, 3 units','PSYC C1000 – Introduction to Psychology, 3 units'],
+ submit:['The online VN application','VN Program Worksheet','Official transcripts for high school and the prerequisites','ATI TEAS version 7 Individual Performance Profile','Criterion Form, with proof for the points you claim','Current California healthcare license or certificate, if you claim it','VN Program Enrollment Acknowledgement form']})
+lvn('Mt. San Antonio College|Walnut',{
+ eligibility:['ATI TEAS version 7 score of 60% or higher, from the last 3 years','Age 17 or older','Current, unrestricted CNA certification','U.S. high school transcript, GED or HiSET'],
+ classNote:'The page asks for a CNA certificate instead of college classes.',
+ classes:['No college classes listed'],
+ submit:['The application','Sealed transcripts','Employer letter on letterhead, if you claim work points','Personal statement of 350 to 500 words'],
+ after:['Physical exam','Background check and drug screen']})
+lvn('Mendocino College|Ukiah',{
+ eligibility:['ATI TEAS version 7 score of 54% or higher','12th grade education or equivalent','A pre-application workshop in the two years before you apply'],
+ classNote:'Human anatomy and human physiology are optional. Passing both with a C or better in the last 5 years earns an extra lottery number.',
+ classes:['No college classes needed'],
+ submit:['Sealed official transcripts','Copy of your TEAS score','Proof for any extra lottery numbers'],
+ after:['Background check and drug screen','Physical exam and vaccine records','Healthcare provider CPR card','Liability insurance']})
+lvn('Modesto Junior College|Modesto',{
+ eligibility:['HESI A2 score of 75% or higher','Age 18 or older',hs,'A CNA program certificate, or 1,000 hours of CNA work in the last 5 years','A score of 15 or higher on the college’s screening form'],
+ classNote:'C (75%) or better in each class.',
+ classes:['ANAT 125 – Human Anatomy','FDNTR 219 – Food and Nutrition','MED ASST 321 – Medical Terminology','VOCNR 300 – Introduction to Vocational Nursing'],
+ submit:['The application','Transcripts, or an employer letter for CNA hours'],
+ after:['Physical exam, TB test and vaccine records','Background check and drug screen','BLS card']})
+lvn('Crafton Hills College|Yucaipa',{
+ eligibility:['Age 17 or older',hs,'Active CNA certificate'],
+ classNote:'Pass ACNA, and earn a C or better in pharmacology. The page does not give the class numbers.',
+ classes:['ACNA at Crafton Hills College','Pharmacology for Nurses at Crafton Hills College'],
+ submit:['Crafton Hills College application','The separate VN application','Copy of your CNA certificate from the state website'],
+ after:['Social Security card or ITIN and a photo ID','Background check and drug screen','American Heart Association BLS card','Physical exam and lab tests','Malpractice insurance']})
+lvn('Madera Community College|Madera',{
+ eligibility:['High school diploma, transcript or GED','No entrance exam'],
+ classNote:'C or better in each class, from the last 5 years, not in progress.',
+ classes:['BIO 20 and BIO 22 – anatomy and physiology','FN 35 or FN 40 – nutrition','OT 10 – medical terminology'],
+ submit:['The current application packet, in person','Signed checklist','Transcripts, sent to Admissions and Records']})
+// LVN programs at adult schools
+lvn('Bakersfield Adult School|Bakersfield',{
+ eligibility:['Age 18 or older',hs,'Active CNA license','American Heart Association CPR card'],
+ classNote:'C or better in each class, from the 5 years before you start. Take them at the adult school or a college.',
+ classes:['Medical Math','Medical Terminology','Psychology','Anatomy and Physiology, with lab'],
+ submit:['The online application','Proof of COVID-19 vaccination','Background check'],
+ after:['Physical exam, TB test and vaccine records']})
+lvn('Charles A. Jones Career and Education Center|Sacramento',{
+ eligibility:['TEAS score of 65% or higher','CASAS scores of 248 or higher in reading and 236 or higher in math','High school diploma or equivalent','Active CNA, HHA, CMA, PCA or PCT certification','CPR card'],
+ classNote:'The page lists names, with no class numbers.',
+ classes:['Math for Medications','Medical Terminology','Anatomy and Physiology'],
+ after:['Interview with the director','Health clearance','Drug test and background check']})
+lvn('Clovis Adult Education|Clovis',{
+ eligibility:['Age 18 or older','High school diploma or equivalent','Active CNA certificate','Proof of employment'],
+ classNote:'The page does not give a class number.',
+ classes:['Anatomy and Physiology, 60 hours'],
+ submit:['The application','Sealed transcripts from other schools, before you apply']})
+lvn('Tulare Adult School|Tulare',{
+ eligibility:['TEAS, taken in the 12 months before the deadline. Higher scores go first.','Active CNA certificate'],
+ classNote:'C or better in each class, from the last 5 years.',
+ classes:['Nutrition','Anatomy and Physiology','Medical Terminology, or the district’s Essentials of Nursing'],
+ submit:['Three professional letters','Physical exam','TEAS score']})
+lvn('Fresno Adult School|Fresno',{
+ eligibility:['A workshop, then the PNAT test. You need to score in the school’s top group.'],
+ classNote:'C or better in each class, from the 5 years before you start. This is from the 2025–26 sheet.',
+ classes:['Medical Math','Medical Terminology','Anatomy and Physiology','BT 377 – workplace computers, at Fresno City College','Medical Study Skills']})
+lvn('Inland Career Education Center|San Bernardino',{
+ eligibility:['TEAS score of 60 or higher, taken at the school in the last year. You get two attempts a year.','Current direct care work as a CNA or medical assistant'],
+ classNote:'From the last 5 years. Online classes from fall 2026 need an in-person final.',
+ classes:['Medical Math','Medical Terminology'],
+ submit:['Three professional references']})
+lvn('North Orange County Regional Occupational Program|Anaheim',{
+ eligibility:['HESI A2. The page does not give a passing score.','Age 18 or older','Government photo ID'],
+ classNote:'C or better in each class.',
+ classes:['Medical Terminology','Anatomy and Physiology']})
+lvn('Grossmont Health Occupations Center|Santee',{
+ eligibility:['Current ATI TEAS. The page does not give a passing score.','High school graduation or equivalent','Active California CNA certificate'],
+ classNote:'Finish it before you apply.',
+ classes:['Anatomy and Physiology'],
+ submit:['The application','Official proof of your anatomy and physiology class','TEAS report']})
+// LVN programs at private and adult schools that ask for no college classes, or name none
+const noClasses=(names,eligibility,after,lists)=>lvn(names,{eligibility,classNote:'We found no college classes listed for this program. Ask an advisor to confirm.',classes:['No prerequisite classes listed'],...(after?{after}:{}),...lists})
+const checks=['Physical exam and vaccine records','Background check and drug screen']
+noClasses('Aberdeen Institute|Check campus',['TEAS score of 41.7% or higher, from the last two years'])
+noClasses('Allied Medical & Health Services|Glendale',['Wonderlic scores of 303 or higher in verbal and 294 or higher in math','Age 18 or older',hs,'Current CNA certificate, or a nursing assistant diploma from the last 5 years'],['Health clearance','Background check'],{submit:['Two recommendation letters']})
+noClasses(['American Career College|Anaheim (Orange County)','American Career College|Los Angeles','American Career College|Ontario'],['Wonderlic SLE-Q score of 21 or higher. A HESI score of 70% or higher from the last 3 years, or a Wonderlic SLE of 21 or higher from the last 5 years, also counts.',hs],['Background check','Health screening and vaccine records'])
+noClasses('Angeles Institute|Artesia',['School entrance exam and essay. The passing score is not published.','Age 17 or older',hs,'An interview'],['Background check'],{submit:['Transcripts','Identification']})
+noClasses(['Annenberg School of Nursing|Reseda','Annenberg School of Nursing|Los Angeles'],['TEAS score of 58.7% or higher. One retake is allowed.','Age 18 or older',hs,'Written English assessment','An interview'],checks)
+noClasses('Blake Austin College|Vacaville',['Math test score of 80% or higher','HESI reading and vocabulary scores of 60% or higher each','Up to three attempts in four weeks',hs,'An interview, after you pass the tests'],checks)
+noClasses(['California Career Institute|Anaheim','California Career Institute|Centinela'],['Wonderlic SLE-Q score of 18 or higher','Age 17 or older',hs,'An interview'],['Background check and drug screen'],{submit:['Valid identification']})
+noClasses(['Career Care Institute|Lancaster','Career Care Institute|Moreno Valley','Career Care Institute|Oxnard'],['School entrance exam, by appointment. The passing score is not published.',hs,'An interview with the program director','Orientation'],checks,{submit:['Identification','One recommendation letter']})
+noClasses('Career Development Institute|Los Angeles',['Free 105-question test in grammar, reading and basic math',hs+', or a college degree','An interview with a director'],null,{submit:['California driver’s license','Social Security card','School records','Registration fee']})
+noClasses(['Bakersfield','Rancho Mirage','Sacramento','San Jose','Santa Maria','Visalia'].map(c=>'Carrington College|'+c),['TEAS combined score of 50% or higher'],['Medical exam','American Heart Association BLS card, before you start','Background check and drug screen, no more than 90 days before you start'])
+noClasses('Central Coast College|Salinas',['TEAS score of 55 or higher'])
+noClasses('Clement Career College|Los Angeles',['TEAS-based exam: 65% or higher in math, reading and English. You get two attempts.','Age 17 or older',hs,'Nurse assistant training'],null,{submit:['Letter to the director','Two recommendation letters']})
+noClasses('CNI College|Santa Ana',['One of these: Wonderlic SLE 18 or higher, TEAS version 7 at 50% or higher, or HESI. The page lists HESI as both 70% and 75%, so ask.','ATI SmartPrep course, before you start'],checks)
+noClasses(['Garden Grove','North Hollywood','San Bernardino','San Diego'].map(c=>'Concorde Career College|'+c),['Wonderlic SLE score of 17 or higher. You get three attempts.','HESI A2 score of 70 or higher. You get two attempts.'])
+noClasses('Contra Costa Medical Career College|Antioch',['TEAS score of 55% or higher',hs,'An interview'])
+noClasses('Dalrada Career Institute|San Diego',['HESI scores of 70% or higher in reading and 70% or higher in math. You get three tries a year.',hs,'An interview with the director'],['Medical clearance','BLS card','Drug test and background check'],{submit:['Identification']})
+noClasses('First Lady Permanente|Turlock',['TEAS. The passing score is not published.',hs],[...checks,'BLS card'])
+noClasses('Homestead Schools|Costa Mesa',['Preadmission test score of 76% or higher','Age 17 and a half or older',hs,'An interview'],['Background check'],{submit:['Proof of legal residence']})
+noClasses('Homestead Schools|Torrance',['Preadmission test score of 76% or higher','Age 17 and a half or older',hs,'An interview'],['Background check'],{submit:['Proof of legal residence']})
+noClasses(['Institute of Technology|Clovis','Institute of Technology|Modesto'],['Wonderlic SLE score of 20 or higher','HESI A2 score in the 70th percentile or higher','Critical thinking exam score of 750 or higher',hs+', or an associate degree'],['Physical exam, TB test and vaccine records','Drug screen'])
+noClasses('Institute of Technology|Redding',['Wonderlic SLE score of 20 or higher','Flexi Quiz score of 62 or higher',hs+', or an associate degree'],['Physical exam, TB test and vaccine records','Drug screen'])
+noClasses('Integrity College of Health|Pasadena',['SLE score of 19 or higher','TEAS score of 60 or higher, from the last year','An interview'],['Physical exam, TB test and vaccine records','Background check and drug screen'])
+noClasses('LAUSD-Maxine Waters Employment Preparation Center|Los Angeles',['ATI TEAS score of 55 or higher','Age 17 or older to start, and 18 by graduation'])
+noClasses('LAUSD-North Valley Occupational Center|Los Angeles',['ATI TEAS score of 55 or higher','CASAS at grade 12 or higher in reading and grade 11 or higher in math','High school completion or equivalent'])
+noClasses(['Marian College|Los Angeles','Marian College|Van Nuys'],['Wonderlic SLE score of 20 or higher','Math questionnaire score of 5 or higher','Essay score of 10 or higher','Age 17 or older','High school diploma, GED, HiSET or TASC','An interview'])
+noClasses('Medical Allied Career Center|Check campus',['TEAS score of 60% or higher, taken at the school','High school diploma or equivalent'],['Physical exam and vaccine records','TB test from the last six months','Background check and drug screen'],{submit:['Identification','Essay on why you want to be a nurse']})
+noClasses('Medical Career College|Fremont',['Wonderlic score of 17 or higher out of 50. The 2026 catalog lists a different exam, so ask.','Age 17 or older','High school completion'],['Background check','Physical exam and TB test','BLS card'],{submit:['California ID','Social Security number']})
+noClasses('Meta Polytechnic|Check campus',['ATI TEAS score of 60% or higher','2.5 high school GPA or higher'],['American Heart Association CPR card','Background check','Physical exam and vaccine records'],{submit:['High school records','California ID','Social Security number','Resume']})
+noClasses('National Career College|Los Angeles',['SLE score of 21 or higher','TEAS score of 45% or higher','High school diploma or equivalent','California residency','An interview and campus tour'],null,{submit:['$75 registration fee']})
+noClasses(['Anaheim','Bakersfield','Long Beach','Pomona','Riverside','San Diego','Van Nuys','West Covina','South Gate'].map(c=>'North-West College|'+c),['Wonderlic SLE-Q score of 18 or higher','NLN NEX score of 32% or higher','These scores come from a July 2024 sheet for all campuses, so confirm them with yours'])
+noClasses('Northern California Nursing Academy|Daly City',['Age 18 or older when you start','High school completion or equivalent'],['Background check','Proof of good health'],{submit:['Identification']})
+lvn('Nurses’ Development Center|Cypress'.replace('’',"'"),{
+ eligibility:['HESI Admission Assessment. The catalog gives no minimum score.','Age 17 or older',hs+', or a college degree'],
+ classNote:'From the last five years. You can pass the school’s exam instead.',
+ classes:['Medical Terminology'],
+ submit:['Written essay','Photo ID'],
+ after:['Background check and Live Scan fingerprints','Medical clearance']})
+lvn(['Pacific College|Costa Mesa','Pacific College|Lakewood','Pacific College|Ontario'],{
+ eligibility:['Wonderlic SLE-Q score of 17 or higher','Age 17 or older','An interview with the program director'],
+ classNote:'Finish the required general education classes before nursing classes start. The page does not name them.',
+ classes:['No class names or numbers listed'],
+ after:['Background check and drug screen','Health screening']})
+noClasses('Quest Nursing Education Center|Oakland',['Wonderlic Scholastic Exam score of 15 or higher','High school diploma or equivalent','Age 17 or older by the end of the program','An interview'],['Background check and drug screen','BLS card'],{submit:['Social Security number or ITIN']})
+noClasses(['Stanbridge University|Irvine','Stanbridge University|Los Angeles','Stanbridge University|Riverside','Stanbridge University|San Marcos (San Diego campus)'],['Next Generation ACCUPLACER scores of 232 or higher in reading and 212 or higher in arithmetic',hs+', or a college degree','Program readiness survey'],['Background check'])
+noClasses('The Nurse Academy|National City',['ATI TEAS score of 60% or higher','Age 18 or older',hs],['Physical exam and TB test','Background check'],{submit:['Identification']})
+lvn(['Bakersfield','Concord','Fremont','Hayward','Sacramento','San Jose','South San Francisco','Ontario'].map(c=>'Unitek College|'+c),{
+ eligibility:['SLE-Q score of 17 or higher','High school completion'],
+ classNote:'Finish it within the 12 months before you start.',
+ classes:['The school’s own VN prerequisite course']})
+noClasses('Xavier College|Stockton',['TEAS cumulative score of 60% or higher. You get two attempts.','Age 17 or older','Diploma, or official high school or GED transcript'],null,{submit:['Photo ID','$100 application fee']})
+lvn(['Concord','Fresno','Modesto','Sacramento','San Jose'].map(c=>'Gurnick Academy of Medical Arts|'+c),{
+ eligibility:['CCAT exam. Scores of 16 or higher earn points.','Age 17 or older for the first course, and 18 when the main classes start'],
+ classNote:'Recent classes with a C or better may replace it.',
+ classes:['Essential Medical Bioscience, taken at the school']})
+lvn(['High Desert Medical College|Lancaster','High Desert Medical College|Temecula','High Desert Medical College|Bakersfield'],{
+ eligibility:['TEAS score of 55% or higher',hs],
+ classNote:'75% or higher.',
+ classes:['The school’s own vocational nursing prerequisite course'],
+ after:checks})
+noClasses('Prestige Career College|Huntington Park',['TEAS. There is no passing score, but 75% or higher earns points.','Age 18 or older',hs,'California residence','An interview'],['Medical clearance'])
+noClasses('Regan Career Institute|El Monte',['ATI TEAS score of 52% or higher','3.0 GPA or higher','Age 18 or older',hs,'An interview'])
+noClasses('St. Raphael Nursing School|Sylmar',['TABE score of 75% or higher. One retake is allowed.',hs,'High school level English'])
+noClasses('Genesis Medical College|Tustin',['HESI scores of 65% or higher in math and science and 65% or higher in reading, from the last two years','2.0 high school GPA or higher','An interview'],['Background check and drug screen'],{submit:['Proof of education','CPR card','500-word essay','Resume']})
+noClasses('All Healthcare Institute|Stanton',['The school’s own exam, or a TEAS or HESI A2 score of 70% or higher from the last six months','Age 18 or older',hs,'An interview'],['Physical exam and vaccine records','Background check'])
+noClasses('Comfort Paradise Training Institute|Alhambra',['School entrance exam. The passing score is not published.','Age 17 or older',hs],['Physical exam, TB test and vaccine records','Fingerprints'])
+noClasses('Project Heartbeat College|Oakland',['TEAS score of 60% or higher. You get three attempts.','Age 18 or older when you start',hs],['BLS card','Background check','Vaccine records'])
+noClasses('Ventura Training Institute|Camarillo',['ATI TEAS. The highest scores get in.','100% on the school’s Basic Math for Nursing test','Age 18 or older',hs,'An interview'],['CPR card','Background check and drug screen'],{submit:['Transcripts']})
+noClasses('Hacienda La Puente Adult Education|Willow Campus',['CASAS test. The passing scores are not published.','Age 18 or older','High school diploma or equivalent','Current CNA certificate, before the CASAS','An information session','Transitions to Nursing module'])
 })()
 const requirementSections=[['eligibility','What you need to apply'],['classes','Classes you need','classNote'],['also','Other classes','alsoNote'],['submit','What to send in'],['after','After you are accepted']]
 const requirementsFor=i=>requirementLists[[rows[i][0],rows[i][3],rows[i][1],rows[i][2]].join('|')]
