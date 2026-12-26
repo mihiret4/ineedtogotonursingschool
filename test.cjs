@@ -49,6 +49,12 @@ for(let [i,x] of Object.entries(info)){
 }
 assert.equal(findFits({}).length,0)
 assert(findFits({state:'CA',type:'BSN',teas:'95'}).some(r=>r.i===4))
+const fitStates=state=>new Set(findFits({state,teas:'95',overall:'4'}).map(r=>rows[r.i][0]))
+assert.deepEqual([...fitStates(['CA','OR'])].sort(),['CA','OR'])
+assert.deepEqual([...fitStates(['OR'])],['OR'])
+assert.deepEqual([...fitStates('OR')],['OR'])
+assert(fitStates([]).size>2)
+assert.equal(fitStates('').size,fitStates([]).size)
 assert.equal(assess(4,{teas:'74'}).gap.length,1)
 assert.equal(assess(4,{teas:'75'}).pass.length,1)
 assert.equal(assess(10,{ap1:'C',ap1Date:'2018-01-01',target:'2027-01-01'}).gap.length,2)
