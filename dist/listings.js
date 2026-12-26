@@ -5,6 +5,12 @@
 const firstListing=1000
 // State lists we compared the listings with: [RN list, LPN list], or one list for both. A blank means that list wasn't found.
 const boardLists={
+ "AK": [
+  "https://www.commerce.alaska.gov/web/Portals/5/pub/BoardMeetings/NURminutes_2025_12_19.pdf"
+ ],
+ "MO": [
+  "https://pr.mo.gov/boards/nursing/schoolsofnursing.pdf"
+ ],
  "AL": [
   "https://www.abn.alabama.gov/wp-content/uploads/2026/07/00_CY2025_Website_Approved-Programs_Rev_MSN_Prelicensure-Progr_by-Degrees.pdf"
  ],
@@ -105,7 +111,7 @@ const boardLists={
   "https://nevadanursingboard.org/wp-content/uploads/2026/07/Nursing-programs-06.01.26.pdf"
  ],
  "NY": [
-  "",
+  "https://www.op.nysed.gov/professions/registered-professional-nursing/nursing-education/new-york-state-nursing-programs/new-york-state-rn-nclex-results-2023-2027",
   "https://www.op.nysed.gov/professions/registered-professional-nursing/nursing-education/new-york-state-nursing-programs/new-york-state-pn-nclex-results-2023-2027"
  ],
  "OH": [
@@ -376,7 +382,7 @@ CO|BSN|Colorado State University Pueblo|Pueblo|https://www.csupueblo.edu/
 CO|ADN|Community College of Aurora|Aurora|https://www.ccaurora.edu/
 CO|Bridge|Community College of Denver|Denver|https://www.ccd.edu/
 CO|LVN|Community College of Denver|Denver|https://www.ccd.edu/
-CO|BSN|Concorde Career College|Aurora|https://www.concorde.edu/
+CO|BSN|Concorde Career College|Denver|https://www.concorde.edu/
 CO|ADN|Denver College of Nursing|Denver|https://www.denvercollegeofnursing.edu/
 CO|BSN|Denver College of Nursing|Denver|https://www.denvercollegeofnursing.edu/
 CO|LVN|Emily Griffith Technical College|Denver|https://www.emilygriffith.edu/
@@ -776,7 +782,7 @@ FL|LVN|Trinity School of Nursing|Plantation|
 FL|LVN|Universal Training Center|Wilton Manors|
 FL|BSN|University of Florida|Gainesville|https://www.ufl.edu/
 FL|BSN|University of Miami|Coral Gables|https://www.miami.edu/
-FL|BSN|University of South Florida|West Palm Beach|https://www.usf.edu/
+FL|BSN|University of South Florida|Tampa|https://www.usf.edu/
 FL|BSN|University of West Florida|Pensacola|https://uwf.edu/
 FL|ADN|Valencia College|Orlando|https://valenciacollege.edu/
 FL|ADN|West Coast University|Doral|https://westcoastuniversity.edu/
@@ -1812,7 +1818,7 @@ MO|BSN|Culver-Stockton College|Canton|https://www.culver.edu/
 MO|ADN|East Central College|Rolla|https://www.eastcentral.edu/
 MO|ADN|East Central College|Union|https://www.eastcentral.edu/
 MO|LVN|East Central College|Rolla|https://www.eastcentral.edu/
-MO|LVN|Four Rivers Career Center|Washington|https://frcc.washington.k12.mo.us/
+MO|LVN|Four Rivers Career Center|Washington|https://frcc.washington.k12.mo.us/|Not on the Missouri board list
 MO|Diploma|Franklin Technology Center Adult Education|Joplin|https://www.franklintechnologycenter.com/
 MO|LVN|Franklin Technology Center Adult Education|Joplin|https://www.franklintechnologycenter.com/
 MO|BSN|Goldfarb School of Nursing at Barnes-Jewish College|St. Louis|https://www.barnesjewishcollege.edu/
@@ -1822,7 +1828,7 @@ MO|ADN|Jefferson College|Hillsboro|https://www.jeffco.edu/
 MO|LVN|Jefferson College|Hillsboro|https://www.jeffco.edu/
 MO|LVN|Kirksville Area Technical Center|Kirksville|https://www.kirksville.k12.mo.us/o/katc
 MO|LVN|Lex La-Ray Technical Center|Lexington|https://www.lexlaray.com/
-MO|ADN|Lincoln University|Jefferson City|https://www.lincolnu.edu/
+MO|ADN|Lincoln University|Jefferson City|https://www.lincolnu.edu/|Not on the Missouri board list
 MO|BSN|Lincoln University|Jefferson City|https://www.lincolnu.edu/
 MO|BSN|Maryville University of Saint Louis|St. Louis|https://www.maryville.edu/
 MO|ADN|Metropolitan Community College-Kansas City|Kansas City|https://www.mcckc.edu/
@@ -1850,16 +1856,16 @@ MO|BSN|Research College of Nursing|Kansas City|https://researchcollege.edu/
 MO|BSN|Saint Louis University|St. Louis|https://www.slu.edu/
 MO|MSN|Saint Louis University|St. Louis|https://www.slu.edu/
 MO|LVN|Saline County Career Center|Marshall|https://www.marshallschools.com/o/career-center
-MO|ADN|Southeast Missouri Hospital College of Nursing and Health Sciences|Cape Girardeau|https://www.sehcollege.edu/
-MO|LVN|Southeast Missouri Hospital College of Nursing and Health Sciences|Cape Girardeau|https://www.sehcollege.edu/
+MO|ADN|Mercy University of Nursing and Health Professions|Cape Girardeau|https://www.sehcollege.edu/
+MO|LVN|Mercy University of Nursing and Health Professions|Cape Girardeau|https://www.sehcollege.edu/
 MO|BSN|Southeast Missouri State University|Cape Girardeau|https://www.semo.edu/
 MO|LVN|Southern Missouri Technical Institute|West Plains|https://www.zizzers.org/
 MO|ADN|Southwest Baptist University|Springfield|https://www.sbuniv.edu/
 MO|BSN|Southwest Baptist University|Bolivar|https://www.sbuniv.edu/
 MO|ADN|St Charles Community College|Cottleville|https://www.stchas.edu/
 MO|LVN|St Charles Community College|Cottleville|https://www.stchas.edu/
-MO|ADN|St Louis College of Health Careers-Fenton|Fenton|https://www.slchc.edu/
-MO|LVN|St Louis College of Health Careers-Fenton|Fenton|https://www.slchc.edu/
+MO|ADN|Stepful College|Fenton|https://www.slchc.edu/
+MO|LVN|Stepful College|Fenton|https://www.slchc.edu/
 MO|ADN|State Fair Community College|Sedalia|https://www.sfccmo.edu/
 MO|LVN|State Fair Community College|Sedalia|https://www.sfccmo.edu/
 MO|ADN|State Technical College of Missouri|Linn|https://www.statetechmo.edu/
@@ -2307,7 +2313,7 @@ NY|LVN|Albany BOCES-Adult|Albany|https://www.capitalregionboces.org/adult-educat
 NY|ADN|AMG School of Nursing|Brooklyn|https://amg.edu/
 NY|LVN|AMG School of Nursing|Brooklyn|https://amg.edu/
 NY|ADN|Arnot Ogden Medical Center|Elmira|https://www.arnothealth.org/
-NY|Diploma|Arnot Ogden Medical Center|Elmira|https://www.arnothealth.org/
+NY|Diploma|Arnot Ogden Medical Center|Elmira|https://www.arnothealth.org/|Listed by the state as an associate degree program
 NY|ADN|Belanger School of Nursing|Schenectady|https://www.ellismedicine.org/school-of-nursing/
 NY|LVN|Borough of Manhattan Community College|New York|https://www.bmcc.cuny.edu/
 NY|ADN|Bronx Community College|Bronx|https://www.bcc.cuny.edu/
@@ -3691,6 +3697,151 @@ WY|ADN|Northwest College|Powell|https://www.nwc.edu/
 WY|LVN|Northwest College|Powell|https://www.nwc.edu/
 WY|ADN|Western Wyoming Community College|Rock Springs|https://www.westernwyoming.edu/
 WY|LVN|Western Wyoming Community College|Rock Springs|https://www.westernwyoming.edu/
+MO|LVN|Applied Technology North County|Florissant|https://www.appliedtech.edu/
+MO|LVN|Cass Career Center|Harrisonville|
+MO|LVN|Crowder College|Jane|https://www.crowder.edu/
+MO|LVN|Hannibal-LaGrange University|Hannibal|https://www.hlg.edu/
+MO|LVN|Moberly Area Community College|Columbia|https://www.macc.edu/
+MO|LVN|Moberly Area Community College|Mexico|https://www.macc.edu/
+MO|LVN|North Central Missouri College|Savannah|https://www.ncmissouri.edu/
+MO|LVN|Stepful College|St. Louis|
+MO|LVN|St. Louis Community College|St. Louis|https://stlcc.edu/
+MO|LVN|State Fair Community College|Clinton|https://www.sfccmo.edu/
+MO|LVN|State Fair Community College|Osage Beach|https://www.sfccmo.edu/
+MO|LVN|Three Rivers College|Kennett|https://trcc.edu/
+MO|LVN|Three Rivers College|Sikeston|https://trcc.edu/
+MO|LVN|University of Central Missouri|Lee's Summit|https://www.ucmo.edu/
+MO|ADN|Cox College|Monett|https://coxcollege.edu/
+MO|ADN|Lincoln University|Fort Leonard Wood|https://www.lincolnu.edu/
+MO|ADN|Moberly Area Community College|Mexico|https://www.macc.edu/
+MO|ADN|Moberly Area Community College|Hannibal|https://www.macc.edu/
+MO|ADN|Moberly Area Community College|Columbia|https://www.macc.edu/
+MO|ADN|Moberly Area Community College|Kirksville|https://www.macc.edu/
+MO|ADN|North Central Missouri College|Savannah|https://www.ncmissouri.edu/
+MO|ADN|Southwest Baptist University|Salem|https://www.sbuniv.edu/
+MO|ADN|St. Louis Community College-Florissant Valley|St. Louis|https://stlcc.edu/
+MO|ADN|St. Louis Community College-Meramec|St. Louis|https://stlcc.edu/
+MO|ADN|St. Louis Community College-Wildwood|Wildwood|https://stlcc.edu/
+MO|ADN|State Fair Community College|Clinton|https://www.sfccmo.edu/
+MO|ADN|State Fair Community College|Osage Beach|https://www.sfccmo.edu/
+MO|ADN|Three Rivers College|Sikeston|https://trcc.edu/
+MO|BSN|Arizona College of Nursing|St. Louis|https://www.arizonacollege.edu/
+MO|BSN|Central Methodist University|Columbia|https://www.centralmethodist.edu/
+MO|BSN|Grand Canyon University|St. Louis|https://www.gcu.edu/
+MO|BSN|Lindenwood University|St. Charles|https://www.lindenwood.edu/
+MO|BSN|Ponce Health Sciences University|St. Louis|
+MO|BSN|Rockhurst University Saint Luke's College of Nursing and Health Sciences|Kansas City|https://www.rockhurst.edu/
+MO|BSN|University of Central Missouri|Lee's Summit|https://www.ucmo.edu/
+NY|ADN|Swedish Institute|New York|
+NY|ADN|Rochester General College of Health Careers|Rochester|
+NY|BSN|Bryant & Stratton College|Liverpool|https://www.bryantstratton.edu/
+NY|BSN|Helene Fuld College of Nursing|New York|https://www.helenefuld.edu/
+NY|BSN|Hofstra University|Hempstead|https://www.hofstra.edu/
+NY|MSN|St. Bonaventure University|St. Bonaventure|https://www.sbu.edu/
+FL|ADN|Agape Academy of Sciences|Delray Beach|
+FL|ADN|Chancellor Institute|Margate|https://ichancellor.edu/
+FL|ADN|Essential School of Nursing|Miami Gardens|
+FL|ADN|Future Tech Institute|Miami|
+FL|ADN|Gladstone College of Nursing|Davie|
+FL|ADN|HCA Florida Mercy Hospital College of Nursing|Miami|
+FL|ADN|Ideal Professional Institute|Miami Gardens|
+FL|ADN|Lincoln Memorial University|Brandon|https://www.lmunet.edu/
+FL|ADN|Medworld Academy|West Palm Beach|
+FL|ADN|Nursing Network Christian School|Lauderhill|
+FL|ADN|Quest Nursing Education Center|Tampa|
+FL|ADN|Rasmussen University|Odessa|https://rasmussen.edu/
+FL|ADN|Renaissance Career Institute|North Miami Beach|
+FL|ADN|Renaissance Health Institute|West Palm Beach|
+FL|ADN|Riggs College of Allied Health|Longwood|
+FL|ADN|South College|Orlando|https://www.south.edu/
+FL|ADN|South Florida College of Nursing|Doral|
+FL|ADN|Southeastern College|West Palm Beach|https://www.sec.edu/
+FL|ADN|Southeastern University|Lakeland|https://www.seu.edu/
+FL|ADN|Sovereign School of Nursing|North Miami|
+FL|ADN|Starlen College of Nursing|Lauderhill|
+FL|ADN|Sunlight Healthcare Academy|Longwood|
+FL|ADN|Sunrise School of Nursing|Plantation|
+FL|ADN|Tampa Medical College|Tampa|
+FL|ADN|Techni-Pro Institute|Boca Raton|
+FL|ADN|Victory College of Nursing|Fort Lauderdale|
+FL|BSN|Carleen Health Institute of South Florida|Plantation|
+FL|BSN|College of Health and Allied Development|West Palm Beach|
+FL|BSN|Pensacola Christian College|Pensacola|https://www.pcci.edu/
+FL|BSN|Quest Nursing Education Center|Tampa|
+FL|BSN|Saint Leo University|Saint Leo|https://www.saintleo.edu/
+FL|BSN|South College|Orlando|https://www.south.edu/
+FL|BSN|South University|Orlando|https://www.southuniversity.edu/
+FL|BSN|South University|West Palm Beach|https://www.southuniversity.edu/
+FL|BSN|Utica University|Miramar|https://www.utica.edu/
+FL|BSN|Utica University|St. Petersburg|https://www.utica.edu/
+FL|BSN|Webber International University|Babson Park|https://webber.edu/
+FL|BSN|Western Governors University|Orlando|https://www.wgu.edu/
+FL|MSN|Utica University|St. Petersburg|https://www.utica.edu/
+FL|Diploma|Fort Myers Technical College|Fort Myers|https://www.fortmyerstech.edu/
+AK|LVN|UAF Community and Technical College|Fairbanks|https://www.ctc.uaf.edu/
+AK|BSN|University of Alaska Anchorage|Fairbanks|https://www.uaa.alaska.edu/
+SD|LVN|Sisseton Wahpeton College|Sisseton|https://www.swcollege.edu/
+NM|LVN|Central New Mexico Community College|Albuquerque|https://www.cnm.edu/
+NM|LVN|Southeast New Mexico College|Carlsbad|https://senmc.edu/
+NM|LVN|Albuquerque Public Schools Career Enrichment Center|Albuquerque|https://www.aps.edu/
+NM|LVN|New Mexico State University-Alamogordo|Alamogordo|https://alamogordo.nmsu.edu/nursing/nmsua-nursing.html
+NM|ADN|New Mexico State University-Alamogordo|Alamogordo|https://alamogordo.nmsu.edu/nursing/nmsua-nursing.html
+NM|ADN|Mesalands Community College|Tucumcari|https://www.mesalands.edu/
+NM|ADN|Navajo Technical University|Crownpoint|https://www.navajotech.edu/academics/associate-of-applied-science/registered-nurse/
+NM|BSN|Grand Canyon University|Albuquerque|https://www.gcu.edu/degree-programs/absn-accelerated-bsn/new-mexico/albuquerque
+NM|BSN|University of New Mexico|Gallup|https://www.unm.edu/
+NM|BSN|University of New Mexico|Los Lunas|https://www.unm.edu/
+NM|BSN|University of New Mexico|Taos|https://www.unm.edu/
+CO|LVN|Pikes Peak State College|Colorado Springs|https://www.pikespeak.edu/programs/nursing
+CO|LVN|Concorde Career College|Denver|https://www.concorde.edu/aurora
+CO|ADN|Galen College of Nursing|Aurora|https://galencollege.edu/aurora
+CO|BSN|Galen College of Nursing|Aurora|https://galencollege.edu/aurora
+CO|BSN|Arizona College of Nursing|Aurora|https://www.arizonacollege.edu/aurora-colorado-nursing-school
+CO|BSN|AdventHealth University|Greenwood Village|https://www.ahu.edu/denver/nursing
+CO|BSN|Concordia University, St. Paul|Greenwood Village|https://global.csp.edu/programs/absn-denver/
+CO|BSN|Grand Canyon University|Englewood|https://www.gcu.edu/degree-programs/absn-accelerated-bsn/colorado/denver
+CO|BSN|Western Colorado University|Gunnison|https://western.edu/undergraduate/nursing/
+NJ|BSN|Kean University|Union|https://www.kean.edu/academics/programs/nursing
+NJ|BSN|Eastern International College|Jersey City|https://www.eicollege.edu/
+NJ|MSN|Georgian Court University|Lakewood|https://georgian.edu/academics/graduate-programs/direct-entry-master-of-science-in-nursing/
+NJ|MSN|Fairleigh Dickinson University-Metropolitan Campus|Teaneck|https://www.fdu.edu/program/nursing-entry-level-msn/
+NJ|Diploma|RWJBarnabas Health School of Nursing|Elizabeth|https://www.rwjbh.org/rwjbarnabas-health-school-of-nursing/program/
+NJ|Diploma|RWJBarnabas Health School of Nursing|Oceanport|https://www.rwjbh.org/rwjbarnabas-health-school-of-nursing/program/
+VA|BSN|George Washington University|Ashburn|https://nursing.gwu.edu/node/100
+VA|LVN|Bedford County Public Schools|Bedford|https://bedfordghsa.sharpschool.net/our_programs/practical_nursing_i___i_i
+VA|LVN|Central School of Practical Nursing|Norfolk|https://ntc.npsk12.com/academics/central-school-of-practical-nursing
+VA|LVN|Chesapeake School of Practical Nursing|Chesapeake|https://www.cpschools.com/page/adult-and-continuing-education/
+VA|LVN|Chesterfield County Public Schools|Chesterfield|https://oneccps.org/page/adult-continuing-education
+VA|LVN|Fairfax County School of Practical Nursing|Falls Church|https://fcps.edu/academics/high/career-and-technical-education/practical-nursing
+VA|LVN|Giles County Technology Center|Pearisburg|https://gcpsts.ss13.sharpschool.com/student_parent_resources/evening_adult_classes/nursing_program/
+VA|LVN|Mountain Gateway Community College|Clifton Forge|https://www.mgcc.edu/practical-nursing
+VA|LVN|Northern Virginia Community College|Reston|https://www.nvcc.edu/workforce/lpn/
+VA|LVN|Page County Technical Center|Luray|https://pagecounty.k12.va.us/o/pctc/page/practical-nursing
+VA|LVN|Petersburg City Public Schools|Petersburg|https://www.petersburg.k12.va.us/
+VA|LVN|Prince William County Public Schools|Manassas|https://pwcs.edu/practicalnursing
+VA|LVN|Russell County Career and Technology Center|Lebanon|https://russell.k12.va.us/o/rcctc/page/practical-nursing
+VA|LVN|Smyth Career and Technology Center|Marion|https://sites.google.com/scsb.org/sctc-practicalnursing/practical-nursing-home-page
+VA|LVN|Standard Healthcare Services College of Nursing|Vienna|https://www.standardcollege.edu/
+VA|LVN|Ultimate Health Institute|Manassas|https://uhi.edu/
+VA|LVN|Valley Career and Technical Center|Fishersville|https://www.valleytech.us/practical-nursing-admissions/
+VA|LVN|Virginia Beach School of Practical Nursing|Virginia Beach|https://techcenter.vbschools.com/school/programs-of-study/licensed-practical-nursing
+VT|LVN|Vermont State University|Bennington|https://vermontstate.edu/
+VT|LVN|Vermont State University|Brattleboro|https://vermontstate.edu/
+VT|LVN|Vermont State University|Castleton|https://vermontstate.edu/
+VT|LVN|Vermont State University|Johnson|https://vermontstate.edu/
+VT|LVN|Vermont State University|Lyndon|https://vermontstate.edu/
+VT|LVN|Vermont State University|St. Albans|https://vermontstate.edu/
+VT|LVN|Vermont State University|Williston|https://vermontstate.edu/
+VT|ADN|Vermont State University|Bennington|https://vermontstate.edu/
+VT|ADN|Vermont State University|Brattleboro|https://vermontstate.edu/
+VT|ADN|Vermont State University|Castleton|https://vermontstate.edu/
+VT|ADN|Vermont State University|Johnson|https://vermontstate.edu/
+VT|ADN|Vermont State University|Lyndon|https://vermontstate.edu/
+VT|ADN|Vermont State University|St. Albans|https://vermontstate.edu/
+VT|ADN|Vermont State University|Williston|https://vermontstate.edu/
+VT|BSN|Vermont State University|Castleton|https://vermontstate.edu/
+VA|LVN|ECPI University|Roanoke|https://www.ecpi.edu/programs/lpn
+CO|ADN|Front Range Community College|Westminster|https://www.frontrange.edu/programs-courses/program-list/nursing-program/westminster-campus-nursing
 `.trim().split('\n')
 listings.forEach((line,j)=>{
  const [state,type,school,city,site,closed]=line.split('|'),i=firstListing+j,lists=boardLists[state]||[]
