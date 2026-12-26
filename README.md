@@ -31,3 +31,7 @@ Then open http://127.0.0.1:8000/. Opening `index.html` as a file does not work, 
 Add new programs to the end of `rows` in `dist/data.js`. Do not reorder existing rows, because saved schools, tests and articles use their position.
 
 School requirements change. Some profiles are incomplete, so confirm details with the school.
+
+## Publishing
+
+Every change to the `main` branch is built, tested and published to GitHub Pages by `.github/workflows/pages.yml`. If a test fails, the live site stays as it was.
