@@ -125,7 +125,7 @@ for(let k in listingDetails){
 }
 for(let k in examFormulas){
  const i=ids.find(i=>formulaFor(i)===examFormulas[k])
- assert(i!==undefined&&fieldValue(i,0).includes('gpatool'),k)
+ assert(i!==undefined&&fieldValue(i,1).includes('gpatool')&&!fieldValue(i,0).includes('gpatool'),k)
 }
 const hancock=examFormulas['CA|Bridge|Allan Hancock College|Santa Maria']
 for(let gpa in meritTable)meritTable[gpa].forEach((score,n)=>{if(score!=null)assert.equal(Number(examNeeded(hancock,gpa,n)),score,gpa+' '+n)})

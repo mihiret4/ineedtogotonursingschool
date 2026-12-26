@@ -1819,8 +1819,8 @@ const rows=[
   "Allan Hancock College",
   "Santa Maria",
   "Bridge",
-  "No minimum GPA is listed, but the college’s score chart starts at 2.0. The higher your GPA, the lower the exam score you need.",
-  "Merit-based admission test built on the NCLEX-PN, $76. With no science repeats you need between 53.9% (4.0 GPA) and 68.7% (2.0 GPA) or above. The 2026 packet names the ATI PN Predictor. You get two attempts, with a remediation plan after the first miss.",
+  "No minimum is listed. The college’s score chart starts at a 2.0.",
+  "ATI PN Predictor, $76, two attempts. The lowest passing score is 53.9%. Yours depends on your GPA.",
   "ENGL C1000, any Math 100-level class, PSYC C1000, BIOL 124 Anatomy, BIOL 125 Physiology and BIOL 128 Microbiology, plus a California LVN license.",
   "One RN class starts each spring. Dates and fees can change, so download the newest packet before you apply.",
   "https://www.hancockcollege.edu/pathways/health-sciences/rn.php"
@@ -3448,7 +3448,7 @@ const rows=[
   "Santa Maria",
   "LVN",
   "No minimum GPA is listed. You need a C or better in each class.",
-  "The requirements page does not list an entrance exam.",
+  "No entrance exam is listed.",
   "ENGL C1000, any Math 100-level class, PSYC C1000, BIOL 124 Anatomy and BIOL 125 Physiology, plus a current California CNA certificate or psychiatric technician license.",
   "The college estimates about $4,332 for the program plus $949 in state license fees (March 2026).",
   "https://www.hancockcollege.edu/pathways/health-sciences/lvn.php"
