@@ -22,6 +22,532 @@ need('CA|LVN|Allan Hancock College|Santa Maria',{
  alsoNote:'You take this in the fall after you are accepted, before the program starts in January.',
  submit:['The 3-page application','Copy of your current CNA or psychiatric technician credential showing the expiration date','Official transcripts from every other college, in unopened envelopes','Your Allan Hancock unofficial transcript showing the prerequisites','Official high school transcript, GED or CHSPE, unless you hold an associate degree or higher'],
  after:['Background check with no pending cases or probation. Misdemeanors from the past 7 years are reviewed. A felony conviction means automatic denial.','Drug screening, with a negative result. You get one screen a year and two in total.','Physical exam','Yearly TB test and flu vaccine','DPT, MMR, hepatitis B series and varicella vaccines, or blood tests showing immunity','CPR (BLS) card from the American Heart Association or Red Cross']})
+need('CA|ADN|American River College|Sacramento',{
+ eligibility:['High school graduation, GED or CHSPE, or a posted associate degree or higher from a U.S. college','ATI TEAS 7 with a 62% composite or higher','At least 70 prescreening points. Eligible applicants are then picked at random.'],
+ classNote:'C or better in each, with final grades posted. Science classes need a 3.0 GPA together and the others a 2.5. Plus and minus grades are not counted.',
+ classes:['BIOL 430 – Anatomy and Physiology','BIOL 431 – Anatomy and Physiology','BIOL 440 or BIOL 442 – Microbiology','ENGL C1000 (was ENGWR 300)','NUTRI 300 – Nutrition','PSYC C1000 (was PSYC 300) Psychology'],
+ submit:['Online application and its cover page','Signed prescreening form and application checklist','Unofficial transcripts from every college, with the prerequisites highlighted','Official transcripts sent to the college for classes taken outside Los Rios','High school transcript showing the graduation date, or GED or CHSPE proof','TEAS score report','Optional proof for points, such as a healthcare license, DD-214 or language form']})
+need('CA|ADN|Chaffey College|Rancho Cucamonga',{
+ classNote:'Science classes need a 2.80 GPA together and general education classes a 3.00. BIOL 22 and BIOL 23 must be from the last 10 years. You may repeat only one science class in the last 5 years.',
+ classes:['BIOL 20 – Human Anatomy','BIOL 22 – Human Physiology, which first needs CHEM 9, CHEM 10 or a year of high school chemistry','BIOL 23 – Microbiology and BIOL 23L – Microbiology Lab','ENGL C1000 – Academic Reading and Writing','MATH 401 – Math for Health Sciences','PSYCH 25 – Developmental Psychology','One of SOC 10 – Introduction to Sociology, ANTHRO 3 – Cultural Anthropology or COMSTD 74 – Intercultural Communication','One of COMM C1000, COMSTD 4, COMSTD 6 or COMSTD 8','One math class from the Area 6 list. STAT C1000 or SCSCI 10 is recommended.','One arts or humanities class from the Chaffey list','One ethnic studies class from the Chaffey list. This may be waived with a U.S. bachelor’s degree.']})
+need('CA|ADN|College of the Desert|Palm Desert',{
+ classNote:'Science classes need a C or better and must be from the last 10 years. No more than two science repeats in the last 7 years. Pass or no pass grades are not accepted.',
+ classes:['BI 013 – Human Anatomy and Physiology I','BI 014 – Human Anatomy and Physiology II','BI 015 – General Microbiology','English composition from Area A1.A, 4 or more units','One of COMM C1000, COMM C1004, COMM 013 or COMM 017','SOC 003 – Fundamentals of Statistics or STAT C1000 – Introduction to Statistics','PSYC C1000 – Introduction to Psychology or PSY 003 – Developmental Psychology','One arts, humanities and culture class from Area A3, 3 units','One ethnic studies class from Area A6, 3 units','Personal growth and wellness from Area A7, 2 units'],
+ submit:['College application with Health Sciences as your major','Nursing application, finished in one sitting of about an hour','Official transcripts with posted grades, on file by the deadline','Multi-criteria worksheet for points'],
+ after:['TEAS score of 62% or higher','Social Security card and government ID','Clear background check and drug screen','Physical exam, vaccinations and titers','American Heart Association CPR card','Malpractice insurance','iPad with pencil and keyboard']})
+need('CA|ADN|Riverside City College|Riverside',{
+ eligibility:['ATI TEAS 7 with a score of 62 or higher. One retake is allowed every 365 days.','2.0 GPA or higher in Riverside classes and in all college work','2.5 GPA or higher in general education classes'],
+ classNote:'The three biology classes need a 2.5 GPA together. Psychology needs a C or better.',
+ classes:['BIO 50A – Anatomy and Physiology, 4 units','BIO 50B – Anatomy and Physiology, 4 units','BIO 55 – Microbiology, 4 units','PSYC 9, birth to death development, 3 units','BIO 1 and CHE 2A first, if you take BIO 50A or BIO 55 in the Riverside district'],
+ also:['ENGL C1000 (was ENG 1A)','COMM C1000 or COMM 9','STAT C1000, or PSYC 48 or SOC 48','SOC 1 – Sociology or ANT 2 – Anthropology','ETS 1 – Ethnic Studies or POLS 23 – Political Science','One arts and humanities class, 3 units'],
+ alsoNote:'Needed for the degree, with a C or better in each. Some are waived with a U.S. bachelor’s degree.',
+ submit:['Riverside City College application, then the online nursing application','Unofficial TEAS transcript attached, and the official one sent from ATI','Official transcripts sent by each school within 90 days of issue','Proof of any life experiences you claim for points'],
+ after:['Background check and drug screen','Health exam and immunizations','American Heart Association BLS card','An iPad, a testing package of about $1,600 and uniforms of about $250']})
+need('CA|ADN|Grossmont College|El Cajon',{
+ eligibility:['ATI TEAS 7 with a 62% or higher, taken in person','Good standing if you were in another nursing program'],
+ classNote:'C or better in each. Science classes and general education classes each need a 2.5 GPA. Science labs must be in person. Anatomy counts for 10 years, physiology and microbiology for 7. No more than one science repeat in the last 5 years.',
+ classes:['BIO 140, BIO 141 and BIO 141L, or BIO 144 and BIO 145, for anatomy and physiology','BIO 152 – Microbiology, 5 units','One of ENGL C1000 (was ENG 120), ENGL C1001 (was ENG 124) or ESL 122','MATH 120 or higher. STAT C1000 is recommended if you plan to earn a BSN.','PSYC C1000 (was PSY 120) or PSY 150','SOC 114 or SOC 120 – Sociology. Anthropology is not accepted.','COMM 120 or COMM C1000 (was COMM 122)'],
+ submit:['Online application with each prerequisite and grade','TEAS Individual Profile showing every attempt','Optional proof for points, such as a healthcare license, 100 hours of work or volunteering, language skills, military service or low income'],
+ after:['Official transcripts from every school','MMR, hepatitis B, varicella, Tdap, COVID-19, flu and TB records','Background check and urine drug screen','Social Security or taxpayer ID number']})
+need('CA|ADN|Antelope Valley College|Lancaster',{
+ eligibility:['High school diploma or GED, unless you hold an associate degree or higher','2.5 GPA or higher in all college classes','TEAS score of 62% or higher'],
+ classNote:'The three science classes need a 2.5 GPA together, and math and English need a 2.5 together. No more than one science repeat. In-progress classes disqualify the application.',
+ classes:['BIOL 201 – General Human Anatomy, 4 units','BIOL 202 – General Human Physiology, 4 units','BIOL 204 – Microbiology, 5 units','MATH 115 or STAT C1000 – Statistics, 4 units','ENGL 101 – Academic Composition, 3 units'],
+ submit:['One online application, using your college email','Educational plan from an Antelope Valley counselor','Official electronic transcripts from high school and every college, sent during the application window','AP score transcripts, if you use AP credit','Language and experience forms, if you claim those points'],
+ after:['Full physical exam','MMR, varicella and hepatitis B doses or titers','TB test, Tdap, flu and COVID-19 vaccines','Urine drug screen and background check']})
+need('CA|ADN|Butte Community College|Oroville',{
+ eligibility:['Age 17 or older','12th grade education or equivalent','ATI TEAS composite of 62% or higher on your first or second attempt','No more than one failed nursing program'],
+ classNote:'C or better in each. The three sciences need a 2.5 GPA together, and so do all prerequisites together.',
+ classes:['BIOL 20 – Human Anatomy','BIOL 21 – Human Physiology','BIOL 15 – Introduction to Microbiology','FN 2 – Nutrition','One of ENGL C1000, ENGL C1000E, ENGL 2, ENGL 2H or ENGL 3','PSY 1 or PSYC C1000 – Psychology','One of COMM C1000, CMST 2, CMST 2H or CMST 4 – Speech'],
+ also:['Math from Area 2','Humanities and arts from Area 3','Ethnic studies from Area 6'],
+ alsoNote:'These may be in progress when you apply, but must be done before the program starts. A bachelor’s degree waives them, though you then need sociology or cultural anthropology.',
+ submit:['Completed nursing application','Official TEAS transcript sent directly by ATI','Unofficial transcripts from every college attached to the application','Course descriptions for classes taken elsewhere','Official transcripts sent separately to Admissions and Records']})
+need('CA|ADN|Cerritos College|Norwalk',{
+ eligibility:['Age 18 or older','High school diploma or GED','2.5 GPA or higher in the prerequisites and in all college classes','TEAS above 62%, or HESI above 70% with a science section'],
+ classNote:'These need a 2.5 GPA or higher. Only one of the four core classes may be repeated. Two or more repeats after a D or F disqualify you. Science from the last 5 years is recommended, not required.',
+ classes:['A&P 150 – Anatomy and Physiology','A&P 151 – Anatomy and Physiology','MICR 200 – Microbiology','English composition','A math class. MATH 112S is recommended.'],
+ also:['PSYC 251 – Developmental Psychology','SOC 101 – Introductory Sociology Principles','Oral communication, 3 units','Art or humanities, 3 units','American institutions, 3 units','Ethnic studies, 3 units'],
+ alsoNote:'General education for the degree. The page gives numbers for only two of these.'})
+need('CA|ADN|Saddleback College|Mission Viejo',{
+ eligibility:['Age 18 or older at admission','ATI TEAS 7 with a 62% or higher','Social Security or taxpayer ID number'],
+ classNote:'The three sciences need a 2.8 GPA together, and physiology must be from the last 7 years. Labs must be in person, except for classes taken from 2020 to 2022. English needs a C or better. The page does not give numbers for the science classes.',
+ classes:['Human anatomy','Human physiology','Microbiology','ENGL C1000 (was ENG 1A)'],
+ also:['N 160 – Pharmacology, 5 points','N 165 – Lifecycle 1, Fundamentals of Aging, 3 points','N 161 – Lifecycle 2, Growth and Development, 3 points','Introduction to Psychology, 3 points','COMM C1000, COMM 5 or another Cal-GETC Area 1C class, 3 points','The math class your associate degree needs, 3 points'],
+ alsoNote:'Not required to apply, but each finished with a C or better adds points.',
+ submit:['Saddleback application, then the online nursing application','Unofficial transcripts, plus official ones from other colleges','TEAS 7 score report showing your name, with official scores sent by ATI','Employment letter and license, if you claim work points','Language proof, if you claim those points']})
+need('CA|ADN|Bakersfield College|Bakersfield',{
+ eligibility:['ATI TEAS 7 with a 62% or higher on the first attempt. You take it after conditional acceptance.','Able to meet the program’s technical standards, with or without accommodations'],
+ classNote:'C or better in each and a 2.5 GPA across them, all finished when you apply. Three or more repeats make you ineligible.',
+ classes:['ENGL C1000 – Academic Reading and Writing (was ENGL B1A), 3 units','BIOL B32 – Anatomy and Physiology I, 4 units','BIOL B33 – Anatomy and Physiology II, 4 units','BIOL B16 – General Microbiology, 5 units'],
+ also:['MATH B27 – College Algebra or another transfer-level math. It also earns application points.','PSYC C1000 – Psychology','ANTH B2 or SOCI B1','One communication class','One Area 3 class and one Area 8 class','One kinesiology movement class, 1 unit'],
+ alsoNote:'General education for the degree. The college strongly suggests finishing it before you start.',
+ submit:['Printed application with your points added up','Signed demographics and release form','Transcripts from every college showing the prerequisites','Proof for any points, such as licenses, signed letters or a DD-214','Request for Evaluation form, if you studied elsewhere'],
+ after:['Physical exam and immunizations','Drug and alcohol screen and background check','American Heart Association BLS card']})
+need('CA|ADN|Chabot College|Hayward',{
+ eligibility:['ATI TEAS with an adjusted score of 62% or higher. Only the first valid score counts.','A required nursing information meeting','Social Security number and Chabot student ID'],
+ classNote:'The three sciences need a 2.5 GPA together with only one C. Each must have an in-person lab and be from the last 7 years. For Fall 2027 that means after August 1, 2020. The other classes need a C or better.',
+ classes:['BIOS 42 – Human Anatomy, which first needs BIOS 41','BIOS 43 – Human Physiology, which first needs anatomy and CHEM 30A','BIOS 44 – Microbiology, which first needs BIOS 41 and CHEM 30A','ENGL C1000 – Composition (was English 1 or 1A)','SOCI 1 – Introduction to Sociology','PSYC C1000 – Introduction to Psychology (was Psychology 1)','COMM C1000 – Public Speaking or COMM 10 – Interpersonal Communication'],
+ submit:['Chabot application and the nursing application','Official transcripts from every college, November 1 to January 31','TEAS score report','Proof you attended the information meeting','Criteria worksheet and application checklist'],
+ after:['Background check covering 7 years','Clear urine drug screen','MMR, varicella and hepatitis B titers','TB test, Tdap, flu and COVID-19 vaccines','N95 mask fit test']})
+need('CA|ADN|City College of San Francisco|San Francisco',{
+ eligibility:['ATI TEAS 7 with a 62% composite or higher','City College student ID','Social Security or taxpayer ID number'],
+ classNote:'C or better in each. The three sciences and English need a 2.5 GPA together. Sciences must be from the 7 years before you enroll, with only one repeat allowed. In-progress classes do not count.',
+ classes:['BIO 108 – General Human Anatomy (was ANAT 25), 4 units','BIO 111 or BIO 112 – Introduction to Human Physiology (was PHYS 1 or 12), 4 units','BIO 120 – Introduction to Microbiology (was MICR 12), 4 units','ENGL C1000 – Academic Reading and Writing (was ENGL 1A), 4 units','MATH 60 or higher, or statistics, 5 units'],
+ also:['SOC 1, ANTH 3 or ANTH 3AC, 3 units','PSYC C1000 – Introduction to Psychology (was PSYC 1), 3 units','COMM C1000 – Introduction to Public Speaking, 4 units'],
+ alsoNote:'Recommended before you start and required to graduate.',
+ submit:['Online program application','Multi-criteria worksheet with its supporting documents','Official transcripts','Official TEAS results','Proof you cleared English and math placement'],
+ after:['Criminal background check','Urine drug and alcohol screen','Health exam','Orientation']})
+need('CA|ADN|College of the Canyons|Santa Clarita',{
+ eligibility:['Nursing assessment test with a 62% composite or higher','Eligibility score of 70 or higher on the state formula, which uses your biology, English and overall GPA and your biology repeats','No earlier entry into this RN program'],
+ classNote:'These need a 2.5 GPA or higher. There is no time limit on the classes. The page does not give numbers for the science classes.',
+ classes:['ENGL 101, 3 semester units','Human anatomy, 4 semester units','Human physiology, 4 semester units','Microbiology, 4 semester units','Communication 105 or 120','Psychology 101','Placement at Intermediate Algebra or higher'],
+ submit:['College application and student ID number','Official transcripts from every other college, with no in-progress grades','Math placement results, if needed','Official AP, CLEP or military transcripts, if you use them','Online nursing application'],
+ after:['Physical exam and immunizations','Drug screen and background check','CPR card and Fire Card','Malpractice insurance']})
+need('CA|ADN|College of the Redwoods|Eureka',{
+ eligibility:['ATI TEAS 7, taken before you apply'],
+ classNote:'The page does not give units or minimum grades here, so confirm them with the program.',
+ classes:['CHEM 1A or CHEM 2','BIOL 2 – Microbiology with lab','BIOL 6 – Human Anatomy with lab','BIOL 7 – Human Physiology with lab','ENGL C1000 – College Composition (was ENG 1A)','HO 15 – Nutrition'],
+ submit:['College application and the online nursing application','Official sealed transcripts or e-transcripts','ATI TEAS transcript and a copy of the scores'],
+ after:['Background check','10-panel urine drug screen','CPR card for healthcare providers','Physical exam and immunizations','Uniforms and ATI materials, about $1,000 a semester']})
+need('CA|ADN|College of the Sequoias|Visalia',{
+ eligibility:['High school diploma or GED','2.5 GPA or higher in college classes','ATI TEAS of 62% or higher within your first two attempts, at least 45 days apart','No more than one failure or withdrawal from another RN program'],
+ classNote:'C or better in each. The biology classes need a 2.5 GPA together. One repeat is allowed per class, and a withdrawal counts as a repeat.',
+ classes:['BIOL 30 – Human Anatomy with lab, 4 units','BIOL 31 – Human Physiology with lab, 4 units','BIOL 40 – Microbiology with lab, 4 units','English 1, 3 or 4 units'],
+ also:['Psychology 1','Communication 1, 4 or 8','Nursing 106, Sociology 1 or Anthropology 10','One humanities class from Area C','History 17, History 18 or Political Science 5','Math 230 or equivalent'],
+ alsoNote:'Required to graduate with a C or better. The college recommends finishing them before you start.',
+ after:['Required orientation','American Heart Association Health Care Provider CPR card','California driver’s license and auto insurance','Immunizations and physical exam','Background check and urine drug screen']})
+need('CA|ADN|Compton College|Compton',{
+ eligibility:['High school diploma or GED, or an associate degree or higher','2.5 GPA or higher in all college classes','An information session within a year of applying','A meeting with the nursing counselor for your Verification of Eligibility','ATI TEAS, taken after you apply. Two attempts are allowed.'],
+ classNote:'The sciences need a 2.5 GPA and must be from the 7 years before you apply. The others need a C or better. The page lists medical terminology and psychology under two different numbers, so confirm those with the nursing counselor.',
+ classes:['Anatomy 132 and Physiology 131, or Anatomy and Physiology 134 and 135','Microbiology 133','English 101 or 101H','Mathematics 150 or 150H','Medical Terminology 101 (also shown as 1)','Psychology 116 (also shown as 16)','NURS 143 – Introduction to Nursing (was N145)','NURS 144 – Dosage Calculations (was N48)'],
+ also:['COMS 100 – Public Speaking, or COMS 120, 130 or 140','ENG 103 – Critical Thinking and Composition','PSYC 101 – General Psychology','SOC 101 – Introduction to Sociology or ANTH 102 – Cultural Anthropology','One humanities class, 3 units'],
+ alsoNote:'General education for the degree.',
+ submit:['Verification of Eligibility package and completed application, handed in together','High school transcript, GED or degree','Official transcripts from every college and trade school','Original Social Security or taxpayer ID card, shown at your counseling visit']})
+need('CA|ADN|Copper Mountain College|Joshua Tree',{
+ eligibility:['High school diploma or equivalent','TEAS 7 composite of 62% or higher, taken within a year of the deadline','At least 75 on the state prerequisite formula, which uses your overall, biology and English GPA and your science repeats','No more than one dismissal from a health program'],
+ classNote:'The college’s November 2026 policy asks for a B or better in each. The first six must be from the last 7 years.',
+ classes:['BIOL 022 – Human Anatomy (was BI 022), 4 units','BIOL 023 – Human Physiology with lab (was BI 023), 4 units','BIOL 015 – Microbiology with lab (was BI 015), 4 or 5 units','ENGL C1000 – Academic Reading and Writing (was ENG 003A), 3 units','PSYC 003 – Developmental Psychology, Lifespan (was PSY 003), 3 units','MATH 010 – College Algebra or STAT C1000 – Statistical Methods (was MATH 014), 4 units','PSYC C1000 – General Psychology (was PSY 001), 3 units','SOCI 001 – Introduction to Sociology or ANTH 002 – Cultural Anthropology, 3 units','One of COMM C1004, COMM C1000, COMM 007 or COMM 015, 3 units','One humanities class. PHIL 013 is recommended.','One ethnic studies class, 3 units, from Fall 2027'],
+ submit:['Application form (Appendix B) with your grade table, listing every attempt','Proof of high school graduation or equivalent','Official unopened transcripts from every college','Unofficial TEAS score','Personal statement','Optional proof for points, such as work letters or language skills'],
+ after:['Official TEAS score within two weeks','Health standards confirmed by a provider','Clear background check and drug screen','Orientation and program kickoff']})
+need('CA|ADN|Cuesta College|San Luis Obispo',{
+ eligibility:['ATI TEAS 7 with a 62% or higher on your first test in the cycle’s testing window'],
+ classNote:'C or better in each. The three sciences need a 2.50 GPA together and must be from the last 7 years. Online labs are not accepted, except from Spring 2020 to Spring 2022. Three or more repeats after a low grade make you ineligible.',
+ classes:['BIO 204 – Microbiology with lab, 5 units','BIO 205 – Human Anatomy with lab, 4 units','BIO 206 – Human Physiology with lab, 5 units','ENGL C1000 – Academic Reading and Writing, 4 units'],
+ also:['Introduction to Sociology or Cultural Anthropology','Speech or communication','General Psychology','One full general education pattern, or a bachelor’s degree'],
+ alsoNote:'Finish these with a C or better by July 31 before the program starts. The state board classes cannot be waived.',
+ submit:['Online application with supporting PDFs','Official transcripts from other colleges','Official ATI TEAS transcript','Work or volunteer forms showing 200 or more hours, if you claim those points','Proof for any other points']})
+need('CA|ADN|Cypress College|Cypress',{
+ eligibility:['High school diploma, GED or college degree','Age 17 to apply and 18 when clinicals start','2.5 GPA or higher in all college classes','TEAS score of 62 or higher from the last two years','Good physical and mental health, shown by a medical exam'],
+ classNote:'C or better in each. The three sciences must be from the last 5 years.',
+ classes:['ENGL C1000, ENGL C1000E or ESL 110C – English Composition, 4 units','BIOL 231C – General Human Anatomy, 4 units','BIOL 241C – General Human Physiology, 4 units','BIOL 220C – Medical Microbiology, 4 units','CHEM 101C is strongly recommended, not required'],
+ also:['PSY C1000 – Introduction to Psychology, 3 units','SOC 101C – Introduction to Sociology, 3 units','COMM C1000 or another oral communication class, 3 units','One arts class and one humanities class, 3 units each','A math class. MATH 120C is recommended.','One ethnic studies class, 3 units','Physical activity and health, 1 unit'],
+ alsoNote:'Needed before you graduate. Finishing them early adds points and opens the lottery seats.',
+ submit:['College application for your student ID','Online Health Science application with transcripts from every college','AP, IB or CLEP score reports, if you use them'],
+ after:['Reply by the date in your letter, usually 3 to 5 business days','Orientation and medical exam','Full COVID-19 vaccination with booster','Background check where the clinical site asks for one']})
+need('CA|ADN|East Los Angeles College|Monterey Park',{
+ eligibility:['Age 18 or older','U.S. high school diploma, GED or a college degree','2.5 GPA or higher overall','ATI TEAS 7 with 62% or higher in all four sections','Social Security or taxpayer ID number','California driver’s license'],
+ classNote:'Science classes need a 2.5 GPA. The others need a C or better.',
+ classes:['ENG 101 – College Reading and Composition I, 3 units','PSY 001 – Introduction to Psychology, 3 units','PSY 041 – Life-Span Psychology, 3 units','MATH 227 or 227S Statistics, MATH 245 – College Algebra or higher, 3 units','ANATOMY 001 and PHYSIOL 001 with labs, 8 units, or BIOLOGY 020. PHYSIOL 001 first needs CHEM 051 or CHEM 065.','MICRO 020 – General Microbiology with lab, 4 units']})
+need('CA|ADN|Palomar College|San Marcos',{
+ eligibility:['High school diploma, equivalent or a higher degree','ATI TEAS 7 with a 62% or higher. The best of your first two passing attempts counts, at least 30 days apart.','In-person TEAS scores only, starting with Fall 2027 applications'],
+ classNote:'C or better in each. The sciences and the general education classes each need a 2.5 GPA. Science lecture and lab must be taken together in person, for at least 4 units. Anatomy counts for 10 years, physiology and microbiology for 7.',
+ classes:['BIOL 210 – Anatomy','BIOL 211 – Physiology','BIOL 212 – Microbiology','One of ENGL C1000 (was ENG 100), ENGL C1001, ENGL C1003 or ESL 110','One of COMM C1000 (was SPCH 100), SPCH 115 or SPCH 120','Math at MATH 56, MATH 60 or a listed transfer level, such as STAT C1000 (was MATH 120)','One of PSYC C1000 (was PSYC 100), PSYC 110 or PSYC 115','One of SOCI C1000 (was SOC 100), SOC 130, SOC 145 or ANTH 105','One arts and humanities class from Area 3'],
+ submit:['Diploma, GED, CHSPE or highest U.S. degree','Unofficial transcripts from every college, including Palomar','Unofficial TEAS 7 results for every attempt, even failed ones','AP score report, if you use AP credit','Proof of 100 or more work or volunteer hours, if you claim those points'],
+ after:['Official transcripts','Background check','Proof of immunizations']})
+need('CA|ADN|Cabrillo College|Aptos',{
+ eligibility:['HESI A2 with 75% or ATI TEAS with 62%, from the past two years. You take it in the second phase of selection.'],
+ classNote:'BIO 4, 5 and 6 need a 2.5 GPA together and must be from the last six years. English needs a C or better. In-progress classes do not count.',
+ classes:['BIO 4 – Anatomy','BIO 5 – Physiology','BIO 6 – Microbiology','ENGL C1000 (was ENGL 1A). An AP English score of 3 or higher can replace it.'],
+ submit:['Online application with supporting documents','Official transcripts from every other college, before the cycle closes','Official AP scores, if you use them for English','Language Verification Form, if you claim those points']})
+need('CA|ADN|El Camino College|Torrance',{
+ eligibility:['An information session within a year of applying','High school diploma, GED or a college degree','ATI TEAS. The page does not list a minimum score.','Social Security or taxpayer ID number'],
+ classNote:'C or better in each. The two nursing classes must be taken at El Camino or Compton College. This page does not list the science classes, so ask the nursing counselor for the full list.',
+ classes:['NURS 143 – Introduction to Nursing (was N145)','NURS 144 – Dosage Calculations (was N48)','Medical Terminology 1 or equivalent','Psychology 116 or equivalent'],
+ submit:['High school transcript, GED or degree, given to the nursing counselor','Official transcripts from every college and trade school','Social Security or taxpayer ID card, shown at your counseling visit']})
+need('CA|ADN|Evergreen Valley College|San Jose',{
+ eligibility:['TEAS 7 with a 62% or higher'],
+ classNote:'These need a 2.5 GPA together. Each science needs an in-person lab, except for classes taken online from Spring 2020 to Summer 2022. There is no time limit. International classes are not accepted.',
+ classes:['BIOL 071 – Human Anatomy, 4 units','BIOL 072 – Human Physiology, 4 units','BIOL 074 – General Microbiology, 4 units','ENGL C1000 – English Composition, or ENGL 001A if taken before Fall 2025, 3 units. A bachelor’s degree also meets this.'],
+ also:['Pharmacology, 5 points','Pathophysiology, 5 points','PSYC C1000 – General Psychology, 3 points. You also need it to graduate.','Developmental psychology, 3 points','Oral communication, 3 points','A math class for the associate degree, 3 points'],
+ alsoNote:'Not required to apply, but each finished class adds points.',
+ submit:['Unofficial transcripts and TEAS report, uploaded while the application is open','Official transcripts sent to the Nursing Department','Approved course petitions, if a class is not on the equivalency chart','Proof for points, such as work verification, a DD-214 or language skills'],
+ after:['Official TEAS transcript','Physical exam and immunizations','Background check and drug screen','CPR card and mask fit test']})
+need('CA|ADN|Fresno City College|Fresno',{
+ eligibility:['High school diploma or GED','ATI TEAS 6 or 7 with a 62% or higher, in no more than two attempts 90 days apart','All general education for the local associate degree, or a finished transfer or bachelor’s degree','At least 50 points on the screening to enter the lottery','No earlier nursing program'],
+ classNote:'C or better in each. The prerequisites and the degree’s general education need a 2.5 GPA together. In-progress classes do not count. These come from the 2026 application, so check the newest one.',
+ classes:['BIOL 31 – Microbiology','CHEM 3A – Introduction to General Chemistry','BIOL 20 – Human Anatomy and BIOL 22 – Human Physiology, or BIOL 21A and BIOL 21B – Human Anatomy and Physiology I and II','ENGL C1000','STAT C1000 – Introduction to Statistics or another transfer-level math','PSYC C1000 – General Psychology','One of SOC 1A – Introduction to Sociology, SOC 1B – Critical Thinking About Social Problems or ANTH 2 – Cultural Anthropology'],
+ submit:['ATI TEAS Individual Performance Profile with every attempt','High school transcript, diploma or GED','Official transcripts from colleges outside the district','Approved course substitutions, if you need them. Allow 2 to 3 months.','Proof for any optional points']})
+need('CA|ADN|Golden West College|Huntington Beach',{
+ eligibility:['Age 18 or older at admission','ATI TEAS 7 with a 62% or higher','Coast District student ID and email'],
+ classNote:'The prerequisites need a 2.75 GPA together. The sciences also need a 2.75 and must be from the last 7 years, with labs.',
+ classes:['ENGL C1000 – Academic Reading and Writing. An AP English score of 3 or higher also counts.','PSYC G118 – Life Span Developmental Psychology','COMM C1000 – Public Speaking','BIO G220 – Human Anatomy with lab','BIO G225 – Human Physiology with lab','BIO G210 – General Microbiology with lab'],
+ submit:['Online application with your TEAS report','Unofficial transcripts from every college, even for unrelated classes','Official transcripts and AP scores by the last day of the filing period'],
+ after:['Background check covering 7 years','Urine drug screen','Titers and immunizations','Social Security or taxpayer ID number']})
+need('CA|ADN|Imperial Valley College|Imperial',{
+ eligibility:['Age 18 or older','ATI TEAS with a 62% or higher','Good health and able to lift over 35 pounds'],
+ classNote:'The sciences need a 2.5 GPA together, and the other classes need a 2.5 together. The biology classes have their own prerequisites, so check each course description.',
+ classes:['BIOL 220 – General Microbiology','BIOL 200 or BIOL 204 – Human Anatomy','BIOL 202 or BIOL 206 – Human Physiology','PSY 204 – Developmental Psychology','ENGL C1000 (was ENG 105) or ESL 108 – Composition and Reading','SOC 101 – Introductory Sociology or ANTH 102 – Cultural Anthropology','COMM C1000 – Introduction to Public Speaking','NURS 100 – Medication Mathematics'],
+ also:['STAT C1000 – Introduction to Statistics'],
+ alsoNote:'Needed for the associate degree, not for getting into the program.',
+ submit:['Unofficial transcripts from every college and technical school','TEAS results showing 62% or higher','Proof of language skills, a degree, a certificate or healthcare experience, if you claim those points']})
+need('CA|ADN|Lassen Community College|Susanville',{
+ eligibility:['12th grade education or equivalent','2.5 GPA or higher in all college classes','TEAS composite of 62% or higher from the past three years'],
+ classNote:'C or better in each.',
+ classes:['BIOL 20 – Microbiology, 5 units','BIOL 21 – Human Anatomy with lab, 4 units','BIOL 22 – Human Physiology with lab, 4 units','ENGL C1000 – Academic Reading and Writing, 3 units','STAT C1000 – Introduction to Statistics, 3 units'],
+ also:['COMM C1000 – Introduction to Public Speaking (also shown as SPCH 1), 3 units','ES 1 – Introduction to Ethnic Studies, 3 units','PSY 18 – Life Span Development, 3 units','SOC 1 – Introduction to Sociology, 3 units','ASL 1 – American Sign Language I, 4 units'],
+ alsoNote:'Listed with the degree. The page’s unit totals do not add up, so confirm these with a counselor.',
+ submit:['RN checklist, finished with a counselor before you apply','Program application','TEAS scores sent electronically by ATI']})
+need('CA|ADN|Long Beach City College|Long Beach',{
+ eligibility:['ATI TEAS with a 62% or higher','2.5 GPA or higher in all college classes','An in-person information session','High school diploma or equivalent, unless you hold a college degree'],
+ classNote:'C or better in each. The sciences need a 2.5 GPA together and must be from the 5 years before the deadline. Online science labs are not accepted.',
+ classes:['ANATOMY 1 – Human Anatomy','PHYSIOLOGY 1 – Human Physiology','BIOLOGY 2 – General Microbiology','ENGL C1000 – English Composition or another Area 1A class','A math class from Area 2. STAT C1000 is recommended.'],
+ submit:['Application on the Allied Health site','Unofficial Long Beach transcript and official sealed transcripts from other colleges','Proof of high school or equivalent, if you have no degree','Course review request for classes taken elsewhere'],
+ after:['Background check and drug test','Immunizations','Basic Life Support card','Malpractice insurance']})
+need('CA|ADN|Los Angeles City College|Los Angeles',{
+ eligibility:['A required information session and its assessment','ATI TEAS composite of 62% or higher before the filing period ends','High school diploma or college degree','A passing academic evaluation, then a random lottery. The page gives no score for the evaluation.'],
+ classNote:'C or better in each, finished and on your transcript before the filing period.',
+ classes:['Anatomy 1, 4 units','Physiology 1, 4 units','Microbiology 1 or Microbiology 20, 4 units','Chemistry 60 or 68, or one year of high school chemistry','Psychology 1, 3 units','Psychology 41, 3 units','English 101, 3 units','Math 125 or higher'],
+ also:['Communication Studies 101 or 121, 3 units','Sociology 1 or Anthropology 102, 3 units','American institutions, 3 units','Humanities, 3 units','Ethnic studies, 3 units'],
+ alsoNote:'Needed to graduate. The college strongly encourages finishing them first.',
+ submit:['Nursing application with every required document uploaded','Official ATI TEAS transcripts for all attempts','Official college transcripts','Proof of high school diploma or college degree','Course substitution petition, if a class is not in the equivalency database']})
+need('CA|ADN|Los Angeles Pierce College|Woodland Hills',{
+ eligibility:['2.5 GPA or higher in all college classes','TEAS 7 with 62% or higher. Only the first attempt counts for admission.'],
+ classNote:'C or better in each. The three sciences need a 2.5 GPA together with in-person labs and no more than one repeat. A withdrawal counts as an attempt. There is no time limit.',
+ classes:['Anatomy 1 and Physiology 1, 4 units each, or a combined 8-unit class with lab','Microbiology 1 or Microbiology 20, 4 units','Psychology 1 – General Psychology, 3 units','Psychology 41 – Life-Span Psychology, 3 units','English 101 – College Reading and Composition, 3 units','Math 125 or higher, 3 units. Math 227 is highly recommended.'],
+ also:['Communications 101, 102, 104 or 121','Anthropology 102, Sociology 1 or Sociology 2','Ethnic studies, for students starting in Fall 2023 or later'],
+ alsoNote:'Needed to graduate.'})
+need('CA|ADN|Los Angeles Southwest College|Los Angeles',{
+ eligibility:['High school diploma, GED or a college degree','2.5 GPA or higher in the general education classes for the degree'],
+ classNote:'C or better in each, posted and not in progress. Anatomy, physiology and microbiology need a 2.5 GPA together with no more than one repeat. A withdrawal counts as a repeat.',
+ classes:['Anatomy 1 and Physiology 1, 4 units each, or Biology 20 – Human Anatomy and Physiology, 8 units. Biology 3 or 5 comes first.','Microbiology 1, 5 units, or Microbiology 20, 4 units. Chemistry 51 comes first.','Communication 101 – Public Speaking, 3 units','English 101 – College Reading and Composition, 3 units','Psychology 1 – Introductory Psychology, 3 units','Psychology 41 – Lifespan Psychology, 3 units','Math 227 – Statistics or another transfer-level math, 3 units','Sociology 1 – Introduction to Sociology, 3 units'],
+ submit:['Proof of high school diploma, GED or college degree','Official transcripts showing the prerequisites','Health records through a CastleBranch account'],
+ after:['New student orientation','Physical exam','Titers for hepatitis B, mumps, measles, rubella and varicella, and a Tdap shot','American Heart Association BLS card','Criminal background check','Liability insurance']})
+need('CA|ADN|Los Angeles Valley College|Valley Glen',{
+ eligibility:['Los Angeles district student ID number','A prerequisite evaluation signed by a nursing counselor'],
+ classNote:'C or better in each, with labs in the sciences and chemistry. There is no time limit, but repeats and withdrawals lower your score. The form does not give class numbers.',
+ classes:['Anatomy with lab, 4 semester units','Physiology with lab, 4 semester units','Microbiology with lab, 4 semester units','General psychology, 3 semester units','Life span psychology, 3 semester units','One college chemistry class with lab, or one year of high school chemistry with lab','English composition, 3 semester units','Public speaking, 3 semester units'],
+ also:['Math from Area 2, before the second semester. STAT C1000 is recommended.','Ethnic studies from Area 6, before the second semester','Arts and humanities from Area 3, before the fourth semester'],
+ alsoNote:'Not needed to apply.',
+ submit:['Signed Nursing Prerequisite Evaluation','Nursing application','Official transcripts from colleges outside the district, on file before the evaluation']})
+need('CA|ADN|Los Medanos College|Pittsburg',{
+ eligibility:['ATI TEAS 7 with a 62% or higher, in no more than two attempts. You take it after you pass the first phase.'],
+ classNote:'Sciences need a B or better in each and a 3.0 GPA. A B- is not accepted. General education needs a C or better in each and a 2.5 GPA. A C- is not accepted. Finish everything by the fall before you apply. There is no time limit.',
+ classes:['BIOSC 040 – Human Anatomy with lab, 5 units','BIOSC 045 – Human Physiology with lab, 5 units','BIOSC 050 – Microbiology with lab, 4 units, which first needs chemistry','ENGL C1000 – Academic Reading and Writing, 3 units','PSYC C1000 – Introduction to Psychology, or PSYCH 010, 3 units','STAT C1000 – Introduction to Statistics or higher, 4 units'],
+ also:['COMM C1000 – Introduction to Public Speaking, 3 units','One class from Area 1B or Area 3, 3 units','Ethnic studies from Area 6, 3 units','Diverse perspectives from Area 7, 3 units'],
+ alsoNote:'Needed to graduate, not to apply.',
+ submit:['Online RN application','Official transcripts for all lower-division classes','Proof for first-phase points, uploaded by the deadline'],
+ after:['10-panel urine drug screen','Background check','Physical exam, TB screening, titers, Tdap and COVID-19 vaccine','American Heart Association CPR card','Personal health insurance']})
+need('CA|ADN|Mendocino College|Ukiah',{
+ eligibility:['ATI TEAS 7 composite of 62% or higher','80% or higher on the state selection formula, after a lottery','2.5 GPA or higher in all college classes','A pre-application workshop within two years of applying','High school diploma, GED or a college degree','Social Security or taxpayer ID number'],
+ classNote:'C or better in each, all finished before you apply. Anatomy, physiology and microbiology count for 10 years with an A or B and 5 years with a C. Foreign classes cannot be used.',
+ classes:['BIO 230 – Anatomy, 4 to 5 units','BIO 231 – Physiology, 4 to 5 units','BIO 259 – Microbiology, 4 to 5 units','ENGL C1000 – Academic Reading and Writing (was ENG 200), 3 units','COMM C1000 – Introduction to Public Speaking (was COM 203) or COMM 210, 3 units','PSYC 290 – Introduction to Psychology (was PSY 205), 3 units','SOC 200, SOC 201 or ANT 201, 3 units','ETH 202 – Racial and Ethnic Relations or ETH 235, 3 units','HLH 214 – Foods and Nutrition or HLH 215 – Therapeutic Nutrition, 3 units','Math competency, 3 units','Arts and humanities, 3 units','American institutions, 3 units','Studies in culture. ANT 201 or SOC 201 also counts.','Wellness. CDV 200, HLH 214, PSY 205 or PSY 210 also counts.'],
+ submit:['Signed application, demographic form and confirmation statement','Workshop attendance form','High school diploma or transcript, GED or a posted college degree','Sealed official transcripts from every other college','Copy of your TEAS results','Copy of your California driver’s license or other approved ID','By hand or regular mail only'],
+ after:['Background check and drug screens','Physical exam, including lifting 50 pounds','Immunizations, titers and TB test','American Heart Association BLS card','Malpractice insurance']})
+need('CA|ADN|Merced College|Merced',{
+ eligibility:['High school diploma, GED or a college degree','ATI TEAS. The page does not list the passing score.'],
+ classNote:'C or better in each and a 2.5 GPA together. Pass grades and in-progress classes are not accepted. Classes from the last five years are recommended.',
+ classes:['BIOL 16 – General Human Anatomy','BIOL 18 – Principles of Physiology','BIOL 20 – Microbiology','One of ENGL C1000 (was ENGL 1A), ENGL C1001 or ENGL 13','One of STAT C1000, MATH 10 or PSYC 5 – Statistics'],
+ submit:['Merced College application, for your student ID','GPA and Prerequisite Course Form','ATI TEAS Individual Performance Profile','Unofficial Merced transcript and official ones from other colleges','Signed Equivalency Verification Form, if a class is not on the college’s grid'],
+ after:['Orientation','Background check, drug screen and vaccinations']})
+need('CA|ADN|Merritt College|Oakland',{
+ eligibility:['TEAS 7 with a 62% or higher, in up to 3 attempts','3.0 GPA or higher overall','3.0 GPA or higher in the core biology classes and in all college English classes'],
+ classNote:'Biology and English need a B or better, and the others a C or better. Sciences need labs and must be from the last seven years. Pass or no pass and in-progress classes do not count.',
+ classes:['BIOL 2 – Human Anatomy and BIOL 4 – Human Physiology, or BIOL 20A and BIOL 20B – Anatomy and Physiology','BIOL 3 – Microbiology','ENGL C1000 – Composition and Reading, or its version with support','COMM C1000 – Public Speaking or COMM C1004 – Interpersonal Communication','ENGL C1001 – Critical Thinking and Writing or ENGL C1002 – Introduction to Literature. With C1001 you also need an extra arts or humanities class.','PSYC C1000 – Introduction to Psychology','SOC 1 – Introduction to Sociology','STAT C1000 – Introduction to Statistics','One ethnic studies class, 3 units']})
+need('CA|ADN|MiraCosta College|Oceanside',{
+ eligibility:['ATI TEAS 7 with a 62% or higher. A second attempt is allowed 6 months later.','At least 75 points on the multi-criteria system, after a lottery','Social Security or taxpayer ID number','No conviction in the last 7 years'],
+ classNote:'C or better in each and a 2.5 GPA together. No more than one repeat, not counting a retake after a W. Sciences must be 4 or more units with a lab. Prerequisites do not expire.',
+ classes:['BIO 210 – Human Anatomy','BIO 220 – Human Physiology','BIO 230 – Microbiology','ENGL C1000 – Academic Reading and Writing, 4 units','PSYC C1000 – Psychology','COMM C1000 or COMM C1004 – Communication','An ethnic studies class, starting with the Fall 2027 application'],
+ submit:['Online RN application, checklist and language form','Official transcripts and AP scores, two weeks before the deadline','Official TEAS reports sent by ATI, plus unofficial reports of every attempt'],
+ after:['Physical exam and immunizations, with flu and COVID-19 vaccines','Background check and urine drug screen','Required in-person orientation and welcome event']})
+need('CA|ADN|Citrus College|Glendora',{
+ eligibility:['High school diploma, GED or a college degree','2.5 GPA or higher in all college classes','ATI TEAS of 62% or higher after you are admitted. You do not need it to apply.'],
+ classNote:'C or better in each, not in progress. The three sciences need a 2.5 GPA together, must be from the last 5 years and must have a lab. Only one repeat is allowed among them.',
+ classes:['BIOL 200 – Human Anatomy, 4 units, which first needs BIOL 105 or 124','BIOL 201 – Human Physiology, 4 units, which first needs BIOL 200 and a chemistry class','BIOL 220 – Microbiology, 5 units, which first needs BIOL 105 or 124 and a chemistry class','ENGL C1000 – Academic Reading and Writing, 4 to 5 units'],
+ also:['PSY 205 – Developmental Psychology, 3 units','COMM C1000 – Introduction to Public Speaking or COMM C1004 – Interpersonal Communication, 3 units','ANTH 210 – Cultural Anthropology or SOC 201 – Introduction to Sociology, 3 units','One math class, 4 units. STAT C1000 is recommended.','One arts and humanities class, 3 units','Personal health and wellness, 3 units','One ethnic studies class, 3 units'],
+ alsoNote:'Required to graduate. The college strongly recommends the first three before you are admitted. The last four are waived with a U.S. associate or bachelor’s degree.'})
+need('CA|ADN|Contra Costa College|San Pablo',{
+ eligibility:['ATI TEAS composite of 62 or higher, with one retake','Social Security or taxpayer ID number'],
+ classNote:'The first five need a 3.0 or higher in each. The rest need a C or better in each and a 3.0 GPA together.',
+ classes:['BIOSC 132 – Human Anatomy, 4 units','BIOSC 134 – Human Physiology, 4 units','BIOSC 119 – Microbiology, 4 units','NURS 205 – Drug Dosage Calculations, 2 units','NURS 212 – Pharmacology for Nurses, 2 units','One of ENGL C1000, ENGL C1001 or ENGL 002B, 3 to 5 units','SOCIO 220 or ANTHR 130, 3 units','One of PSYC C1000, PSYCH 130 or PSYCH 220, 3 units','One of COMM C1000, SPCH 121 or SPCH 128, 3 units','PSYCH 126 or PSYCH 128 – Developmental Psychology, 3 units'],
+ submit:['Nursing application packet','Contra Costa College application, if you are not enrolled','Official transcripts from other colleges'],
+ after:['Clear background check and drug screen','Yearly physical and current immunizations','American Heart Association BLS card, taught in person','A passing drug dosage exam each semester. The bulletin gives no score.']})
+need('CA|ADN|Glendale Community College|Glendale',{
+ eligibility:['TEAS 7 overall score of 62% or higher','75% or higher on the state eligibility formula, then a random selection','2.5 GPA or higher overall','High school completion, if you have no college degree'],
+ classNote:'C or better in each. The three sciences need a 2.0 GPA and must total 14 semester units. A chemistry class with lab can make up missing units. No more than one repeat among them.',
+ classes:['BIOL 120 – Human Anatomy','BIOL 121 – Introduction to Physiology','BIOL 112 – Microbiology','PSYC C1000 – Introduction to Psychology','ENGL C1000 – Academic Reading and Writing','COMM C1000 – Introduction to Public Speaking','STAT C1000 – Statistics'],
+ submit:['Government photo ID','Social Security or taxpayer ID','Official transcripts from every college, sent to the nursing department','First-attempt TEAS 7 score sent through ATI','Course syllabus, if you took a prerequisite at a private, out-of-state or foreign school']})
+need('CA|ADN|Hartnell College|Salinas',{
+ eligibility:['ATI TEAS adjusted score of 62% or higher, from the last year','At least 73 of 100 points, then a random selection'],
+ classNote:'C or better in each with final grades posted. The sciences need a 2.50 GPA together. This comes from the 2025 worksheet, so check for a newer one.',
+ classes:['BIO 5 – Human Anatomy','BIO 6 – Introduction to Physiology and BIO 6L – Physiology Lab','BIO 27 – Principles of Microbiology','CHM 22 – Science of Chemistry','ENG 1B or ENGL C1001 (was ENG 2)'],
+ submit:['Hartnell College application','Screening worksheet and Student Support Program form','Official transcripts from each other college where you took a prerequisite','ATI TEAS score copy','Proof for points, such as healthcare work, address, language skills or military service'],
+ after:['Required new student orientation']})
+need(['CA|ADN|Modesto Junior College|Modesto','CA|ADN|Modesto Junior College|Columbia'],{
+ eligibility:['TEAS total score of 64% or higher within your first two attempts','At least 60 points on the multi-criteria screen'],
+ classNote:'C or better in each and a 2.5 GPA together. The catalog page names these subjects without class numbers.',
+ classes:['Anatomy','Physiology','Microbiology','Psychology','Sociology','Communication','A transfer-level math class from Cal-GETC Area 2. STAT C1000 (was MATH 134) is recommended. A bachelor’s degree, or listed AP or IB scores, also meets this.'],
+ also:['Humanities','Ethnic studies','The Empowered Individual in Society'],
+ alsoNote:'Finish these for the degree by the end of the fourth semester.',
+ submit:['Online application with supporting documents','Official transcripts from colleges other than Modesto and Columbia'],
+ after:['Physical exam dated within six months of the start','Immunizations, TB test and COVID-19 vaccine','Background check and drug screen','American Heart Association BLS card']})
+need('CA|ADN|Moorpark College|Moorpark',{
+ eligibility:['Age 18 or older when you apply','High school diploma, GED or CHSPE','2.5 GPA or higher in all college classes','ATI TEAS from the last 12 months. 62% or higher is recommended, and lower scores need remediation.','Success Score of 55% or higher, based on your overall, biology and English GPA and your biology repeats','Social Security or taxpayer ID number'],
+ classNote:'C or better in each. The three sciences must be from the seven years before you apply.',
+ classes:['ANAT M01 – Human Anatomy, 4 units','PHSO M01 – Human Physiology, 4 units, which first needs anatomy and chemistry','MICRO M01 – General Microbiology, 5 units, which first needs chemistry and either BIO M02A or PHSO M01','ENGL C1000 – English Composition (was ENGL M01A), 4 units','MATH M03 – Intermediate Algebra or higher. Two years of high school algebra with a B or better counts until Fall 2028.'],
+ submit:['Signed nursing application','Supporting Documentation Form, if it applies','Official transcripts from high school and other colleges','Printed catalog pages for prerequisites taken outside the Ventura district','ATI TEAS results sent electronically by ATI'],
+ after:['Required New Student Tea and orientation','Health exam, titers, immunizations and TB clearance','Seven-year background check and drug screen','Health and liability insurance','American Heart Association BLS card and a Fire and Life Safety card']})
+need('CA|ADN|Napa Valley College|Napa',{
+ eligibility:['Current California CNA, LVN or psychiatric technician certification','TEAS 7 with a 62% or higher','70% or better on the state formula, which uses your overall, English and biology GPA and your biology repeats','High school diploma, GED or a college degree','Blood tests showing immunity to hepatitis B, MMR and varicella, plus proof of the first COVID-19 vaccine series'],
+ classNote:'C or better in each. In-progress classes are not accepted.',
+ classes:['BIOL 218 – Human Anatomy, 5 units','BIOL 219 – Human Physiology, 5 units','BIOL 220 – General Microbiology, 5 units','PSYC 125 – Human Growth and Development, 3 units','ENGL C1000 – Academic Reading and Writing (was ENGL 120), 3 units','One of COMM 120, COMM C1000 (was COMM 122), COMM 124, COMM 126 or COMM 128'],
+ submit:['Completed application, by mail','Official transcripts from every other college','High school transcript, diploma or GED, or a degree transcript','TEAS scores through ATI','Titer results','Your CNA, LVN or psychiatric technician certification']})
+need('CA|ADN|Southwestern College|San Diego',{
+ eligibility:['ATI TEAS composite of 62% or higher','2.5 GPA or higher in the science classes together','Proof of current COVID-19 vaccination when you apply'],
+ classNote:'The page does not list a minimum grade for each class. Anatomy must be from the last 10 years, physiology and microbiology from the last 7. Labs must be in person, except classes taken online from January 2020 to December 2022. You may repeat one class once.',
+ classes:['BIOL 260 – Human Anatomy, 4 units','BIOL 261 – Physiology, 4 units','BIOL 265 – Microbiology, 4 units','ENGL C1000 – Academic Reading and Writing (was ENGL 115) or ENGL C1001 – Critical Thinking and Writing (was ENGL 116), 4 units','STAT C1000 – Introduction to Statistics (was MATH 119), 4 units, or PSYC 270 or SOC 270, 3 units','COMM 103 – Oral Communication, COMM 174 – Interpersonal Communication or COMM 176 – Intercultural Communication, 3 units','CD 170 – Principles of Child Development or PSYC 230 – Developmental Psychology, 3 units','PSYC C1000 – Introduction to Psychology (was PSYC 101), 3 units'],
+ submit:['ADN Program Checklist and Application','Points system grid','Physical exam and immunization forms','Prerequisite evaluation form for classes from other colleges. It takes 3 to 5 business days.','Language proficiency form, if you claim those points','Foreign transcripts evaluated by a NACES agency'],
+ after:['Official transcripts sent straight from your other colleges','Signed technical standards form','You cannot save your seat for later. If you decline, you must reapply.']})
+need('CA|ADN|College of Marin|Kentfield',{
+ eligibility:['ATI TEAS version 7 score of 62% or higher, from the last 365 days','If you score below 62%, you must follow the remediation plan to apply within 365 days'],
+ classNote:'C or better in each before you apply. A C-minus, Pass or Credit does not count.',
+ classes:['BIOL 120 – Human Anatomy with lab, 4 to 5 units','BIOL 224 – Human Physiology with lab, 4 to 5 units','BIOL 240 – Microbiology with lab, 4 to 5 units','ENGL C1000 – Academic Reading and Writing (was ENGL 150)','CHEM 110, 114 or 115, 4 to 5 units'],
+ also:['One of COMM 100, 101, 102, C1000 (was COMM 103), 104 or 105','PSYC C1000 – Introduction to Psychology (was PSY 110) and PSY 112, or PSY 114 alone','One of ANTH 102, 103 or 208, or SOC 110 or 140, 3 units','Arts and humanities, 3 units','Ethnic studies, 3 units','Math or quantitative reasoning, 3 units','Health and personal growth, 1 unit'],
+ alsoNote:'You do not need these to apply. The first three are required for an RN license and need a C or better. The last four are waived with a bachelor’s degree.',
+ submit:['The online application, finished in one sitting','Petition for course substitution, with official transcripts and course descriptions, for classes from other colleges','TEAS scores sent through ATI']})
+need('CA|ADN|College of San Mateo|San Mateo',{
+ eligibility:['ATI TEAS composite of 62% or higher','2.5 GPA in the biology classes together, from the college’s flyer'],
+ classNote:'The catalog does not list a minimum grade for each class. Biology and chemistry must be from the 5 years before you are accepted.',
+ classes:['BIOL 240 – General Microbiology, 4 units','BIOL 250 – Human Anatomy, 4 units','BIOL 260 – Human Physiology, 5 units','CHEM 210 – General Chemistry I or CHEM 410 – Health Science Chemistry I, 4 units','ENGL C1000 – Academic Reading and Writing, 3 units, or ENGL C1000E, 5 units','PSYC C1000 – Introduction to Psychology, 3 units','PSYC 200 – Developmental Psychology, 3 units','SOCI C1000 – Introduction to Sociology or ANTH 110 – Cultural Anthropology, 3 units','COMM C1000 – Public Speaking, COMM C1004 – Interpersonal Communication, COMM 140 – Small Group Communication or COMM 150 – Intercultural Communication, 3 units','STAT C1000 – Introduction to Statistics, 4 units'],
+ also:['General education for the associate degree'],
+ alsoNote:'Waived if you have a U.S. bachelor’s degree.'})
+need(['Glendale','San Diego','Bakersfield','Riverside','West Covina'].map(city=>'CA|ADN|Marsha Fuerst School of Nursing|'+city),{
+ eligibility:['High school diploma or equivalent','2.7 GPA or higher in the classes below','ATI TEAS at the proficient level, which the school describes as the 60th percentile or higher. You take it on campus and get three attempts.','Passing score on the school’s basic skills test. The page gives no number.','TOEFL of 450 or higher, or the school’s own English test, if English is not your first language'],
+ classNote:'The school publishes class names and credits, but no class numbers and no minimum grade for each class.',
+ classes:['Human Anatomy, 3 credits, and lab, 1 credit','Human Physiology, 3 credits, and lab, 1 credit','Microbiology, 4 credits, and lab, 2 credits','Psychology, 3 credits','English Composition, 3 credits','Oral Communication, 3 credits','Sociology, 3 credits'],
+ submit:['Online nursing application','$100 application fee','Information session, admissions interview and campus tour','Online learning readiness questionnaire','Interview with a financial aid advisor','Signed enrollment agreement'],
+ after:['Background check and drug screen']})
+need('CA|ADN|Rio Hondo College|Whittier',{
+ eligibility:['High school diploma, GED or a college degree','2.5 GPA or higher in all college classes','2.5 GPA or higher in the three sciences','ATI TEAS version 7 score of 62% or higher on your first try. Below that, wait 365 days or finish an approved remediation plan.','Current American Heart Association healthcare provider CPR card'],
+ classNote:'C or better in each, not in progress. The three sciences must be from the last 7 years, taken in person, and at least 4 units each with a lab. You may repeat each science once.',
+ classes:['BIOL 125 – Human Anatomy with lab, 4 units','BIOL 226 – Human Physiology with lab, 4 units','BIOL 222 – Microbiology with lab, 5 units','ENGL C1000 – Academic Reading and Writing (was ENGL 101), 3.5 units','One math class. STAT C1000, 4 units, is recommended. Ask a counselor which one fits you.'],
+ also:['CHEM 110 – Chemistry for Allied Health Majors, 5 units. You need it before BIOL 222 and BIOL 226.','SOCI C1000 – Introduction to Sociology, 3 units','COMM C1000 – Introduction to Public Speaking, 3 units','PSYC C1000 – Introduction to Psychology, 3 units','The rest of the Rio Hondo or Cal-GETC general education pattern'],
+ alsoNote:'C or better in each. The college strongly encourages finishing these before the program starts.',
+ submit:['Multi-criteria screening form','Official transcripts from every college, sent straight to Rio Hondo','High school transcript, diploma or GED','TEAS transcript sent by ATI','Copy of your LVN or psychiatric technician license, if you have one'],
+ after:['Orientation meeting','Background check and drug screen','Physical exam and immunizations','Social Security or taxpayer ID number']})
+need('CA|ADN|San Bernardino Valley College|San Bernardino',{
+ eligibility:['High school diploma or GED','2.8 GPA or higher in the science classes','3.0 GPA or higher in the general education classes','ATI TEAS, only if you are invited after the first review. The pages we read do not give the passing score, so ask the department.'],
+ classNote:'C or better in the three sciences, with final grades posted before you apply. Online labs do not count, except from spring 2020 to fall 2021.',
+ classes:['BIOL 250 and 251 – Anatomy and Physiology I and II, or BIOL 260 – Human Anatomy and BIOL 261 – Human Physiology','BIOL 270 – Microbiology','CHEM 101 or 105, which you need before BIOL 261 and BIOL 270','ENGL C1000 – Academic Reading and Writing','STAT C1000 – Introduction to Statistics or PSYC 105 – Statistics for the Behavioral Sciences','COMM C1000 – Introduction to Public Speaking','PSYC C1000 – Introduction to Psychology','SOCI C1000 – Introduction to Sociology or ANTH 102 – Cultural Anthropology','One arts or humanities class from GE Area 3A','One ethnic studies class from GE Area 6'],
+ also:['CIT 144 – Medical Terminology','PHT 064 – Pharmacy Calculations','PHT 062 – Pharmacology'],
+ alsoNote:'Not required. These earn extra points.',
+ submit:['The online application, using your college Office 365 login','High school transcript or GED','Prior credit evaluation, required for everyone. Ask between November 1 and February 28 for fall, or May 1 and August 30 for spring.'],
+ after:['Background check and 10-panel drug screen','Physical exam and TB screening','COVID-19, Tdap, MMR, hepatitis B, varicella, polio and flu vaccines','American Heart Association CPR card','Health insurance, auto insurance and student nurse malpractice insurance']})
+need('CA|ADN|San Diego City College|San Diego',{
+ eligibility:['At least 75 points on the college’s 100-point scale, which puts you in the lottery','2.5 GPA or higher in the three sciences','2.5 GPA or higher in the general education classes','ATI TEAS version 7 score of 62% or higher. After a miss, wait 30 days and finish remediation.','Current American Heart Association CPR card'],
+ classNote:'C or better in each. The sciences need labs. There is no time limit on science classes, and the highest grade counts if you repeat one.',
+ classes:['BIOL 230 – Human Anatomy, 4 units','BIOL 235 – Human Physiology, 4 units','BIOL 205 – General Microbiology, 5 units','ENGL C1000 – Academic Reading and Writing (was ENGL 101)','PSYC C1000 – Introduction to Psychology (was PSYC 101)','STAT C1000 – Introduction to Statistics (was MATH 119) or PSYC 258','One of SOCO 101, 110 or 145, or ANTH 103. The college recommends SOCO 145.'],
+ also:['BIOL 107 before all three sciences, and CHEM 100L before BIOL 205, if you take them at City College','COMM 103 – Oral Communication','Humanities, 3 units','Ethnic studies, 3 units'],
+ alsoNote:'The last three are not needed to apply. You need them to finish the degree.',
+ submit:['One PDF with everything in it','Government photo ID','Unofficial transcripts from every college, including City, Mesa and Miramar','ATI payment receipt, with TEAS results sent straight from ATI','Healthcare license or certificate, if you have one','Work or volunteer form showing 100 healthcare hours in the past 3 years, if you claim those points'],
+ after:['Official transcripts from every college','Physical exam, immunizations and QuantiFERON TB test','Background check and urine drug screen']})
+need('CA|ADN|Santa Ana College|Santa Ana',{
+ eligibility:['Age 18 or older when you are admitted','High school diploma, GED or a college degree','2.5 GPA or higher in the three sciences together','ATI TEAS version 7 score of 62% or higher on your first try, after documented remediation, or one year after your last try'],
+ classNote:'C or better in each. Science classes must be from the last 7 years. English must be from a U.S. school.',
+ classes:['BIOL 239 – General Human Anatomy','BIOL 249 – Human Physiology','BIOL 139 – Health Microbiology or BIOL 229 – General Microbiology','ENGL 101 or 101H – Freshman Composition'],
+ submit:['The online application, signed by email through Adobe Sign','High school transcript or GED, unless you have a college degree','Official transcripts from every U.S. college, including Santa Ana and Santiago Canyon','TEAS results page showing your name. Do not have ATI send the scores.','Proof for any points you claim, such as a letter from your employer'],
+ after:['Confirm your spot by the date in your offer','Two required orientations']})
+need('CA|ADN|Santa Barbara City College|Santa Barbara',{
+ eligibility:['High school diploma or equivalent','ATI TEAS version 7 score of 62% or higher. Your first try counts, unless you scored under 62%, finished a remediation plan and retested.','No minimum GPA is listed'],
+ classNote:'C or better in each, or Pass, which counts as a C. Not in progress. There is no time limit on classes. Science classes from other schools need at least 4 semester or 5 quarter units.',
+ classes:['ENG C1000 – Composition and Reading (was ENG 110)','BMS 107 – Human Anatomy with lab','BMS 108 – Human Physiology with lab','BMS 127 – Medical Microbiology with lab'],
+ also:['General education for the nursing degree, listed in the college catalog'],
+ alsoNote:'Not needed to apply. The college strongly recommends finishing these before the program starts.',
+ submit:['Santa Barbara City College application, which gives you a K number','The online ADN application','High school and all college transcripts','TEAS results sent straight from ATI','English evaluation form, if you took English at another school','Course descriptions for classes from outside the California community colleges'],
+ after:['Required orientation meeting']})
+need('CA|ADN|Shasta College|Redding',{
+ eligibility:['2.5 GPA or higher in the science classes','ATI TEAS version 7 score of 62% or higher. You get three attempts, at least 90 days apart.','Shasta College graduation requirements finished before you apply'],
+ classNote:'C or better in each. Anatomy and physiology must be from the last 7 years. General classes need at least 3 semester or 4 quarter units.',
+ classes:['Anatomy with lab. The page does not give a class number.','Physiology with lab. The page does not give a class number.','Microbiology with lab. It first needs CHEM 1A, 2A or 2B, an AP Chemistry score of 3 or higher, or a year of high school chemistry with a B or better.','ENGL C1000 – Academic Reading and Writing (was ENGL 1A)','ANTH 2 or SOC 1','PSYC C1000 – Introduction to Psychology (was PSYC 1A)','COMM 54 – Small Group Communication or COMM C1000 – Introduction to Public Speaking (was CMST 60)'],
+ submit:['Paper application, single-sided, in a sealed 9 by 12 envelope']})
+need('CA|ADN|Sierra College|Rocklin',{
+ eligibility:['ATI TEAS score of 62% or higher','84% or higher on the state’s Predictor of Success formula, from the catalog','70 points or higher on the college’s scale, which puts you in the random draw'],
+ classNote:'C or better in each before you apply. Microbiology, anatomy, physiology and nutrition must be from the last 7 years.',
+ classes:['BIOL 0004 – Microbiology 1, 5 units','BIOL 0005 – Human Anatomy 1, 5 units','BIOL 0006 – Human Physiology 1, 5 units','ENGL C1000 – Academic Reading and Writing, 4 units','HDEV 0001 – Human Development Through the Lifespan or PSYC 0104 – Developmental Psychology, 3 units','NUTF 0010 – Principles of Nutrition 1, 3 units','PSYC C1000 – Introduction to Psychology, 3 units','One math class, such as Introduction to Statistics or College Algebra'],
+ also:['COMM C1000 – Introduction to Public Speaking, 3 units','One of ETHN 0011, 0014, 0020, 0030, 0045, 0050 or 0053, 3 units','SOC 0001 – Introduction to Sociology or ANTH 0002 – Cultural Anthropology, 3 units'],
+ alsoNote:'Finish the first two with a C or better before your last semester. The third is part of the degree.',
+ submit:['Signed application','Official transcripts from every college, including Sierra','High school transcript, if you use high school math','Official course descriptions for classes from other schools','TEAS score','DD Form 214, if you are a veteran'],
+ after:['Clear background check and drug screen','Physical exam and immunizations before the first day','American Heart Association BLS card','Your own transportation to clinical sites']})
+need('CA|ADN|Solano Community College|Fairfield',{
+ eligibility:['High school diploma, GED, CHSPE or a U.S. associate degree or higher','ATI TEAS score of 62% or higher','Composite score of 73% or higher, worked out from your college GPA, biology GPA, English GPA and biology repeats','All general education finished, or a U.S. associate or bachelor’s degree','U.S. Social Security number'],
+ classNote:'C or better in each before you apply. The three biology classes need at least 3.33 units and an in-person lab. The rest need at least 3 units.',
+ classes:['BIO 004 – Human Anatomy with lab','BIO 005 – Human Physiology with lab','BIO 014 – Microbiology with lab','ENGL C1000 – College Composition (was ENGL 001)','NUTR 010 – Nutrition','PSYC C1000 – General Psychology (was PSYC 001)','CDFS 070 – Lifespan Human Development or PSYC 006 – Developmental Psychology','One critical thinking class: COMM 001, 002 or 006, or ENGL 002 or ENGL C1001 (was ENGL 004)','MATH 011, STAT C1000 – Elementary Statistics or another CSU transfer math class','CHEM 001, 010 or 012'],
+ after:['Physical exam, blood tests and vaccines','Background check and drug screen','American Heart Association BLS card','Required meetings in late April and the week before classes start']})
+need('CA|ADN|Ventura College|Ventura',{
+ eligibility:['2.5 GPA or higher in all college classes','2.5 GPA or higher in anatomy, physiology and microbiology','No more than one withdrawal, D or F, and no more than one repeat, in those three classes','ATI TEAS version 7 score of 62% or higher. The first try counts, and you may take it twice at most.','Current California CNA certificate, or psychiatric technician or LVN license. One part of the packet calls it required and another calls it recommended, so ask the department.'],
+ classNote:'C or better in each, not in progress. Anatomy, physiology and microbiology must be from the last 7 years.',
+ classes:['ANAT V01 – General Human Anatomy, 4 units','PHSO V01 – Introduction to Human Physiology, 4 units','MICR V01 – General Microbiology, 4 units','CHEM V20 and V20L, or CHEM V30 and V30L, or higher with a lab, 5 units. High school chemistry does not count.','Intermediate algebra or higher, such as MATH V03, MATH V43, STAT C1000 or PSY V04'],
+ also:['ENGL C1000 – Academic Reading and Writing, 4 units','PSYC C1000 – Introduction to Psychology, 3 units','One of ANTH V02, SOC V01, SOC V02 or SOC V03, 3 units','CD V03 or PSY V05 – Human Development, 3 units. Finish it before the second nursing course.','COMM C1000 or COMM V10, 3 units','Arts and humanities, 3 units','Ethnic studies, 3 units'],
+ alsoNote:'Required for the degree, not to apply.',
+ submit:['The online nursing application','Official transcripts from every college','TEAS results sent by the testing company','Forms for any points you claim, such as language or life experience'],
+ after:['Social Security or taxpayer ID number for the background check','Background check covering 7 years, about $75','Drug and alcohol screen, about $50. A positive result disqualifies you.','Physical exam and proof of immunity to rubella, rubeola, mumps, varicella and hepatitis','Tdap, COVID-19 and flu vaccines, and TB clearance','BLS CPR card from an in-person class']})
+need('CA|ADN|Mt. San Antonio College|Walnut',{
+ eligibility:['2.5 GPA or higher in all college classes','2.5 GPA or higher in the science classes','ATI TEAS score of 70% or higher, taken only after the college picks you from the first screening'],
+ classNote:'C or better in each. A C-minus does not count, and classes cannot be in progress. Science classes must be from the last 7 years, or the last 5 years starting June 2027. Online labs do not count. You may repeat each science once.',
+ classes:['ANAT 35 – Human Anatomy, 5 units, or ANAT 10A – Introductory Human Anatomy, 4 units','ANAT 36 – Human Physiology, 5 units, or ANAT 10B – Introductory Human Physiology, 4 units','MICR 1 – Principles of Microbiology, 5 units, or MICR 22 – Microbiology, 4 units','ENGL C1000 – College Composition (was ENGL 1A), 4 units'],
+ also:['PSYC 14 – Developmental Psychology, or CHLD 10, 3 units. Finish it before NURS 115.','PSYC C1000 – Introduction to Psychology (was PSYC 1A), 3 units. Finish it before NURS 207.','COMM C1000 – Public Speaking (was SPCH 1A), COMM 2 or COMM 8, 4 units','STAT C1000 (was MATH 110) or another transfer math class','One class each in history or political science, arts, humanities and ethnic studies, 3 units each','One physical activity class, 0.5 or 1 unit'],
+ alsoNote:'The college encourages finishing these before you are admitted. The last three are waived with a U.S. bachelor’s degree.',
+ after:['Background check and drug screen','Physical exam and immunizations','Current healthcare provider CPR card']})
+need('CA|ADN|Palo Verde College|Blythe',{
+ eligibility:['High school transcript','ATI TEAS score of 62.5% or higher, from the last 2 years','2.5 GPA or higher in the prerequisite classes','American Heart Association BLS CPR card. No other brand counts.'],
+ classNote:'Finish all of these with a 2.5 GPA before you apply. The college does not list a minimum grade for each class or a time limit.',
+ classes:['CHE 101 – Introduction to General Chemistry or CHE 109 – Chemistry for Healthcare Providers','BIO 111 – Basic Microbiology','BIO 210 – Human Anatomy','BIO 211 – Human Physiology','NSC 128 – Medical Terminology'],
+ also:['ENGL C1000 – Academic Reading and Writing','ENGL C1001 – Critical Thinking and Writing','COMM C1000 – Introduction to Public Speaking','One math class: STAT C1000, MAT 108, MAT 110, MAT 130 or PSY 155','One arts class and one humanities class, 6 units','Two social science classes from different subjects, 6 units. PSYC C1000 and SOCI C1000 both count.','ETH 101 or ETH 210, 3 units'],
+ alsoNote:'General education for the degree. Ask the nursing advisor which list applies to you, because it changed recently.',
+ submit:['ADN program application','Palo Verde College application, before the nursing one','TEAS results, printed and attached','Sealed official high school transcript','Copy of your CPR card','Official college transcripts sent through Parchment, unofficial copies and an evaluation form, if you went to another college']})
+need('CA|ADN|Pasadena City College|Pasadena',{
+ eligibility:['2.5 GPA or higher in the five classes below','ATI TEAS version 7 score of 62 or higher','Social Security number'],
+ classNote:'C or better in each, not in progress. The college prefers science classes from the last 5 years, each 4 units or more with a lab.',
+ classes:['ENGL C1000 – Reading and Composition (was ENGL 1A)','CHEM 002A – General, Organic and Biochemistry, 4 units. CHEM 22 and CHEM 1A also count.','MICRO 002 – Microbiology, 4 units','ANAT 025 – Human Anatomy, 4 units','PHYSO 001 – Human Physiology, 4 units'],
+ also:['PSYC C1000 (was PSYC 001) or PSYC 024','COMM C1000 (was SPCH 001) or SPCH 010','NUTR 011 – Human Nutrition','SOC 001 – Introduction to Sociology','One critical thinking class, such as ENGL C1001 or PHIL 025','STAT C1000 (was STAT 050) or STAT 018'],
+ alsoNote:'Required for the degree. The college strongly recommends finishing these before you apply.',
+ submit:['The online RN application','PDF transcripts from every college. They must be official, except Pasadena’s own.','TEAS transcript as a PDF, with ATI also sending results to the college','PDF proof for any points you claim'],
+ after:['Physical exam, immunizations and blood tests','Clear drug screen each semester','Background check each year','Official transcripts sent to the college']})
+need('CA|ADN|Yuba College|Marysville',{
+ eligibility:['ATI TEAS score of 70 or higher','2.0 GPA or higher in the three biology classes','2.0 GPA or higher in the other classes together','Social Security number or active taxpayer ID number'],
+ classNote:'Finish all of these before you apply. There is no time limit on classes. The page does not list a minimum grade for each class.',
+ classes:['BIOL 4 – Human Anatomy, 4 units','BIOL 5 – Human Physiology, 4 units','BIOL 6 – Introductory Microbiology, 4 units','ENGL C1000 – Academic Reading and Writing (was ENGL 1A), 4 units','STAT C1000 – Introduction to Statistics (was STAT 1), 4 units, or PSYCH 6','CHEM 2A – Introductory Chemistry, 5 units','HLTH 10 – Principles of Nutrition, 3 units','PSYC C1000 – Introduction to Psychology (was PSYCH 1A), 3 units','SOCIL 1 – Introduction to Sociology or ANTHR 2 – Cultural Anthropology, 3 units','COMM C1000 – Introduction to Public Speaking (was SPECH 1) or SPECH 6 – Group Communications, 3 units','One arts and humanities class from GE Area 3, 3 units','One ethnic studies class from GE Area 6, 3 units'],
+ submit:['The online application, through your Yuba College login','Unofficial TEAS results','Transcripts from other colleges, received by the third Monday in January for fall or in August for spring','Life experience, work or language forms, if you claim those points']})
+need('CA|ADN|Los Angeles Trade-Tech College|Los Angeles',{
+ eligibility:['ATI TEAS version 7 score of 62% or higher. You may take it twice, and the second try needs 62% or higher in every section.','2.5 GPA or higher in anatomy, physiology and microbiology together','2.5 GPA or higher in all college classes','No more than one repeat for a D, F, incomplete or no pass across the three sciences'],
+ classNote:'Grades must be posted before you apply. There is no time limit on classes. Online labs do not count, except from spring 2020 to summer 2023. The college’s 2024 question sheet does not list science class numbers.',
+ classes:['Human Anatomy with lab','Human Physiology with lab','Microbiology with lab','ENGLISH 101','PSYCH 1 – Introductory Psychology','PSYCH 41 – Life-Span Psychology'],
+ submit:['Proof of a required information session','Proof of a required verification workshop, after your grades and TEAS score are in','The application, after a counselor checks your classes and score']})
+need('CA|ADN|Santa Rosa Junior College|Santa Rosa',{
+ eligibility:['80% or higher on the state’s Chancellor’s Formula, which uses your college GPA, English grade, science GPA and science repeats from the last five years','ATI TEAS version 7 score of 62% or higher. Below that, wait at least six months to retest.','Not on academic or progress probation'],
+ classNote:'C or better in each, not in progress. Online science classes taken after summer 2022 do not count. The page does not list science class numbers.',
+ classes:['Anatomy','Physiology','Microbiology','ENGL 1A or an equal class'],
+ submit:['Paper ADN application packet, plus a separate Santa Rosa Junior College application','Sealed official transcripts from other colleges','Unofficial copy of your first TEAS score','COVID-19 vaccination status'],
+ after:['Clear background check and drug test','Physical exam and required vaccines','CPR card','A medication math and safety exam every semester']})
+need('CA|ADN|Pacific College|Costa Mesa',{
+ eligibility:['2.5 GPA or higher in the science classes','ATI TEAS composite of 65% or higher','Interview with the program director'],
+ classNote:'The college asks for a satisfactory grade in each class, but does not say which grade.',
+ classes:['BIOL 225 – General Human Anatomy with Laboratory, 4 credits','BIOL 226 – Human Physiology with Laboratory, 4 credits','BIOL 227 – Medical Microbiology with Laboratory, 4 credits','COM 100 – Human Communication, 3 credits','ENG 100 – College Writing, 3 credits','MATH 125 – Intermediate Algebra, or College Statistics, 3 credits'],
+ submit:['Online application','Current resume'],
+ after:['Background check and drug screen']})
+need('CA|ADN|United Nursing College|Murrieta',{
+ eligibility:['High school diploma or equivalent','Age 18 or older','U.S. legal resident','2.5 GPA or higher in the science classes','2.0 GPA or higher in the general education classes','ATI TEAS composite of 60% or higher'],
+ classNote:'C-minus or better in each. Anatomy and physiology must be from the last 7 years, or refreshed with the college’s own course. The college lists subjects, not class numbers.',
+ classes:['Anatomy with lab, or Anatomy and Physiology I with lab','Physiology with lab, or Anatomy and Physiology II with lab','Microbiology with lab','English Composition','Intermediate Algebra or equivalent','Oral Communications','Psychology','Sociology','Humanities'],
+ submit:['Online application and $75 fee, which is not refunded','Unofficial transcripts from every college','Scores from every TEAS attempt','High school diploma or GED']})
+need('CA|ADN|Smith Chason School of Nursing|Los Angeles',{
+ eligibility:['High school diploma or equivalent','Age 18 or older','ATI TEAS score of 65 or higher, before you start the application','Interview with the program director'],
+ classNote:'The school says no prerequisites are required. These general education classes can transfer in with a C or better if they are from the last 5 years.',
+ classes:['None before you apply'],
+ submit:['Application','500-word letter of intent','Proof of high school graduation','Government photo ID'],
+ after:['Physical exam and two-step TB test','Tdap, MMR, varicella and hepatitis B records','Yearly flu vaccine','American Heart Association BLS card','Background check, fingerprints and urine drug screen','Your own transportation, sometimes more than 75 miles']})
+need('CA|ADN|Gurnick Academy of Medical Arts|Fresno',{
+ eligibility:['ATI TEAS version 7 score of 64% or higher','2.5 GPA or higher in the math and science classes','2.5 GPA or higher in the other general classes','Information session, live or recorded','Interview with the nursing program director'],
+ classNote:'These are the school’s own class numbers. It does not list a minimum grade for each class or a time limit.',
+ classes:['GE 020A – Human Body in Health and Disease I with Lab, 4 credits','GE 020B – Human Body in Health and Disease II with Lab, 4 credits','GE 041 – General Microbiology with Lab, 4 credits','GE 112 – Algebra I, 3 credits. The points table asks for intermediate algebra, so check with admissions.','GE 222 – English Reading and Composition, 3 credits','GE 202 – General Psychology, 3 credits','GE 031 – Nutrition in Health and Disease, 3 credits','GE 110 – Critical Thinking, 3 credits','GE 201 – Introduction to Sociology, 3 credits','GE 240 – Public Speaking, 3 credits'],
+ submit:['Application','Official transcripts','2 to 3 page essay in APA format','Three recommendation letters on official letterhead','Letter proving health or community work, if you claim those points'],
+ after:['Background check','Immunizations and health screening','CPR card']})
+need('CA|ADN|Monterey Peninsula College|Monterey',{
+ eligibility:['High school diploma, unless you have an associate degree or higher','ATI TEAS version 7 score of 62 or higher, only if you are picked for the second step. The college pays for the test.','No minimum GPA is listed'],
+ classNote:'C or better in each before you apply. NURS 100 may be in progress that fall. The program page does not list the other class numbers.',
+ classes:['Anatomy','Physiology','Microbiology','Developmental psychology','ENGL 1A','NURS 100 – Pharmacology for Nursing','Intermediate algebra or higher. Statistics is recommended.'],
+ submit:['The online application','Proof of high school graduation','Official transcripts from other colleges, sent straight to the Nursing Department','Forms for any points you claim'],
+ after:['Required orientation in May','Health screening and immunizations','BLS healthcare provider card','Background check and drug screen','Respirator mask fit test']})
+need('CA|ADN|Santa Monica College|Santa Monica',{
+ eligibility:['GPA in anatomy, physiology and microbiology together: 2.5 or higher on the college’s criteria sheet, but 2.3 or higher on its admission page. Aim for 2.5 and ask the college which one it uses.','Pass the NLN NEX entrance exam, by invitation. The college does not publish the passing score.','No more than one repeat across the three sciences in the last 5 years. A W does not count.','Not on probation at Santa Monica College','Social Security number or ITIN'],
+ classNote:'C or better in each class. The three sciences must be from the last 5 years, with in-person labs. Pass/no pass grades do not count.',
+ classes:['ANATMY 1 – Human Anatomy, 4 units','PHYS 3 – Human Physiology, 4 units','MCRBIO 1 – Microbiology, 5 units','ENGL C1000 – Academic Reading and Writing (was ENGL 1), 3 units'],
+ also:['NURSNG 17 – 3 units, after PHYS 3','NURSNG 36 – 1 unit','COM ST 35 or COMM C1000 – 3 units','PSYCH 19 – 3 units'],
+ alsoNote:'Not needed to apply, but you can finish these early. The criteria sheet lists only the class numbers.',
+ submit:['The online nursing application, with every section filled in','Unofficial Santa Monica College transcript','Official transcript from every other college','Course description or syllabus for science classes from other colleges','Letter verifying work or volunteer hours, if you claim those points','Copy of any license or certificate','Proof of a life experience, if you claim those points'],
+ after:['Background check and drug screening','CPR card','Malpractice insurance and health insurance','TB test, vaccine records and a physical exam']})
+need('CA|ADN|Mt. San Jacinto College, MVC|Menifee',{
+ eligibility:['ATI TEAS score of 62% or higher','2.5 cumulative GPA or higher','High school diploma, GED, California Proficiency Exam, or a college degree','Meet with a Health and Wellness Pathway counselor'],
+ classNote:'C or better in each class. There is no time limit on classes. Online science labs count only from spring 2020 through fall 2022.',
+ classes:['ANAT 101 – Anatomy & Physiology I, 4 units','ANAT 102 – Anatomy & Physiology II, 4 units','BIOL 125 – Microbiology, 4 units','STAT C1000 – Introduction to Statistics, or any MATH class numbered 100 or higher, 3 to 4 units','ENGL C1000 – Academic Reading and Writing, or ENGL C1001 – Critical Thinking and Writing, 3 units'],
+ submit:['Nursing Evaluation Request Form: August 1 to December 1 for fall, April 1 to July 1 for spring','ADN application form, as a PDF or JPEG by email, or in a sealed envelope','Official electronic transcripts from every college, sent by the college','In Class Verification Statement, for science labs taken at another college','TEAS score','Copies of a degree, license, DD214, language transcript or work letter, if you claim those points'],
+ after:['Background check, drug screen and Live Scan fingerprints','American Heart Association BLS CPR card','Health exam form','Student nursing insurance, about $35 a year']})
+need('CA|ADN|De Anza College|Cupertino',{
+ eligibility:['Pass the HESI Admission Assessment by the last day of the application period. The pages we read do not give the passing score.','The college also checks your grades with the Chancellor’s Formula. Its worksheet is on the nursing page.'],
+ classNote:'C or better in each class. Biology classes must be from the last 7 years, counted from the application deadline.',
+ classes:['BIOL 40A, BIOL 40B and BIOL 40C – Human Anatomy and Physiology','BIOL 26 – Introductory Microbiology','BIOL 45 – Introduction to Human Nutrition','NURS 50 – Career Opportunities in Nursing. Take it at De Anza.','MATH 114 – Intermediate Algebra, a higher math class, or a placement test at that level','ENGL C1000 – Academic Reading and Writing, ENGL C1000H, or ESL 5','COMM C1000 – Introduction to Public Speaking, COMM C1000H, COMM 10 or COMM 10H','PSYC C1000 – Introduction to Psychology'],
+ also:['SOC 1 – Introduction to Sociology, or ANTH 2 – Cultural Anthropology'],
+ alsoNote:'Not needed to apply. Finish it before the second quarter of the RN program.',
+ submit:['The nursing program application','Official transcripts from other colleges','HESI score']})
+need('CA|ADN|San Joaquin Delta College|Stockton',{
+ eligibility:['2.5 prerequisite GPA or higher','ATI TEAS version 7, taken in person with a proctor. The pages we read do not give a minimum score.','An active Delta College application on file before the nursing application opens'],
+ classNote:'Finish all of these before you apply. The college’s class list does not give a minimum grade.',
+ classes:['BIOL 31 – Human Anatomy, 4 units','BIOL 32 – Human Physiology, 5 units','BIOL 22 – Introduction to Medical Microbiology, 4 units, or BIOL 23 – General Microbiology, 5 units','ENGL C1000 – Academic Reading and Writing, ENGL C1001 – Critical Thinking and Writing, or ENGL C1002 – Introduction to Literature, 3 units','HS 19 or FCS 19 – Human Development, 3 units','MATH 37 – College Algebra, 4 units, or a higher class. STATS 12 or PSYCH 2 also count, and the college recommends them if you plan to earn a bachelor’s.'],
+ submit:['The online nursing application','Backup documents by mail, only if the college invites you. It gives you a checklist.'],
+ after:['Accept or decline your seat by the college’s deadline','Social Security card or ITIN','Physical and immunization forms','Background check']})
+need('CA|ADN|Los Angeles Harbor College|Wilmington',{
+ eligibility:['ATI TEAS score of 62% or higher','2.5 cumulative GPA or higher','2.5 GPA or higher in anatomy, physiology and microbiology together','No more than one repeat for a D or F across the three sciences','U.S. high school diploma, GED, or a U.S. college degree','A nursing information session, with proof of attendance','Social Security number or ITIN'],
+ classNote:'C or better in each class. C− does not count. Finish them all before you apply. There is no time limit on classes.',
+ classes:['ANATOMY 1 – Introduction to Human Anatomy, with lab','PHYSIOL 1 – Introduction to Human Physiology, with lab','MICRO 20 – General Microbiology, with lab','ENGL C1000 – Academic Reading and Writing (was ENGLISH 101)','PSYC C1000 – Introduction to Psychology (was PSYCH 1)','PSYCH 41 – Life-Span Psychology','One math class from LACCD Area 2. STAT C1000 – Introduction to Statistics is recommended.'],
+ also:['COMM C1000 – Introduction to Public Speaking (was COMM 101)','SOC 1 – Introduction to Sociology, or ANTHRO 102 – Cultural Anthropology','One American institutions class, 3 units','One arts and humanities class, 3 units','One ethnic studies class, 3 units'],
+ alsoNote:'Not needed to apply. Finishing all of them earns 5 points. A U.S. bachelor’s degree may replace the last three.',
+ submit:['Nursing application form','Proof you attended the information session','Official transcripts','TEAS score, if you tested on your own','ADN Supporting Documentation form, if you claim life experience points']})
+need('CA|ADN|Los Angeles County College of Nursing & Allied Health|Los Angeles',{
+ eligibility:['ATI TEAS total score of 64.7% or higher. You may repeat it once.','2.5 overall college GPA or higher','3.0 GPA or higher in the science classes','Live in Los Angeles County for one year before you start. Veterans and their dependents are exempt.','U.S. high school diploma or equivalent'],
+ classNote:'C or better in each class. Sciences must be from the 7 years before admission. This college does not teach these classes, so it lists names instead of numbers. Each is 3 semester units unless noted.',
+ classes:['Human Anatomy with lab, 4 units','Human Physiology with lab, 4 units','Microbiology with lab, 4 units','College English Composition','Life Span Psychology','Sociology','Humanities','U.S. Political Science or U.S. History','Speech 101 – Public Speaking','Physical Education or Kinesiology, 1 unit'],
+ submit:['The official online application','Official high school transcript, unless you have a U.S. college degree','Official transcript from every college, sent by the college','TEAS score, sent by ATI','Letters for bonus points, if you claim them'],
+ after:['Health clearance from a doctor','Background check','American Heart Association BLS CPR card']})
+need('CA|ADN|Sacramento City College|Sacramento',{
+ eligibility:['ATI TEAS version 7 score of 62 or higher','3.0 GPA or higher in the science classes','2.5 GPA or higher in the other classes','70 points or higher on the college’s Criterion Form'],
+ classNote:'C or better in each class. Classes in progress do not count.',
+ classes:['BIOL 430 – Anatomy and Physiology, 5 units','BIOL 431 – Anatomy and Physiology, 5 units','BIOL 440 – General Microbiology, 4 units','One communication class: COMM C1000 – Introduction to Public Speaking, COMM 331 – Group Discussion, or COMM 481 – Introduction to Public Speaking, Honors','One English class: ENGL C1000 – Academic Reading and Writing, ENGWR 488 – Honors College Composition and Research, or ESLW 340 – Advanced Composition','PSYC C1000 – Introduction to Psychology, 3 units','One of these: ETHNS 300 – Introduction to Ethnic Studies, SOC 321 – Race, Ethnicity and Inequality in the United States, SOC 300 – Introductory Sociology, or ANTH 310 – Cultural Anthropology'],
+ submit:['The online RN application','Criterion Form, with proof for the points you claim','ATI TEAS version 7 Individual Performance Profile','Unofficial transcripts for your highest education and any classes from outside Los Rios colleges','Approved Course Substitution Petition, for outside classes not on the equivalency lists','RN Program Enrollment Acknowledgement form'],
+ after:['Background check and drug screen','Healthcare provider CPR card','Health screening','Social Security number for the licensing exam']})
+need('CA|ADN|Victor Valley College|Victorville',{
+ eligibility:['ATI TEAS score of 70% or higher','2.75 overall GPA or higher','2.75 science GPA or higher','No more than two withdrawals or incompletes across the sciences'],
+ classNote:'C or better in each class. C− does not count. Sciences must be from the last 5 years when you apply. All grades must be posted.',
+ classes:['BIOL 211 – Human Anatomy, 5 units','BIOL 221 – General Microbiology, 5 units','BIOL 231 – Human Physiology, 5 units','ENGL C1000 – Academic Reading and Writing','PSYC C1000 – Introduction to Psychology','PSYC 110 – listed by number only','SOCI C1000 – Introduction to Sociology','COMM C1000 – Introduction to Public Speaking, or another communication class from the college’s list','One math class from Area 2, 3 units','One humanities class from Area 3, 3 units','One ethnic studies class from Area 6, 3 units','One kinesiology class, 1 unit'],
+ also:['CHEM 100 – Introductory Chemistry','BIOL 100 – General Biology, BIOL 107 – Introduction to Human Biology, or BIOL 201 – Biology of Cells'],
+ alsoNote:'You may need these first, because the anatomy, physiology and microbiology classes require them.'})
+need('CA|ADN|Pacific Union College|Angwin',{
+ eligibility:['ATI TEAS score of 60% or higher. 80% or higher is preferred.','3.0 GPA or higher across the nursing prerequisites and general education classes. Above 3.30 is preferred.','You may take the TEAS up to three times, at least 60 days apart'],
+ classNote:'C or better in each class.',
+ classes:['BIOL 101 – Human Anatomy, with lab','BIOL 102 – Human Physiology, with lab','CHEM 101 – Introductory Chemistry, with lab','ENGL 101 – College English I','MATH 096 – Basic Algebra II','NURS 110 – Introduction to Nursing. Take it at Pacific Union College.'],
+ submit:['Nursing application form, Part A and Part B','One-page typed essay','Two professional recommendations, sent by the people who wrote them','$50 application fee','Official high school and college transcripts'],
+ after:['Background check and drug screen','American Heart Association BLS CPR card','Health clearance','HealthStream online training']})
+need('CA|ADN|Pacific Union College|Napa',{
+ eligibility:['Current LVN or paramedic license, or military medic training with the required ATI PN exam','One year of full-time direct patient care in the last 5 years','ATI TEAS score of 60% or higher. 80% or higher is preferred.','3.0 GPA or higher. Above 3.30 is preferred.'],
+ classNote:'C or better in each class, with at least 16 hours of college classes in all. Classes do not expire. The application lists names instead of numbers.',
+ classes:['Introductory Chemistry','Human Anatomy','Human Physiology','General Microbiology'],
+ submit:['Nursing application','Copy of your LVN or paramedic license','Personal essay','Two professional recommendations','Plan for finishing your other general education classes','Official high school and college transcripts','$50 application fee'],
+ after:['Background check and drug screen','American Heart Association BLS CPR card','Health clearance','HealthStream online training']})
+for(const city of ['Los Angeles','Ontario'])need('CA|ADN|American Career College|'+city,{
+ eligibility:['Entrance exam: HESI score of 75% or higher. The catalog also lists a TEAS option of 58.7 or higher, so ask which one to take.','2.5 GPA or higher, from college if you have at least 12 semester credits, otherwise from high school','High school diploma or GED','An interview with nursing faculty or the program director'],
+ classNote:'These are part of the program. The program page does not ask you to finish them before you apply.',
+ classes:['ANAT111 – Human Anatomy','PHYS111 – Human Physiology','MICR112 – General Microbiology','ENGL100 – Written Communications I','MATH100 – College Mathematics I','SPCH117 – Oral Communication','PSYC100 – Introduction to Psychology','SOCY116 – Introduction to Sociology','HUM118 – Cultural Pluralism']})
+need('CA|ADN|California Career College|Canoga Park',{
+ eligibility:['HESI Admission Assessment score of 75% or higher overall','High school diploma or GED'],
+ classNote:'You take your science classes in the program.',
+ classes:['No prerequisite classes needed'],
+ submit:['The California Career College application']})
+need('CA|ADN|Weimar University|Weimar',{
+ eligibility:['Kaplan Admission Assessment score of 65% or higher','3.0 GPA or higher','High school math and chemistry','Acceptance to Weimar University first'],
+ classNote:'C (76%) or better in each class. Sciences must be from the last 5 years, and humanities from the last 10. The nursing page lists names instead of numbers.',
+ classes:['Anatomy and Physiology I with lab, 4 units','Anatomy and Physiology II with lab, 4 units','Introductory Microbiology with lab, 4 units','Survey of Chemistry with lab, 4 units, or pass the exam','Survey of Applied Mathematics, 3 units, or pass the exam','English Composition I, 3 units','Speech and Rhetoric, 3 units','Human Nutrition, 3 units','General Psychology, 3 units','Introduction to Sociology, 3 units','Life and Teachings of Jesus, 3 units'],
+ submit:['Weimar University application and $50 fee','Transcripts from every college','Cover letter','Professional references','Background check and Live Scan fingerprints','Physical exam from the past 12 months, vaccine records and two-step TB test','CPR certification','Proof of health insurance']})
+need('CA|ADN|High Desert Medical College|Lancaster',{
+ eligibility:['ATI TEAS score of 60% or higher. You get two tries, with a two-week wait between them.','High school diploma or GED','Orientation, screening and approval by the program director','Health clearance'],
+ classNote:'These are part of the program, so you do not need them before you apply. The page lists names instead of numbers.',
+ classes:['English Composition','Public Speaking','Psychology','Sociology','Nutrition','College Algebra','Statistics']})
+need('CA|ADN|College of the Redwoods|Del Norte',{
+ eligibility:['Ask first if the RN program runs at Del Norte. The college’s page says only its LVN program does.','ATI TEAS version 7 score of 62% or higher, from the last 3 years','2.5 overall GPA or higher','2.5 GPA or higher in the science classes'],
+ classNote:'C or better in each class. Classes in progress do not count.',
+ classes:['CHEM 1A or CHEM 2','BIOL 2 – Microbiology with lab','BIOL 6 – Human Anatomy with lab','BIOL 7 – Human Physiology with lab','ENGL C1000 – College Composition (was ENG 1A)','HO 15 – Nutrition'],
+ submit:['College application and the online nursing application','Official sealed transcripts or e-transcripts','ATI TEAS transcript and a copy of the scores']})
+for(const city of ['Ontario','Rancho Mirage'])need('CA|ADN|Carrington College (formerly San Joaquin Valley College)|'+city,{
+ eligibility:['ATI TEAS combined score of 58% or higher','An associate degree nursing information session'],
+ classNote:'Confirm with an advisor before you enroll.',
+ classes:['No prerequisite classes listed']})
 })()
 const requirementSections=[['eligibility','What you need to apply'],['classes','Classes you need','classNote'],['also','Other classes','alsoNote'],['submit','What to send in'],['after','After you are accepted']]
 const requirementsFor=i=>requirementLists[[rows[i][0],rows[i][3],rows[i][1],rows[i][2]].join('|')]
