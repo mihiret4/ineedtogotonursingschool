@@ -2614,7 +2614,7 @@ const rows=[
   "2.5 general education prerequisites",
   "One ATI TEAS exam per application period. Check eligibility to use a prior score within one year.",
   "At least 34 general education units including lab sciences, English, math, psychology, sociology or cultural anthropology, communication and humanities.",
-  "SJVC says its nursing programs are moving to its sister school, Carrington College, on the same campuses. New students join Carrington. Confirm requirements with Carrington before applying.",
+  "SJVC says its nursing programs are moving to Carrington College on the same campuses. Carrington lists TEAS 58% and no prerequisite courses for Visalia. The other details here are SJVC\u2019s older rules, so confirm with Carrington.",
   "https://www.sjvc.edu/wp-content/uploads/2025/04/ADS383-RN-Application-Process-Generic-RN-Rev-4.24.pdf#page=5"
  ],
  [
@@ -3140,9 +3140,9 @@ const rows=[
   "Irvine",
   "BSN",
   "Confirm with admissions",
-  "Next Generation Accuplacer or qualifying external TEAS VI composite of 70% within three years before acceptance.",
+  "Next Generation ACCUPLACER \u00b7 reading 250, and 237 each in sentence skills, arithmetic and elementary algebra. An outside TEAS VI of 70% within three years or an ATI critical thinking exam at 68% is also listed.",
   "Apply online before taking entrance tests.",
-  "First three Accuplacer attempts must be separated by 48 hours or more. A 30-day wait follows three failures.",
+  "Three ACCUPLACER attempts at least 48 hours apart, then a 30-day wait. The policy page does not name campuses, so confirm yours.",
   "https://catalog.stanbridge.edu/programs/bachelor-of-science-in-nursing-bsn/bsn-admission-policies/"
  ],
  [
@@ -4798,13 +4798,13 @@ const rows=[
  [
   "CA",
   "Pacific Union College",
-  "Angwin",
+  "Napa",
   "Bridge",
-  "Confirm with admissions",
-  "ATI TEAS",
-  "Check the designated cognate courses in the LVN FAQ.",
-  "Confirm requirements for your campus and intake before applying.",
-  "https://www.puc.edu/_media/pdf/academics/departments/nursing/lvn-to-rn-napa-or-tafb-campus/LVN-to-RN-FAQ.pdf#page=1"
+  "3.0 minimum. Preference above 3.30.",
+  "ATI TEAS \u00b7 60% cumulative. Up to three attempts, 60 days apart.",
+  "Introductory chemistry, anatomy, physiology and microbiology, within at least 16 quarter hours of college courses.",
+  "For LVNs, paramedics and military medics. The school runs this program at its Napa campus.",
+  "https://www.puc.edu/_media/pdf/academics/departments/nursing/LVN-to-RN-Nursing-Application.pdf"
  ],
  [
   "CA",
@@ -5532,69 +5532,659 @@ const rows=[
   "Three tries at least 48 hours apart, then a two-month wait before three more. The policy page does not name campuses, so confirm yours.",
   "https://catalog.stanbridge.edu/programs/aosvn-program/aosvn-admission-policies/"
  ],
- ["CA", "Mt. San Antonio College", "Walnut", "LVN", "Confirm with school", "Confirm with school", "Not checked yet", "Basic listing. We have not checked entry requirements at this campus yet. Confirm requirements and dates with the school.", "https://www.mtsac.edu/sce/stv/health/vn/"],
+ [
+  "CA",
+  "Mt. San Antonio College",
+  "Walnut",
+  "LVN",
+  "Confirm with admissions",
+  "ATI TEAS 7 \u00b7 60% minimum, taken within three years. Scores are not rounded.",
+  "Age 17, high school diploma, GED or HiSET, and a current Nursing Assistant certification.",
+  "Confirm requirements for your campus and intake before applying.",
+  "https://www.mtsac.edu/sce/stv/health/vn/"
+ ],
  ["CA", "West Los Angeles College", "Culver City", "LVN", "Confirm with school", "Confirm with school", "Not checked yet", "Basic listing. We have not checked entry requirements at this campus yet. Confirm requirements and dates with the school.", "https://www.wlac.edu/academics/pathways/hs/lvn"],
- ["CA", "Mendocino College", "Ukiah", "LVN", "Confirm with school", "Confirm with school", "Not checked yet", "Basic listing. We have not checked entry requirements at this campus yet. Confirm requirements and dates with the school.", "https://www.mendocino.edu/LVN"],
- ["CA", "Modesto Junior College", "Modesto", "LVN", "Confirm with school", "Confirm with school", "Not checked yet", "Basic listing. We have not checked entry requirements at this campus yet. Confirm requirements and dates with the school.", "https://www.mjc.edu/hp/vocationalnursing.html"],
- ["CA", "Crafton Hills College", "Yucaipa", "LVN", "Confirm with school", "Confirm with school", "Not checked yet", "Basic listing. We have not checked entry requirements at this campus yet. Confirm requirements and dates with the school.", "https://www.craftonhills.edu/academic-and-career-programs/divs-and-depts/career-ed-and-human-dev/allied-health-services/nursing-services/vocational-nursing-certificate.php"],
+ [
+  "CA",
+  "Mendocino College",
+  "Ukiah",
+  "LVN",
+  "No minimum GPA",
+  "ATI TEAS 7 \u00b7 54% total or higher.",
+  "No college prerequisites. Anatomy and physiology are optional.",
+  "Confirm requirements for your campus and intake before applying.",
+  "https://www.mendocino.edu/LVN"
+ ],
+ [
+  "CA",
+  "Modesto Junior College",
+  "Modesto",
+  "LVN",
+  "Confirm with admissions",
+  "HESI A2 \u00b7 75% or higher.",
+  "ANAT 125, FDNTR 219, MED ASST 321 and VOCNR 300. All but VOCNR 300 may transfer.",
+  "The August 2027 start depends on state board approval.",
+  "https://www.mjc.edu/hp/vocationalnursing.html"
+ ],
+ [
+  "CA",
+  "Crafton Hills College",
+  "Yucaipa",
+  "LVN",
+  "Confirm with admissions",
+  "No entrance exam is listed on the program page.",
+  "High school diploma or GED, active CNA certificate, and the college\u2019s ACNA and Pharmacology for Nurses courses.",
+  "Confirm requirements for your campus and intake before applying.",
+  "https://www.craftonhills.edu/academic-and-career-programs/divs-and-depts/career-ed-and-human-dev/allied-health-services/nursing-services/vocational-nursing-certificate.php"
+ ],
  ["CA", "Reedley College", "Reedley", "LVN", "Confirm with school", "Confirm with school", "Not checked yet", "Basic listing. We have not checked entry requirements at this campus yet. Confirm requirements and dates with the school.", "https://www.bvnpt.ca.gov/about_us/meetings/materials/20261002_9_a_i.pdf"],
  ["CA", "Corona-Norco Adult School", "Corona", "LVN", "Confirm with school", "Confirm with school", "Not checked yet", "Basic listing. We have not checked entry requirements at this campus yet. Confirm requirements and dates with the school.", "https://sites.google.com/cnusd.k12.ca.us/cnashealthcare/home"],
- ["CA", "Cerro Coso Community College", "Bishop", "LVN", "Confirm with school", "Confirm with school", "Not checked yet", "Basic listing. We have not checked entry requirements at this campus yet. Confirm requirements and dates with the school.", "https://www.cerrocoso.edu/academics/programs/coa/vocational-nursing-certificate.html"],
- ["CA", "Pacific College", "Ontario", "LVN", "Confirm with school", "Confirm with school", "Not checked yet", "Basic listing. We have not checked entry requirements at this campus yet. Confirm requirements and dates with the school.", "https://www.pacific-college.edu/admission-requirements-vn"],
- ["CA", "Unitek College", "Ontario", "LVN", "Confirm with school", "Confirm with school", "Not checked yet", "Basic listing. We have not checked entry requirements at this campus yet. Confirm requirements and dates with the school.", "https://www.unitekcollege.edu/programs/vocational-nursing/ontario"],
- ["CA", "Prestige Career College", "Huntington Park", "LVN", "Confirm with school", "Confirm with school", "Not checked yet", "Basic listing. We have not checked entry requirements at this campus yet. Confirm requirements and dates with the school.", "https://irp.cdn-website.com/a8008f2a/files/uploaded/FINAL_PCC_Catalog_2026_Revised_10_15_26.pdf"],
- ["CA", "Regan Career Institute", "El Monte", "LVN", "Confirm with school", "Confirm with school", "Not checked yet", "Basic listing. We have not checked entry requirements at this campus yet. Confirm requirements and dates with the school.", "https://www.bvnpt.ca.gov/about_us/meetings/materials/20261002_9_a_i.pdf"],
- ["CA", "St. Raphael Nursing School", "Sylmar", "LVN", "Confirm with school", "Confirm with school", "Not checked yet", "Basic listing. We have not checked entry requirements at this campus yet. Confirm requirements and dates with the school.", "https://www.bvnpt.ca.gov/about_us/meetings/materials/20260206_7aii.pdf"],
- ["CA", "Genesis Medical College", "Tustin", "LVN", "Confirm with school", "Confirm with school", "Not checked yet", "Basic listing. We have not checked entry requirements at this campus yet. Confirm requirements and dates with the school.", "https://bvnpt.ca.gov/about_us/meetings/materials/20250516_6ai.pdf"],
- ["CA", "All Healthcare Institute", "Stanton", "LVN", "Confirm with school", "Confirm with school", "Not checked yet", "Basic listing. We have not checked entry requirements at this campus yet. Confirm requirements and dates with the school.", "https://www.bvnpt.ca.gov/about_us/meetings/materials/20261002_9_a_i.pdf"],
+ [
+  "CA",
+  "Cerro Coso Community College",
+  "Bishop",
+  "LVN",
+  "Confirm with admissions",
+  "Confirm with admissions",
+  "High school diploma or GED before applying. Anatomy and physiology, medical terminology, electronic health records and introductory psychology.",
+  "Call (760) 384-6219 to confirm which campus runs the next group.",
+  "https://www.cerrocoso.edu/academics/programs/coa/vocational-nursing-certificate.html"
+ ],
+ [
+  "CA",
+  "Pacific College",
+  "Ontario",
+  "LVN",
+  "Confirm with admissions",
+  "Wonderlic SLE-Q 17",
+  "Age 17 or older and an interview with the program director. Required general education courses must be finished before nursing courses.",
+  "The requirements page names only the Costa Mesa campus. Confirm that these rules and start dates apply in Ontario.",
+  "https://www.pacific-college.edu/admission-requirements-vn"
+ ],
+ [
+  "CA",
+  "Unitek College",
+  "Ontario",
+  "LVN",
+  "Confirm with admissions",
+  "Unitek\u2019s main LVN page lists an SLE-Q score of 17. The Ontario page lists no exam, so confirm.",
+  "High school completion and the VN prerequisite course.",
+  "Confirm requirements for your campus and intake before applying.",
+  "https://www.unitekcollege.edu/programs/vocational-nursing/ontario"
+ ],
+ [
+  "CA",
+  "Prestige Career College",
+  "Huntington Park",
+  "LVN",
+  "Confirm with admissions",
+  "TEAS. No passing score. Scores of 75% to 84% earn 2 points, 85% to 94% earn 3 and 95% or higher earn 4.",
+  "Age 18, high school diploma or GED, California residence, interview and medical clearance. A CNA license is optional and earns 2 points.",
+  "One TEAS retake after 48 hours in each admission cycle.",
+  "https://irp.cdn-website.com/a8008f2a/files/uploaded/FINAL_PCC_Catalog_2026_Revised_10_15_26.pdf"
+ ],
+ [
+  "CA",
+  "Regan Career Institute",
+  "El Monte",
+  "LVN",
+  "3.0 incoming GPA in the 2025\u201326 catalog",
+  "ATI TEAS \u00b7 52% in the 2025\u201326 catalog.",
+  "Age 18, high school diploma or GED, and an interview with faculty and staff.",
+  "The program page asks for a TEAS score without naming a minimum. International students are not eligible.",
+  "https://rci.edu/vocational-nursing/"
+ ],
+ [
+  "CA",
+  "St. Raphael Nursing School",
+  "Sylmar",
+  "LVN",
+  "Confirm with admissions",
+  "TABE \u00b7 75% minimum. One retake is allowed.",
+  "High school diploma or GED, and high school level English.",
+  "From the catalog for June to December 2026. This is a new program, and the catalog says start dates will be set once the first class enrolls.",
+  "https://assets.zyrosite.com/A1ag9wx7qRfXXX8J/catalog-06.01.2026-copy-E9qw0yYnk7dscnRD.pdf"
+ ],
+ [
+  "CA",
+  "Genesis Medical College",
+  "Tustin",
+  "LVN",
+  "2.0 high school GPA",
+  "HESI \u00b7 65% in math and science and 65% in reading, within two years of the start.",
+  "Proof of education, CPR card, 500-word essay, resume, interview, background check and drug clearance.",
+  "From the 2025 catalog. Confirm the current edition.",
+  "https://genesismec.com/wp-content/uploads/2026/01/GMEC-GMEC-Catalog-200501.pdf"
+ ],
+ [
+  "CA",
+  "All Healthcare Institute",
+  "Stanton",
+  "LVN",
+  "Confirm with admissions",
+  "The school\u2019s own entrance exam, or a TEAS or HESI A2 score of 70% or higher within six months.",
+  "Age 18, high school diploma or GED, interview, physical, immunizations and background check.",
+  "The passing score for the school\u2019s own exam is not listed.",
+  "https://all-hci.com/admission-requirements"
+ ],
  ["CA", "Universal Healthcare Careers College", "Glendale", "LVN", "Confirm with school", "Confirm with school", "Not checked yet", "Basic listing. We have not checked entry requirements at this campus yet. Confirm requirements and dates with the school.", "https://www.bvnpt.ca.gov/about_us/meetings/materials/20261002_9_a_i.pdf"],
- ["CA", "Annenberg School of Nursing", "Los Angeles", "LVN", "Confirm with school", "Confirm with school", "Not checked yet", "Basic listing. We have not checked entry requirements at this campus yet. Confirm requirements and dates with the school.", "https://bvnpt.ca.gov/about_us/meetings/materials/20250516_6ai.pdf"],
- ["CA", "Stanbridge University", "San Marcos (San Diego campus)", "LVN", "Confirm with school", "Confirm with school", "Not checked yet", "Basic listing. We have not checked entry requirements at this campus yet. Confirm requirements and dates with the school.", "https://stanbridge.edu/locations/san-diego-california-campus"],
- ["CA", "Southeast California College", "Monterey Park", "LVN", "Confirm with school", "Confirm with school", "Not checked yet", "Basic listing. We have not checked entry requirements at this campus yet. Confirm requirements and dates with the school.", "https://mysoutheastcollege.com/vocational-nursing/"],
- ["CA", "Comfort Paradise Training Institute", "Alhambra", "LVN", "Confirm with school", "Confirm with school", "Not checked yet", "Basic listing. We have not checked entry requirements at this campus yet. Confirm requirements and dates with the school.", "https://www.bvnpt.ca.gov/about_us/meetings/materials/20250815_7ai.pdf"],
- ["CA", "Project Heartbeat College", "Oakland", "LVN", "Confirm with school", "Confirm with school", "Not checked yet", "Basic listing. We have not checked entry requirements at this campus yet. Confirm requirements and dates with the school.", "https://projectheartbeat.com/courses/vocational-nursing/"],
- ["CA", "Ventura Training Institute", "Camarillo", "LVN", "Confirm with school", "Confirm with school", "Not checked yet", "Basic listing. We have not checked entry requirements at this campus yet. Confirm requirements and dates with the school.", "https://www.bvnpt.ca.gov/about_us/meetings/materials/20250207_7ai.pdf"],
- ["CA", "North-West College", "South Gate", "LVN", "Confirm with school", "Confirm with school", "Not checked yet", "Basic listing. We have not checked entry requirements at this campus yet. Confirm requirements and dates with the school.", "https://nw.edu/locations/south-gate-campus/"],
- ["CA", "American Career College", "Ontario", "ADN", "Confirm with school", "Confirm with school", "Not checked yet", "Basic listing. We have not checked entry requirements at this campus yet. Confirm requirements and dates with the school.", "https://americancareercollege.edu/programs/associates-degree-nursing"],
- ["CA", "College of the Redwoods", "Del Norte", "ADN", "Confirm with school", "Confirm with school", "Not checked yet", "Basic listing. We have not checked entry requirements at this campus yet. Confirm requirements and dates with the school.", "https://www.rn.ca.gov/education/rnprograms.shtml"],
- ["CA", "Marsha Fuerst School of Nursing", "San Diego", "ADN", "Confirm with school", "Confirm with school", "Not checked yet", "Basic listing. We have not checked entry requirements at this campus yet. Confirm requirements and dates with the school.", "https://marshafuerst.com/admission-criteria-for-the-adn-program/"],
- ["CA", "Marsha Fuerst School of Nursing", "Bakersfield", "ADN", "Confirm with school", "Confirm with school", "Not checked yet", "Basic listing. We have not checked entry requirements at this campus yet. Confirm requirements and dates with the school.", "https://marshafuerst.com/admission-criteria-for-the-adn-program/"],
- ["CA", "Marsha Fuerst School of Nursing", "Riverside", "ADN", "Confirm with school", "Confirm with school", "Not checked yet", "Basic listing. We have not checked entry requirements at this campus yet. Confirm requirements and dates with the school.", "https://marshafuerst.com/admission-criteria-for-the-adn-program/"],
- ["CA", "Marsha Fuerst School of Nursing", "West Covina", "ADN", "Confirm with school", "Confirm with school", "Not checked yet", "Basic listing. We have not checked entry requirements at this campus yet. Confirm requirements and dates with the school.", "https://marshafuerst.com/admission-criteria-for-the-adn-program/"],
- ["CA", "Modesto Junior College", "Columbia", "ADN", "Confirm with school", "Confirm with school", "Not checked yet", "Basic listing. We have not checked entry requirements at this campus yet. Confirm requirements and dates with the school.", "https://www.mjc.edu/hp/nursing.html"],
- ["CA", "Pacific Union College", "Napa", "ADN", "Confirm with school", "Confirm with school", "Not checked yet", "Basic listing. We have not checked entry requirements at this campus yet. Confirm requirements and dates with the school.", "https://www.rn.ca.gov/education/rnprograms.shtml"],
- ["CA", "Carrington College (formerly San Joaquin Valley College)", "Ontario", "ADN", "Confirm with school", "Confirm with school", "Not checked yet", "Basic listing. We have not checked entry requirements at this campus yet. Confirm requirements and dates with the school.", "https://www.sjvc.edu/alignment/"],
- ["CA", "Carrington College (formerly San Joaquin Valley College)", "Rancho Mirage", "ADN", "Confirm with school", "Confirm with school", "Not checked yet", "Basic listing. We have not checked entry requirements at this campus yet. Confirm requirements and dates with the school.", "https://www.sjvc.edu/alignment/"],
- ["CA", "Unitek College", "Fresno", "ADN", "Confirm with school", "Confirm with school", "Not checked yet", "Basic listing. We have not checked entry requirements at this campus yet. Confirm requirements and dates with the school.", "https://www.rn.ca.gov/pdfs/meetings/elc/elc_materials_nov26.pdf"],
- ["CA", "Azusa Pacific University", "Monrovia", "BSN", "Confirm with school", "Confirm with school", "Not checked yet", "Basic listing. We have not checked entry requirements at this campus yet. Confirm requirements and dates with the school.", "https://www.apu.edu/nursing/"],
- ["CA", "Azusa Pacific University", "High Desert", "BSN", "Confirm with school", "Confirm with school", "Not checked yet", "Basic listing. We have not checked entry requirements at this campus yet. Confirm requirements and dates with the school.", "https://www.apu.edu/nursing/"],
- ["CA", "Azusa Pacific University", "Inland Empire", "BSN", "Confirm with school", "Confirm with school", "Not checked yet", "Basic listing. We have not checked entry requirements at this campus yet. Confirm requirements and dates with the school.", "https://www.apu.edu/nursing/"],
- ["CA", "California State University, Channel Islands", "Goleta", "BSN", "Confirm with school", "Confirm with school", "Not checked yet", "Basic listing. We have not checked entry requirements at this campus yet. Confirm requirements and dates with the school.", "https://www.csuci.edu/arts-sciences/nursing/programs/track1.html"],
- ["CA", "California State University, East Bay", "Concord", "BSN", "Confirm with school", "Confirm with school", "Not checked yet", "Basic listing. We have not checked entry requirements at this campus yet. Confirm requirements and dates with the school.", "http://www.csueastbay.edu/csci/departments/nursing/index.html"],
- ["CA", "California State University, San Bernardino", "Palm Desert", "BSN", "Confirm with school", "Confirm with school", "Not checked yet", "Basic listing. We have not checked entry requirements at this campus yet. Confirm requirements and dates with the school.", "https://www.csusb.edu/nursing/prospective-students/don-bsn-admissions"],
- ["CA", "California State University, Stanislaus", "Stockton", "BSN", "Confirm with school", "Confirm with school", "Not checked yet", "Basic listing. We have not checked entry requirements at this campus yet. Confirm requirements and dates with the school.", "https://www.csustan.edu/nursing"],
- ["CA", "Concordia University Irvine", "Rancho Cucamonga", "BSN", "Confirm with school", "Confirm with school", "Not checked yet", "Basic listing. We have not checked entry requirements at this campus yet. Confirm requirements and dates with the school.", "https://www.cui.edu/program/accelerated-bachelor-of-science-in-nursing-absn/"],
- ["CA", "Gurnick Academy of Medical Arts", "San Jose", "BSN", "Confirm with school", "Confirm with school", "Not checked yet", "Basic listing. We have not checked entry requirements at this campus yet. Confirm requirements and dates with the school.", "https://www.gurnick.edu/programs/bsn/"],
- ["CA", "Mount Saint Mary's University - Los Angeles", "Los Angeles (Doheny campus)", "BSN", "Confirm with school", "Confirm with school", "Not checked yet", "Basic listing. We have not checked entry requirements at this campus yet. Confirm requirements and dates with the school.", "https://www.msmu.edu/undergraduate-bachelor-programs/nursing/"],
- ["CA", "National University", "Los Angeles", "BSN", "Confirm with school", "Confirm with school", "Not checked yet", "Basic listing. We have not checked entry requirements at this campus yet. Confirm requirements and dates with the school.", "https://www.nu.edu/degrees/nursing/programs/bachelor-science-nursing-bsn-generic-entry-california/"],
- ["CA", "National University", "Fresno", "BSN", "Confirm with school", "Confirm with school", "Not checked yet", "Basic listing. We have not checked entry requirements at this campus yet. Confirm requirements and dates with the school.", "https://www.nu.edu/degrees/nursing/programs/bachelor-science-nursing-bsn-generic-entry-california/"],
- ["CA", "Samuel Merritt University", "San Francisco Peninsula", "BSN", "Confirm with school", "Confirm with school", "Not checked yet", "Basic listing. We have not checked entry requirements at this campus yet. Confirm requirements and dates with the school.", "https://www.samuelmerritt.edu/programs/college-nursing"],
- ["CA", "Samuel Merritt University", "Sacramento", "BSN", "Confirm with school", "Confirm with school", "Not checked yet", "Basic listing. We have not checked entry requirements at this campus yet. Confirm requirements and dates with the school.", "https://www.samuelmerritt.edu/programs/college-nursing"],
- ["CA", "Samuel Merritt University", "Fresno", "BSN", "Confirm with school", "Confirm with school", "Not checked yet", "Basic listing. We have not checked entry requirements at this campus yet. Confirm requirements and dates with the school.", "https://www.samuelmerritt.edu/programs/college-nursing"],
- ["CA", "San Diego State University", "Brawley", "BSN", "Confirm with school", "Confirm with school", "Not checked yet", "Basic listing. We have not checked entry requirements at this campus yet. Confirm requirements and dates with the school.", "http://nursing.sdsu.edu/"],
- ["CA", "Stanbridge University", "Los Angeles", "BSN", "Confirm with school", "Confirm with school", "Not checked yet", "Basic listing. We have not checked entry requirements at this campus yet. Confirm requirements and dates with the school.", "https://www.stanbridge.edu/program/bsn"],
- ["CA", "Stanbridge University", "Riverside", "BSN", "Confirm with school", "Confirm with school", "Not checked yet", "Basic listing. We have not checked entry requirements at this campus yet. Confirm requirements and dates with the school.", "https://www.stanbridge.edu/program/bsn"],
- ["CA", "Unitek College", "Concord", "BSN", "Confirm with school", "Confirm with school", "Not checked yet", "Basic listing. We have not checked entry requirements at this campus yet. Confirm requirements and dates with the school.", "https://www.unitekcollege.edu/programs/bachelors-degree-nursing/"],
- ["CA", "Unitek College", "Bakersfield", "BSN", "Confirm with school", "Confirm with school", "Not checked yet", "Basic listing. We have not checked entry requirements at this campus yet. Confirm requirements and dates with the school.", "https://www.unitekcollege.edu/programs/bachelors-degree-nursing/"],
- ["CA", "Unitek College", "Sacramento", "BSN", "Confirm with school", "Confirm with school", "Not checked yet", "Basic listing. We have not checked entry requirements at this campus yet. Confirm requirements and dates with the school.", "https://www.unitekcollege.edu/programs/bachelors-degree-nursing/"],
- ["CA", "Unitek College", "San Jose", "BSN", "Confirm with school", "Confirm with school", "Not checked yet", "Basic listing. We have not checked entry requirements at this campus yet. Confirm requirements and dates with the school.", "https://www.unitekcollege.edu/campus-locations/california/san-jose/"],
- ["CA", "Unitek College", "Fresno", "BSN", "Confirm with school", "Confirm with school", "Not checked yet", "Basic listing. We have not checked entry requirements at this campus yet. Confirm requirements and dates with the school.", "https://www.rn.ca.gov/pdfs/meetings/elc/elc_materials_nov26.pdf"],
- ["CA", "University of San Francisco", "Sacramento", "BSN", "Confirm with school", "Confirm with school", "Not checked yet", "Basic listing. We have not checked entry requirements at this campus yet. Confirm requirements and dates with the school.", "https://www.usfca.edu/nursing"],
- ["CA", "West Coast University", "Los Angeles", "BSN", "Confirm with school", "Confirm with school", "Not checked yet", "Basic listing. We have not checked entry requirements at this campus yet. Confirm requirements and dates with the school.", "https://westcoastuniversity.edu/programs/bachelor-science-nursing"],
- ["CA", "West Coast University", "Anaheim (Orange County)", "BSN", "Confirm with school", "Confirm with school", "Not checked yet", "Basic listing. We have not checked entry requirements at this campus yet. Confirm requirements and dates with the school.", "https://westcoastuniversity.edu/programs/bachelor-science-nursing"],
- ["CA", "West Coast University", "Ontario (Inland Empire)", "BSN", "Confirm with school", "Confirm with school", "Not checked yet", "Basic listing. We have not checked entry requirements at this campus yet. Confirm requirements and dates with the school.", "https://westcoastuniversity.edu/programs/bachelor-science-nursing"],
- ["CA", "Samuel Merritt University", "Sacramento", "MSN", "Confirm with school", "Confirm with school", "Not checked yet", "Basic listing. We have not checked entry requirements at this campus yet. Confirm requirements and dates with the school.", "https://www.samuelmerritt.edu/programs/college-nursing"],
- ["CA", "University of San Francisco", "Orange County", "MSN", "Confirm with school", "Confirm with school", "Not checked yet", "Basic listing. We have not checked entry requirements at this campus yet. Confirm requirements and dates with the school.", "https://www.usfca.edu/nursing"]
+ [
+  "CA",
+  "Annenberg School of Nursing",
+  "Los Angeles",
+  "LVN",
+  "Confirm with admissions",
+  "TEAS \u00b7 58.7% or higher. One retake is allowed.",
+  "Age 18, high school diploma or GED, written English assessment, interview, physical, immunizations and drug screen.",
+  "From the school\u2019s 2025\u201326 catalog. Confirm that these rules apply at the Los Angeles campus.",
+  "http://www.asn.edu/wp-content/uploads/ASN_-Catalog_25-26-110325.pdf"
+ ],
+ [
+  "CA",
+  "Stanbridge University",
+  "San Marcos (San Diego campus)",
+  "LVN",
+  "Confirm with admissions",
+  "Next Generation ACCUPLACER \u00b7 reading 232 and arithmetic 212.",
+  "High school diploma, GED or higher degree, background screening and the program readiness survey.",
+  "Three tries at least 48 hours apart, then a two-month wait. The policy page does not name campuses, so confirm yours.",
+  "https://catalog.stanbridge.edu/programs/aosvn-program/aosvn-admission-policies/"
+ ],
+ [
+  "CA",
+  "Southeast California College",
+  "Monterey Park",
+  "LVN",
+  "Confirm with admissions",
+  "Confirm with admissions",
+  "High school diploma or GED.",
+  "The page lists this campus but does not mention an entrance exam or start dates.",
+  "https://mysoutheastcollege.com/vocational-nursing/"
+ ],
+ [
+  "CA",
+  "Comfort Paradise Training Institute",
+  "Alhambra",
+  "LVN",
+  "Confirm with admissions",
+  "Entrance exam required. The exam and passing score are not named.",
+  "Age 17, high school diploma or GED, physical, TB clearance, immunizations and fingerprinting.",
+  "California\u2019s private school bureau cited this school in July 2026 over student records, disclosures and advertising. Its approval to operate runs to 2030. Ask for the School Performance Fact Sheet before you sign.",
+  "https://comfortparadiseti.org/lvn-program/"
+ ],
+ [
+  "CA",
+  "Project Heartbeat College",
+  "Oakland",
+  "LVN",
+  "Confirm with admissions",
+  "TEAS \u00b7 60% minimum. Three attempts.",
+  "Age 18 by the start date, high school diploma or GED, BLS card, background check and immunizations.",
+  "Confirm requirements for your campus and intake before applying.",
+  "https://projectheartbeat.com/courses/vocational-nursing/"
+ ],
+ [
+  "CA",
+  "Ventura Training Institute",
+  "Camarillo",
+  "LVN",
+  "Confirm with admissions",
+  "ATI TEAS, plus 100% on the school\u2019s Basic Math for Nursing test.",
+  "Age 18, high school diploma or GED, transcripts, interview, CPR card, background check and drug screen.",
+  "The school says final criteria may change. No attempt limit is listed.",
+  "https://venturatraininginstitute.com/admissions/"
+ ],
+ [
+  "CA",
+  "North-West College",
+  "South Gate",
+  "LVN",
+  "Confirm with admissions",
+  "The July 2024 college addendum lists Wonderlic SLE-Q 18 and NLN NEX 32% for VN. It does not name campuses, so confirm.",
+  "Ask the South Gate campus for its document list.",
+  "Confirm requirements for your campus and intake before applying.",
+  "https://nw.edu/locations/south-gate-campus/"
+ ],
+ [
+  "CA",
+  "American Career College",
+  "Ontario",
+  "ADN",
+  "Confirm with admissions",
+  "HESI \u00b7 75% minimum.",
+  "High school diploma or GED and an interview with faculty or the program director.",
+  "The page lists Ontario and Los Angeles together. The college catalog also has a TEAS option and a GPA rule, so confirm.",
+  "https://americancareercollege.edu/programs/associates-degree-nursing"
+ ],
+ [
+  "CA",
+  "College of the Redwoods",
+  "Del Norte",
+  "ADN",
+  "2.5 in sciences and 2.5 overall",
+  "TEAS 7 \u00b7 62% composite within three years.",
+  "Microbiology, anatomy and physiology with labs, college composition and nutrition.",
+  "The state board lists a Del Norte site, but the college\u2019s page says only its LVN program runs there. Ask before planning on Del Norte for RN.",
+  "https://www.redwoods.edu/academics/ho/rn/index.php"
+ ],
+ [
+  "CA",
+  "Marsha Fuerst School of Nursing",
+  "San Diego",
+  "ADN",
+  "2.7 across general education prerequisites",
+  "On-campus ATI TEAS at proficient level. The school describes it as the 60th percentile. Three attempts.",
+  "Anatomy and physiology each 3 credits plus 1 lab. Microbiology 4 credits plus 2 lab. Psychology, English composition, oral communication and sociology each 3 credits.",
+  "The school publishes one set of rules and does not say which campuses it covers. Confirm yours.",
+  "https://marshafuerst.com/admission-criteria-for-the-adn-program/"
+ ],
+ [
+  "CA",
+  "Marsha Fuerst School of Nursing",
+  "Bakersfield",
+  "ADN",
+  "2.7 across general education prerequisites",
+  "On-campus ATI TEAS at proficient level. The school describes it as the 60th percentile. Three attempts.",
+  "Anatomy and physiology each 3 credits plus 1 lab. Microbiology 4 credits plus 2 lab. Psychology, English composition, oral communication and sociology each 3 credits.",
+  "The school publishes one set of rules and does not say which campuses it covers. Confirm yours.",
+  "https://marshafuerst.com/admission-criteria-for-the-adn-program/"
+ ],
+ [
+  "CA",
+  "Marsha Fuerst School of Nursing",
+  "Riverside",
+  "ADN",
+  "2.7 across general education prerequisites",
+  "On-campus ATI TEAS at proficient level. The school describes it as the 60th percentile. Three attempts.",
+  "Anatomy and physiology each 3 credits plus 1 lab. Microbiology 4 credits plus 2 lab. Psychology, English composition, oral communication and sociology each 3 credits.",
+  "The school publishes one set of rules and does not say which campuses it covers. Confirm yours.",
+  "https://marshafuerst.com/admission-criteria-for-the-adn-program/"
+ ],
+ [
+  "CA",
+  "Marsha Fuerst School of Nursing",
+  "West Covina",
+  "ADN",
+  "2.7 across general education prerequisites",
+  "On-campus ATI TEAS at proficient level. The school describes it as the 60th percentile. Three attempts.",
+  "Anatomy and physiology each 3 credits plus 1 lab. Microbiology 4 credits plus 2 lab. Psychology, English composition, oral communication and sociology each 3 credits.",
+  "The school publishes one set of rules and does not say which campuses it covers. Confirm yours.",
+  "https://marshafuerst.com/admission-criteria-for-the-adn-program/"
+ ],
+ [
+  "CA",
+  "Modesto Junior College",
+  "Columbia",
+  "ADN",
+  "2.5 lab sciences and 2.5 psychology, sociology or approved anthropology, and communication group",
+  "TEAS \u00b7 64% in first two attempts",
+  "Anatomy, physiology, microbiology, psychology, sociology or ANTH 102, communication and math competency.",
+  "Choose Columbia or Modesto on the application. You cannot apply to both. Columbia students join lectures by video from Sonora.",
+  "https://www.mjc.edu/hp/nursing.html"
+ ],
+ [
+  "CA",
+  "Pacific Union College",
+  "Napa",
+  "ADN",
+  "3.0 minimum. Preference above 3.30.",
+  "ATI TEAS \u00b7 60% cumulative. Up to three attempts, 60 days apart.",
+  "Introductory chemistry, anatomy, physiology and microbiology, within at least 16 quarter hours of college courses.",
+  "Napa\u2019s RN program is for LVNs, paramedics and military medics. New nursing students apply to the Angwin campus.",
+  "https://www.puc.edu/_media/pdf/academics/departments/nursing/LVN-to-RN-Nursing-Application.pdf"
+ ],
+ [
+  "CA",
+  "Carrington College (formerly San Joaquin Valley College)",
+  "Ontario",
+  "ADN",
+  "Confirm with admissions",
+  "ATI TEAS \u00b7 combined score of 58%.",
+  "The school lists no prerequisite courses. Attend an associate degree nursing information session.",
+  "San Joaquin Valley College\u2019s nursing programs are moving to Carrington College on the same campuses. Confirm start dates with Carrington.",
+  "https://carrington.edu/school-of-nursing/compare-nursing-programs/"
+ ],
+ [
+  "CA",
+  "Carrington College (formerly San Joaquin Valley College)",
+  "Rancho Mirage",
+  "ADN",
+  "Confirm with admissions",
+  "ATI TEAS \u00b7 combined score of 58%.",
+  "The school lists no prerequisite courses. Attend an associate degree nursing information session.",
+  "San Joaquin Valley College\u2019s nursing programs are moving to Carrington College on the same campuses. Confirm start dates with Carrington.",
+  "https://carrington.edu/school-of-nursing/compare-nursing-programs/"
+ ],
+ [
+  "CA",
+  "Unitek College",
+  "Fresno",
+  "ADN",
+  "Confirm with admissions",
+  "Unitek\u2019s catalog lists SLE-Q 19 to apply and TEAS 58.7% within 24 months. Confirm that Fresno uses the same rules.",
+  "General college admission requirements and government-issued photo ID.",
+  "Fresno appears in the state board\u2019s November 2026 meeting papers. Confirm that the campus is enrolling.",
+  "https://dms.unitek.com/wp-content/uploads/dms-pdfs/800/20261105-catalog-uc-california.pdf#page=143"
+ ],
+ [
+  "CA",
+  "Azusa Pacific University",
+  "Monrovia",
+  "BSN",
+  "3.0 cumulative, and 2.7 across nursing prerequisites. Lower cumulative GPAs may get provisional admission.",
+  "The transfer page does not mention an entrance exam. Confirm with admissions.",
+  "48 transferable units, including microbiology, anatomy, physiology and chemistry for health sciences, all with labs.",
+  "This is the upper-division BSN transfer program. Ask admissions for the full prerequisite list.",
+  "https://www.apu.edu/programs/bsn-transfer/"
+ ],
+ [
+  "CA",
+  "Azusa Pacific University",
+  "High Desert",
+  "BSN",
+  "3.0 cumulative, and 2.7 across nursing prerequisites. Lower cumulative GPAs may get provisional admission.",
+  "The transfer page does not mention an entrance exam. Confirm with admissions.",
+  "48 transferable units, including microbiology, anatomy, physiology and chemistry for health sciences, all with labs.",
+  "This is the upper-division BSN transfer program. Ask admissions for the full prerequisite list.",
+  "https://www.apu.edu/programs/bsn-transfer/"
+ ],
+ [
+  "CA",
+  "Azusa Pacific University",
+  "Inland Empire",
+  "BSN",
+  "3.0 cumulative, and 2.7 across nursing prerequisites. Lower cumulative GPAs may get provisional admission.",
+  "The transfer page does not mention an entrance exam. Confirm with admissions.",
+  "48 transferable units, including microbiology, anatomy, physiology and chemistry for health sciences, all with labs.",
+  "This is the upper-division BSN transfer program. Ask admissions for the full prerequisite list.",
+  "https://www.apu.edu/programs/bsn-transfer/"
+ ],
+ [
+  "CA",
+  "California State University, Channel Islands",
+  "Goleta",
+  "BSN",
+  "Confirm with admissions",
+  "Confirm with admissions",
+  "Not accepting applications at this campus.",
+  "The university says Goleta admissions are paused beginning fall 2024. The Camarillo campus is separate and still admits students.",
+  "https://ext.csuci.edu/programs/undergraduate/bs-nursing-track-1/"
+ ],
+ [
+  "CA",
+  "California State University, East Bay",
+  "Concord",
+  "BSN",
+  "3.0 in both science and prerequisites",
+  "TEAS 70% overall, 65% each in reading and English",
+  "Eight prerequisites, including anatomy, physiology, microbiology and chemistry.",
+  "Concord admits for spring only. Hayward admits for fall.",
+  "https://www.csueastbay.edu/nursing/bsn-programs/prospective-students/pre-licensure-program.html"
+ ],
+ [
+  "CA",
+  "California State University, San Bernardino",
+  "Palm Desert",
+  "BSN",
+  "3.5 overall and 3.0 prerequisites",
+  "Two TEAS attempts in the published window. Fall 2027 tests Jan 4, 2026\u2013Feb 3, 2027. Spring 2028 tests Jun 10, 2026\u2013Jul 15, 2027.",
+  "Four science and four other prerequisites. Attend a qualifying information session.",
+  "The school lists the same dates for Palm Desert and San Bernardino. GPA rules are not listed by campus.",
+  "https://www.csusb.edu/nursing/prospective-students/don-bsn-admissions"
+ ],
+ [
+  "CA",
+  "California State University, Stanislaus",
+  "Stockton",
+  "BSN",
+  "Confirm with admissions",
+  "ATI TEAS 7 required. No minimum is listed on the pages we read.",
+  "A bachelor\u2019s degree in another field from a regionally accredited school, plus lower-division prerequisites.",
+  "This listing is the accelerated second bachelor\u2019s program. An older school roadmap places it in Stockton, so confirm the class location.",
+  "https://cape.csustan.edu/asbsn-program-eligibility"
+ ],
+ [
+  "CA",
+  "Concordia University Irvine",
+  "Rancho Cucamonga",
+  "BSN",
+  "3.0 cumulative and prerequisite",
+  "Interview by invitation required",
+  "Prior bachelor\u2019s or 65 non-nursing college credits. Anatomy, physiology, chemistry and microbiology all require labs.",
+  "Rancho Cucamonga is hybrid, with online classes and in-person labs and exams. Only two of four sciences may be repeated, each once.",
+  "https://www.cui.edu/program/accelerated-bachelor-of-science-in-nursing-absn/"
+ ],
+ [
+  "CA",
+  "Gurnick Academy of Medical Arts",
+  "San Jose",
+  "BSN",
+  "Confirm the minimum for your route",
+  "TEAS VII 64% minimum. First passing score, up to three attempts per year.",
+  "Reading and composition, psychology, public speaking, sociology, critical thinking, nutrition, intermediate algebra, A&P and microbiology.",
+  "The page lists San Jose but does not tie the dates to a campus.",
+  "https://www.gurnick.edu/programs/bsn/"
+ ],
+ [
+  "CA",
+  "Mount Saint Mary's University - Los Angeles",
+  "Los Angeles (Doheny campus)",
+  "BSN",
+  "3.0 cumulative, not rounded",
+  "No entrance exam. In-person interview for qualified applicants.",
+  "A bachelor\u2019s degree in another field. Chemistry or physics, anatomy, physiology and microbiology.",
+  "This is the accelerated BSN. A course with a C\u2212 or lower may be repeated once. Failing two prerequisites ends eligibility.",
+  "https://www.msmu.edu/admission--aid/nursing-admission/absn-admission/"
+ ],
+ [
+  "CA",
+  "National University",
+  "Los Angeles",
+  "BSN",
+  "Confirm with admissions",
+  "ATI TEAS required. No passing score is listed on the program page.",
+  "Generic entry requires general education preparation, including anatomy, physiology and microbiology with labs.",
+  "The school lists this campus for the program and as a TEAS test site. Ask for the current cohort packet.",
+  "https://www.nu.edu/degrees/nursing/programs/bachelor-science-nursing-bsn-generic-entry-california/"
+ ],
+ [
+  "CA",
+  "National University",
+  "Fresno",
+  "BSN",
+  "Confirm with admissions",
+  "ATI TEAS required. No passing score is listed on the program page.",
+  "Generic entry requires general education preparation, including anatomy, physiology and microbiology with labs.",
+  "The school lists this campus for the program and as a TEAS test site. Ask for the current cohort packet.",
+  "https://www.nu.edu/degrees/nursing/programs/bachelor-science-nursing-bsn-generic-entry-california/"
+ ],
+ [
+  "CA",
+  "Samuel Merritt University",
+  "San Francisco Peninsula",
+  "BSN",
+  "3.0 recommended in the last 60 semester units and in science prerequisites",
+  "Recommended 75% in each HESI A2 subject or 65% in each TEAS subject.",
+  "At least 75 transferable semester units and all prerequisites, including six science courses.",
+  "This campus offers the accelerated BSN, for people with a degree in another field. It lists January, May, July and November starts.",
+  "https://www.samuelmerritt.edu/college-nursing/accelerated-bachelor-science-nursing"
+ ],
+ [
+  "CA",
+  "Samuel Merritt University",
+  "Sacramento",
+  "BSN",
+  "3.0 recommended in the last 60 semester units and in science prerequisites",
+  "Recommended 75% in each HESI A2 subject or 65% in each TEAS subject.",
+  "At least 75 transferable semester units and all prerequisites, including six science courses.",
+  "This campus offers the accelerated BSN, for people with a degree in another field. It lists January, May and August starts.",
+  "https://www.samuelmerritt.edu/college-nursing/accelerated-bachelor-science-nursing"
+ ],
+ [
+  "CA",
+  "Samuel Merritt University",
+  "Fresno",
+  "BSN",
+  "3.0 recommended in the last 60 semester units and in science prerequisites",
+  "Recommended 75% in each HESI A2 subject or 65% in each TEAS subject.",
+  "At least 75 transferable semester units and all prerequisites, including six science courses.",
+  "This campus offers the accelerated BSN, for people with a degree in another field. It lists July and November starts.",
+  "https://www.samuelmerritt.edu/college-nursing/accelerated-bachelor-science-nursing"
+ ],
+ [
+  "CA",
+  "San Diego State University",
+  "Brawley",
+  "BSN",
+  "3.2 cumulative for fall 2026",
+  "TEAS 80% for fall 2026. Not rounded up.",
+  "Physiology, anatomy, microbiology and chemistry with labs, oral and written communication, critical thinking and statistics.",
+  "These are the fall 2026 transfer rules. Confirm fall 2027 rules and dates with the Imperial Valley campus.",
+  "https://imperialvalley.sdsu.edu/academics/professional_studies/nursing/bs-in-nursing-transfer"
+ ],
+ [
+  "CA",
+  "Stanbridge University",
+  "Los Angeles",
+  "BSN",
+  "Confirm with admissions",
+  "Next Generation ACCUPLACER \u00b7 reading 250, and 237 each in sentence skills, arithmetic and elementary algebra. An outside TEAS VI of 70% within three years or an ATI critical thinking exam at 68% is also listed.",
+  "Apply online before taking entrance tests. Interview required.",
+  "Three ACCUPLACER attempts at least 48 hours apart, then a 30-day wait. The policy page does not name campuses, so confirm yours.",
+  "https://catalog.stanbridge.edu/programs/bachelor-of-science-in-nursing-bsn/bsn-admission-policies/"
+ ],
+ [
+  "CA",
+  "Stanbridge University",
+  "Riverside",
+  "BSN",
+  "Confirm with admissions",
+  "Next Generation ACCUPLACER \u00b7 reading 250, and 237 each in sentence skills, arithmetic and elementary algebra. An outside TEAS VI of 70% within three years or an ATI critical thinking exam at 68% is also listed.",
+  "Apply online before taking entrance tests. Interview required.",
+  "Three ACCUPLACER attempts at least 48 hours apart, then a 30-day wait. The policy page does not name campuses, so confirm yours.",
+  "https://catalog.stanbridge.edu/programs/bachelor-of-science-in-nursing-bsn/bsn-admission-policies/"
+ ],
+ [
+  "CA",
+  "Unitek College",
+  "Concord",
+  "BSN",
+  "Confirm with admissions",
+  "Not listed on the BSN page. Confirm the entrance exam with this campus.",
+  "High school diploma, GED or equivalent. At least 17 years old when admitted.",
+  "The school lists this campus for the BSN but does not publish campus-specific admission rules on the page.",
+  "https://www.unitekcollege.edu/programs/bachelors-degree-nursing/concord/"
+ ],
+ [
+  "CA",
+  "Unitek College",
+  "Bakersfield",
+  "BSN",
+  "Confirm with admissions",
+  "Not listed on the BSN page. Confirm the entrance exam with this campus.",
+  "High school diploma, GED or equivalent. At least 17 years old when admitted.",
+  "The school lists this campus for the BSN but does not publish campus-specific admission rules on the page.",
+  "https://www.unitekcollege.edu/programs/bachelors-degree-nursing/bakersfield/"
+ ],
+ [
+  "CA",
+  "Unitek College",
+  "Sacramento",
+  "BSN",
+  "Confirm with admissions",
+  "Not listed on the BSN page. Confirm the entrance exam with this campus.",
+  "High school diploma, GED or equivalent. At least 17 years old when admitted.",
+  "The school lists this campus for the BSN but does not publish campus-specific admission rules on the page.",
+  "https://www.unitekcollege.edu/programs/bachelors-degree-nursing/"
+ ],
+ [
+  "CA",
+  "Unitek College",
+  "San Jose",
+  "BSN",
+  "Confirm with admissions",
+  "Not listed on the BSN page. Confirm the entrance exam with this campus.",
+  "High school diploma, GED or equivalent. At least 17 years old when admitted.",
+  "The school lists this campus for the BSN but does not publish campus-specific admission rules on the page.",
+  "https://www.unitekcollege.edu/programs/bachelors-degree-nursing/san-jose/"
+ ],
+ [
+  "CA",
+  "Unitek College",
+  "Fresno",
+  "BSN",
+  "Confirm with admissions",
+  "Confirm with admissions",
+  "High school diploma, GED or equivalent. At least 17 years old when admitted.",
+  "Fresno appears in the state board\u2019s November 2026 meeting papers, but we did not find it on the school\u2019s BSN page. Confirm that it is enrolling.",
+  "https://www.unitekcollege.edu/programs/bachelors-degree-nursing/"
+ ],
+ [
+  "CA",
+  "University of San Francisco",
+  "Sacramento",
+  "BSN",
+  "3.3 cumulative college GPA",
+  "TEAS not required or reviewed.",
+  "At least 30 semester or 45 quarter units. Anatomy, physiology and microbiology with in-person labs, and general psychology.",
+  "Transfer students only. Not open to F or J visa holders.",
+  "https://www.usfca.edu/sacramento/programs/nursing"
+ ],
+ [
+  "CA",
+  "West Coast University",
+  "Los Angeles",
+  "BSN",
+  "Confirm with admissions",
+  "HESI 76, TEAS 52, SAT 835 or ACT 16 within three years of enrollment.",
+  "High school completion or equivalent and admissions interview.",
+  "Two exam attempts at least one week apart. After that, wait one month and show remediation.",
+  "https://westcoastuniversity.edu/programs/bachelor-science-nursing/los-angeles"
+ ],
+ [
+  "CA",
+  "West Coast University",
+  "Anaheim (Orange County)",
+  "BSN",
+  "Confirm with admissions",
+  "HESI 76, TEAS 52, SAT 835 or ACT 16 within three years of enrollment.",
+  "High school completion or equivalent and admissions interview.",
+  "Two exam attempts at least one week apart. After that, wait one month and show remediation.",
+  "https://westcoastuniversity.edu/programs/bachelor-science-nursing/orange-county"
+ ],
+ [
+  "CA",
+  "West Coast University",
+  "Ontario (Inland Empire)",
+  "BSN",
+  "Confirm with admissions",
+  "HESI 76, TEAS 52, SAT 835 or ACT 16 within three years of enrollment.",
+  "High school completion or equivalent and admissions interview.",
+  "Two exam attempts at least one week apart. After that, wait one month and show remediation.",
+  "https://westcoastuniversity.edu/programs/bachelor-science-nursing/ontario"
+ ],
+ [
+  "CA",
+  "Samuel Merritt University",
+  "Sacramento",
+  "MSN",
+  "3.0 recommended in last 60 semester units and four sciences",
+  "From spring 2027, recommended 75% in each HESI A2 section or 65% per TEAS section",
+  "Case management track. Bachelor\u2019s degree and all prerequisites, including four sciences.",
+  "Confirm requirements for your campus and intake before applying.",
+  "https://www.samuelmerritt.edu/entry-level-master-science-nursing-case-management"
+ ],
+ [
+  "CA",
+  "University of San Francisco",
+  "Orange County",
+  "MSN",
+  "Above 2.75. 3.0 or higher preferred.",
+  "TEAS and GRE not required.",
+  "A non-nursing bachelor\u2019s degree. Anatomy, physiology and microbiology with labs, psychology, statistics and communication.",
+  "The university has paused applications to Orange County until further notice. San Francisco is still open.",
+  "https://www.usfca.edu/nursing/programs/graduate/masters-nursing/admission/clinical-nurse-leader-meo-msn"
+ ]
 ];
 const info={
  "4": {
@@ -9058,7 +9648,7 @@ const info={
    "prereq": 2.5
   },
   "ca": "b79",
-  "alternate": "https://www.sjvc.edu/alignment/",
+  "alternate": "https://carrington.edu/school-of-nursing/compare-nursing-programs/",
   "recheck": true
  },
  "238": {
@@ -9852,7 +10442,8 @@ const info={
   "source": "https://catalog.stanbridge.edu/programs/bachelor-of-science-in-nursing-bsn/bsn-admission-policies/",
   "extra": "https://www.stanbridge.edu/program/bsn",
   "ranking": "Interview rubric considers testing, prior degree, prerequisites and academic record.",
-  "ca": "b137"
+  "ca": "b137",
+  "grade": "B or better in transferred prerequisite sciences."
  },
  "286": {
   "source": "https://www.unitekcollege.edu/programs/bachelors-degree-nursing/",
@@ -11244,9 +11835,17 @@ const info={
   }
  },
  "436": {
-  "ranking": "Nursing GPA, TEAS and number of courses completed affect selection.",
-  "source": "https://www.puc.edu/_media/pdf/academics/departments/nursing/lvn-to-rn-napa-or-tafb-campus/LVN-to-RN-FAQ.pdf#page=1",
-  "ca": "t67"
+  "ranking": "Nursing GPA, TEAS and number of courses completed affect selection. TEAS of 80% or higher is preferred.",
+  "source": "https://www.puc.edu/_media/pdf/academics/departments/nursing/LVN-to-RN-Nursing-Application.pdf",
+  "ca": "t67",
+  "extra": "https://www.puc.edu/_media/pdf/academics/departments/nursing/lvn-to-rn-napa-or-tafb-campus/LVN-to-RN-FAQ.pdf",
+  "grade": "C or better in each course.",
+  "age": "College courses do not expire. One year of full-time direct patient care within five years is required.",
+  "deadline": "May 15 for fall.",
+  "rules": {
+   "overall": 3,
+   "teas": 60
+  }
  },
  "437": {
   "deadline": "One application window starting 2027. Exact dates pending.",
@@ -11765,67 +12364,672 @@ const info={
   "ca": "v129",
   "ranking": "Qualified applicants are offered seats in the order they finish all requirements. Up to 10% of a cohort may be admitted as alternates."
  },
- "503": {"source": "https://www.mtsac.edu/sce/stv/health/vn/", "ca": "n1", "limited": true, "listing": "school", "extra": "https://www.bvnpt.ca.gov/about_us/meetings/materials/202421516_8ai.pdf"},
+ "503": {
+  "source": "https://www.mtsac.edu/sce/stv/health/vn/",
+  "ca": "n1",
+  "extra": "https://www.mtsac.edu/sce/stv/health/vn/screeningcriteria.html",
+  "deadline": "Application opens April 2027 for the August 2027 start. No closing date is listed yet.",
+  "ranking": "45 points: TEAS 10, health certifications 10, work experience 5, interview 15 and personal statement 5.",
+  "rules": {
+   "teas": 60
+  }
+ },
  "504": {"source": "https://www.wlac.edu/academics/pathways/hs/lvn", "ca": "n2", "limited": true, "listing": "school", "extra": "https://bvnpt.ca.gov/about_us/meetings/materials/20251118_6ai.pdf"},
- "505": {"source": "https://www.mendocino.edu/LVN", "ca": "n3", "limited": true, "listing": "school", "extra": "https://bvnpt.ca.gov/about_us/meetings/materials/20251118_6ai.pdf"},
- "506": {"source": "https://www.mjc.edu/hp/vocationalnursing.html", "ca": "n4", "limited": true, "listing": "school", "extra": "https://bvnpt.ca.gov/about_us/meetings/materials/20250516_6ai.pdf"},
- "507": {"source": "https://www.craftonhills.edu/academic-and-career-programs/divs-and-depts/career-ed-and-human-dev/allied-health-services/nursing-services/vocational-nursing-certificate.php", "ca": "n5", "limited": true, "listing": "school"},
+ "505": {
+  "source": "https://www.mendocino.edu/LVN",
+  "ca": "n3",
+  "extra": "https://bvnpt.ca.gov/about_us/meetings/materials/20251118_6ai.pdf",
+  "deadline": "The fall 2026 period closed March 13, 2026. The next is expected in fall 2027 or spring 2028.",
+  "ranking": "Random lottery for 24 seats. Extra entries for TEAS Advanced or higher, anatomy and physiology with a C within five years, an active CNA, Lake or Mendocino County residence, veterans and past alternates.",
+  "rules": {
+   "teas": 54
+  }
+ },
+ "506": {
+  "source": "https://www.mjc.edu/hp/vocationalnursing.html",
+  "ca": "n4",
+  "extra": "https://bvnpt.ca.gov/about_us/meetings/materials/20250516_6ai.pdf",
+  "grade": "C or better in all four prerequisites.",
+  "deadline": "Application opens spring 2027 for the August 2027 start. Exact dates are not listed yet.",
+  "ranking": "A screening score of at least 15 is needed. 45 applicants are interviewed for 30 seats."
+ },
+ "507": {
+  "source": "https://www.craftonhills.edu/academic-and-career-programs/divs-and-depts/career-ed-and-human-dev/allied-health-services/nursing-services/vocational-nursing-certificate.php",
+  "ca": "n5",
+  "grade": "Pass in ACNA and C or better in Pharmacology for Nurses.",
+  "deadline": "January 15 to February 15 for the May 2027 start. The page does not print the year for the application dates.",
+  "ranking": "Random selection from eligible applicants."
+ },
  "508": {"source": "https://www.bvnpt.ca.gov/about_us/meetings/materials/20261002_9_a_i.pdf", "ca": "n6", "limited": true, "listing": "board"},
  "509": {"source": "https://sites.google.com/cnusd.k12.ca.us/cnashealthcare/home", "ca": "n7", "limited": true, "listing": "school", "extra": "https://www.bvnpt.ca.gov/about_us/meetings/materials/20261002_9_a_i.pdf"},
- "510": {"source": "https://www.cerrocoso.edu/academics/programs/coa/vocational-nursing-certificate.html", "ca": "n8", "limited": true, "listing": "school", "extra": "https://www.bvnpt.ca.gov/about_us/meetings/materials/20261002_9_a_i.pdf"},
- "511": {"source": "https://www.pacific-college.edu/admission-requirements-vn", "ca": "n9", "limited": true, "listing": "school", "extra": "https://bvnpt.ca.gov/about_us/meetings/materials/20251118_6ai.pdf"},
- "512": {"source": "https://www.unitekcollege.edu/programs/vocational-nursing/ontario", "ca": "n10", "limited": true, "listing": "school", "extra": "https://www.bvnpt.ca.gov/about_us/meetings/materials/20260206_7aii.pdf"},
- "513": {"source": "https://irp.cdn-website.com/a8008f2a/files/uploaded/FINAL_PCC_Catalog_2026_Revised_10_15_26.pdf", "ca": "n11", "limited": true, "listing": "school", "extra": "https://www.bvnpt.ca.gov/about_us/meetings/materials/20261002_9_a_i.pdf"},
- "514": {"source": "https://www.bvnpt.ca.gov/about_us/meetings/materials/20261002_9_a_i.pdf", "ca": "n12", "limited": true, "listing": "board"},
- "515": {"source": "https://www.bvnpt.ca.gov/about_us/meetings/materials/20260206_7aii.pdf", "ca": "n13", "limited": true, "listing": "board"},
- "516": {"source": "https://bvnpt.ca.gov/about_us/meetings/materials/20250516_6ai.pdf", "ca": "n14", "limited": true, "listing": "board"},
- "517": {"source": "https://www.bvnpt.ca.gov/about_us/meetings/materials/20261002_9_a_i.pdf", "ca": "n15", "limited": true, "listing": "board"},
+ "510": {
+  "source": "https://www.cerrocoso.edu/academics/programs/coa/vocational-nursing-certificate.html",
+  "ca": "n8",
+  "limited": true,
+  "extra": "https://www.cerrocoso.edu/academics/departments/allied-health/index.html",
+  "datesURL": "https://www.cerrocoso.edu/academics/departments/allied-health/lvn-program-application-deadline.html",
+  "deadline": "The 2026\u201327 deadline has passed. The next application will be posted when the 2027\u201328 program opens.",
+  "grade": "C or better in each prerequisite.",
+  "progress": "Prerequisites must be finished before the program starts."
+ },
+ "511": {
+  "source": "https://www.pacific-college.edu/admission-requirements-vn",
+  "ca": "n9",
+  "limited": true,
+  "extra": "https://bvnpt.ca.gov/about_us/meetings/materials/20251118_6ai.pdf"
+ },
+ "512": {
+  "source": "https://www.unitekcollege.edu/programs/vocational-nursing/ontario",
+  "ca": "n10",
+  "limited": true,
+  "extra": "https://www.unitekcollege.edu/programs/vocational-nursing/"
+ },
+ "513": {
+  "source": "https://irp.cdn-website.com/a8008f2a/files/uploaded/FINAL_PCC_Catalog_2026_Revised_10_15_26.pdf",
+  "ca": "n11",
+  "limited": true,
+  "extra": "https://www.bvnpt.ca.gov/about_us/meetings/materials/20261002_9_a_i.pdf",
+  "ranking": "12-point system. Scores of 8 or higher are accepted while seats last. Scores of 6 to 7.9 enter a lottery for remaining seats."
+ },
+ "514": {
+  "source": "https://rci.edu/vocational-nursing/",
+  "ca": "n12",
+  "limited": true,
+  "extra": "https://rci.edu/wp-content/uploads/2025/05/RCI_Catalog_1-1-2025-to-12-31-2026_Revised_5.22.25.pdf",
+  "deadline": "The last start listed was July 6, 2026. Ask for the next one.",
+  "rules": {
+   "overall": 3,
+   "teas": 52
+  }
+ },
+ "515": {
+  "source": "https://assets.zyrosite.com/A1ag9wx7qRfXXX8J/catalog-06.01.2026-copy-E9qw0yYnk7dscnRD.pdf",
+  "ca": "n13",
+  "limited": true,
+  "extra": "https://straphaelnursingschool.com/",
+  "ranking": "Two test scores are averaged for ranking when seats are limited."
+ },
+ "516": {
+  "source": "https://genesismec.com/wp-content/uploads/2026/01/GMEC-GMEC-Catalog-200501.pdf",
+  "ca": "n14",
+  "limited": true,
+  "extra": "https://genesismec-v4.s3.amazonaws.com/public/gmc-vn-faqs-678475b5e75dd.pdf"
+ },
+ "517": {
+  "source": "https://all-hci.com/admission-requirements",
+  "ca": "n15",
+  "limited": true
+ },
  "518": {"source": "https://www.bvnpt.ca.gov/about_us/meetings/materials/20261002_9_a_i.pdf", "ca": "n16", "limited": true, "listing": "board"},
- "519": {"source": "https://bvnpt.ca.gov/about_us/meetings/materials/20250516_6ai.pdf", "ca": "n17", "limited": true, "listing": "board"},
- "520": {"source": "https://stanbridge.edu/locations/san-diego-california-campus", "ca": "n18", "limited": true, "listing": "school", "extra": "https://bvnpt.ca.gov/about_us/meetings/materials/20250516_6ai.pdf"},
- "521": {"source": "https://mysoutheastcollege.com/vocational-nursing/", "ca": "n19", "limited": true, "listing": "school", "extra": "https://bvnpt.ca.gov/about_us/meetings/materials/20251118_6ai.pdf"},
- "522": {"source": "https://www.bvnpt.ca.gov/about_us/meetings/materials/20250815_7ai.pdf", "ca": "n20", "limited": true, "listing": "board"},
- "523": {"source": "https://projectheartbeat.com/courses/vocational-nursing/", "ca": "n21", "limited": true, "listing": "school", "extra": "https://www.bvnpt.ca.gov/about_us/meetings/materials/20250815_7ai.pdf"},
- "524": {"source": "https://www.bvnpt.ca.gov/about_us/meetings/materials/20250207_7ai.pdf", "ca": "n22", "limited": true, "listing": "board"},
- "525": {"source": "https://nw.edu/locations/south-gate-campus/", "ca": "n23", "limited": true, "listing": "school"},
- "526": {"source": "https://americancareercollege.edu/programs/associates-degree-nursing", "ca": "n24", "limited": true, "listing": "school", "extra": "https://www.rn.ca.gov/education/rnprograms.shtml"},
- "527": {"source": "https://www.rn.ca.gov/education/rnprograms.shtml", "ca": "n25", "limited": true, "listing": "board"},
- "528": {"source": "https://marshafuerst.com/admission-criteria-for-the-adn-program/", "ca": "n26", "limited": true, "listing": "school", "extra": "https://www.rn.ca.gov/education/rnprograms.shtml"},
- "529": {"source": "https://marshafuerst.com/admission-criteria-for-the-adn-program/", "ca": "n27", "limited": true, "listing": "school", "extra": "https://www.rn.ca.gov/education/rnprograms.shtml"},
- "530": {"source": "https://marshafuerst.com/admission-criteria-for-the-adn-program/", "ca": "n28", "limited": true, "listing": "school", "extra": "https://www.rn.ca.gov/education/rnprograms.shtml"},
- "531": {"source": "https://marshafuerst.com/admission-criteria-for-the-adn-program/", "ca": "n29", "limited": true, "listing": "school", "extra": "https://www.rn.ca.gov/education/rnprograms.shtml"},
- "532": {"source": "https://www.mjc.edu/hp/nursing.html", "ca": "n30", "limited": true, "listing": "school", "extra": "https://www.rn.ca.gov/education/rnprograms.shtml"},
- "533": {"source": "https://www.rn.ca.gov/education/rnprograms.shtml", "ca": "n31", "limited": true, "listing": "board"},
- "534": {"source": "https://www.sjvc.edu/alignment/", "ca": "n32", "limited": true, "listing": "school", "extra": "https://www.rn.ca.gov/education/rnprograms.shtml"},
- "535": {"source": "https://www.sjvc.edu/alignment/", "ca": "n33", "limited": true, "listing": "school", "extra": "https://www.rn.ca.gov/education/rnprograms.shtml"},
- "536": {"source": "https://www.rn.ca.gov/pdfs/meetings/elc/elc_materials_nov26.pdf", "ca": "n34", "limited": true, "listing": "board"},
- "537": {"source": "https://www.apu.edu/nursing/", "ca": "n35", "limited": true, "listing": "school", "extra": "https://www.rn.ca.gov/education/rnprograms.shtml"},
- "538": {"source": "https://www.apu.edu/nursing/", "ca": "n36", "limited": true, "listing": "school", "extra": "https://www.rn.ca.gov/education/rnprograms.shtml"},
- "539": {"source": "https://www.apu.edu/nursing/", "ca": "n37", "limited": true, "listing": "school", "extra": "https://www.rn.ca.gov/education/rnprograms.shtml"},
- "540": {"source": "https://www.csuci.edu/arts-sciences/nursing/programs/track1.html", "ca": "n38", "limited": true, "listing": "school", "extra": "https://www.rn.ca.gov/education/rnprograms.shtml"},
- "541": {"source": "http://www.csueastbay.edu/csci/departments/nursing/index.html", "ca": "n39", "limited": true, "listing": "school", "extra": "https://www.rn.ca.gov/education/rnprograms.shtml"},
- "542": {"source": "https://www.csusb.edu/nursing/prospective-students/don-bsn-admissions", "ca": "n40", "limited": true, "listing": "school", "extra": "https://www.rn.ca.gov/education/rnprograms.shtml"},
- "543": {"source": "https://www.csustan.edu/nursing", "ca": "n41", "limited": true, "listing": "school", "extra": "https://www.rn.ca.gov/education/rnprograms.shtml"},
- "544": {"source": "https://www.cui.edu/program/accelerated-bachelor-of-science-in-nursing-absn/", "ca": "n42", "limited": true, "listing": "school", "extra": "https://www.rn.ca.gov/education/rnprograms.shtml"},
- "545": {"source": "https://www.gurnick.edu/programs/bsn/", "ca": "n43", "limited": true, "listing": "school", "extra": "https://www.rn.ca.gov/education/rnprograms.shtml"},
- "546": {"source": "https://www.msmu.edu/undergraduate-bachelor-programs/nursing/", "ca": "n44", "limited": true, "listing": "school", "extra": "https://www.rn.ca.gov/education/rnprograms.shtml"},
- "547": {"source": "https://www.nu.edu/degrees/nursing/programs/bachelor-science-nursing-bsn-generic-entry-california/", "ca": "n45", "limited": true, "listing": "school", "extra": "https://www.rn.ca.gov/education/rnprograms.shtml"},
- "548": {"source": "https://www.nu.edu/degrees/nursing/programs/bachelor-science-nursing-bsn-generic-entry-california/", "ca": "n46", "limited": true, "listing": "school", "extra": "https://www.rn.ca.gov/education/rnprograms.shtml"},
- "549": {"source": "https://www.samuelmerritt.edu/programs/college-nursing", "ca": "n47", "limited": true, "listing": "school", "extra": "https://www.rn.ca.gov/education/rnprograms.shtml"},
- "550": {"source": "https://www.samuelmerritt.edu/programs/college-nursing", "ca": "n48", "limited": true, "listing": "school", "extra": "https://www.rn.ca.gov/education/rnprograms.shtml"},
- "551": {"source": "https://www.samuelmerritt.edu/programs/college-nursing", "ca": "n49", "limited": true, "listing": "school", "extra": "https://www.rn.ca.gov/pdfs/meetings/elc/elc_materials_nov26.pdf"},
- "552": {"source": "http://nursing.sdsu.edu/", "ca": "n50", "limited": true, "listing": "school", "extra": "https://www.rn.ca.gov/education/rnprograms.shtml"},
- "553": {"source": "https://www.stanbridge.edu/program/bsn", "ca": "n51", "limited": true, "listing": "school", "extra": "https://www.rn.ca.gov/education/rnprograms.shtml"},
- "554": {"source": "https://www.stanbridge.edu/program/bsn", "ca": "n52", "limited": true, "listing": "school", "extra": "https://www.rn.ca.gov/education/rnprograms.shtml"},
- "555": {"source": "https://www.unitekcollege.edu/programs/bachelors-degree-nursing/", "ca": "n53", "limited": true, "listing": "school", "extra": "https://www.rn.ca.gov/education/rnprograms.shtml"},
- "556": {"source": "https://www.unitekcollege.edu/programs/bachelors-degree-nursing/", "ca": "n54", "limited": true, "listing": "school", "extra": "https://www.rn.ca.gov/education/rnprograms.shtml"},
- "557": {"source": "https://www.unitekcollege.edu/programs/bachelors-degree-nursing/", "ca": "n55", "limited": true, "listing": "school", "extra": "https://www.rn.ca.gov/education/rnprograms.shtml"},
- "558": {"source": "https://www.unitekcollege.edu/campus-locations/california/san-jose/", "ca": "n56", "limited": true, "listing": "school", "extra": "https://www.rn.ca.gov/pdfs/meetings/elc/elc_materials_nov26.pdf"},
- "559": {"source": "https://www.rn.ca.gov/pdfs/meetings/elc/elc_materials_nov26.pdf", "ca": "n57", "limited": true, "listing": "board"},
- "560": {"source": "https://www.usfca.edu/nursing", "ca": "n58", "limited": true, "listing": "school", "extra": "https://www.rn.ca.gov/education/rnprograms.shtml"},
- "561": {"source": "https://westcoastuniversity.edu/programs/bachelor-science-nursing", "ca": "n59", "limited": true, "listing": "school", "extra": "https://www.rn.ca.gov/education/rnprograms.shtml"},
- "562": {"source": "https://westcoastuniversity.edu/programs/bachelor-science-nursing", "ca": "n60", "limited": true, "listing": "school", "extra": "https://www.rn.ca.gov/education/rnprograms.shtml"},
- "563": {"source": "https://westcoastuniversity.edu/programs/bachelor-science-nursing", "ca": "n61", "limited": true, "listing": "school", "extra": "https://www.rn.ca.gov/education/rnprograms.shtml"},
- "564": {"source": "https://www.samuelmerritt.edu/programs/college-nursing", "ca": "n62", "limited": true, "listing": "school", "extra": "https://www.rn.ca.gov/education/rnprograms.shtml"},
- "565": {"source": "https://www.usfca.edu/nursing", "ca": "n63", "limited": true, "listing": "school", "extra": "https://www.rn.ca.gov/education/rnprograms.shtml"}
+ "519": {
+  "source": "http://www.asn.edu/wp-content/uploads/ASN_-Catalog_25-26-110325.pdf",
+  "ca": "n17",
+  "limited": true,
+  "rules": {
+   "teas": 58.7
+  }
+ },
+ "520": {
+  "source": "https://catalog.stanbridge.edu/programs/aosvn-program/aosvn-admission-policies/",
+  "ca": "n18",
+  "limited": true,
+  "extra": "https://stanbridge.edu/locations/san-diego-california-campus",
+  "ranking": "Qualified applicants are offered seats in the order they finish all requirements."
+ },
+ "521": {
+  "source": "https://mysoutheastcollege.com/vocational-nursing/",
+  "ca": "n19",
+  "limited": true,
+  "extra": "https://bvnpt.ca.gov/about_us/meetings/materials/20251118_6ai.pdf"
+ },
+ "522": {
+  "source": "https://comfortparadiseti.org/lvn-program/",
+  "ca": "n20",
+  "limited": true,
+  "extra": "https://www.bppe.ca.gov/enforcement/actions/26270001_citation.pdf"
+ },
+ "523": {
+  "source": "https://projectheartbeat.com/courses/vocational-nursing/",
+  "ca": "n21",
+  "extra": "https://www.bvnpt.ca.gov/about_us/meetings/materials/20250815_7ai.pdf",
+  "deadline": "The September 14, 2026 class closed on August 2, 2026. No later start is listed yet.",
+  "rules": {
+   "teas": 60
+  }
+ },
+ "524": {
+  "source": "https://venturatraininginstitute.com/admissions/",
+  "ca": "n22",
+  "limited": true,
+  "extra": "https://venturatraininginstitute.com/vn-program/",
+  "deadline": "Registration for the October 5, 2026 class closed May 6, 2026. No later start is listed yet.",
+  "ranking": "The 30 highest-scoring applicants are admitted. TEAS earns up to 6 points."
+ },
+ "525": {
+  "source": "https://nw.edu/locations/south-gate-campus/",
+  "ca": "n23",
+  "limited": true,
+  "extra": "https://www.nw.edu/pdfs/nwc_addendum_entrance_exam_requirements.pdf"
+ },
+ "526": {
+  "source": "https://americancareercollege.edu/programs/associates-degree-nursing",
+  "ca": "n24",
+  "limited": true,
+  "extra": "https://americancareercollege.edu/catalog/current/licensurecertification-requirements/admissions-information/additional-admission-requirements-for-programs/additional-admissions-requirements-for-associate-degree-programs",
+  "deadline": "The page listed a December 14, 2026 start. Ask for the next one."
+ },
+ "527": {
+  "source": "https://www.redwoods.edu/academics/ho/rn/index.php",
+  "ca": "n25",
+  "limited": true,
+  "extra": "https://www.redwoods.edu/academics/ho/rn/documents/RN%20Application%20Instructions%20%202026_College%20of%20the%20Redwoods%20%20-%20.pdf",
+  "grade": "C or better in each prerequisite.",
+  "progress": "No prerequisites in progress.",
+  "deadline": "Fall admission \u00b7 Feb 1\u201315 annually.",
+  "rules": {
+   "overall": 2.5,
+   "science": 2.5,
+   "teas": 62
+  }
+ },
+ "528": {
+  "source": "https://marshafuerst.com/admission-criteria-for-the-adn-program/",
+  "ca": "n26",
+  "limited": true,
+  "extra": "https://www.rn.ca.gov/education/rnprograms.shtml",
+  "ranking": "Applicants are ranked by a composite score. Meeting the minimums does not guarantee a seat.",
+  "rules": {
+   "prereq": 2.7
+  }
+ },
+ "529": {
+  "source": "https://marshafuerst.com/admission-criteria-for-the-adn-program/",
+  "ca": "n27",
+  "limited": true,
+  "extra": "https://www.rn.ca.gov/education/rnprograms.shtml",
+  "ranking": "Applicants are ranked by a composite score. Meeting the minimums does not guarantee a seat.",
+  "rules": {
+   "prereq": 2.7
+  }
+ },
+ "530": {
+  "source": "https://marshafuerst.com/admission-criteria-for-the-adn-program/",
+  "ca": "n28",
+  "limited": true,
+  "extra": "https://www.rn.ca.gov/education/rnprograms.shtml",
+  "ranking": "Applicants are ranked by a composite score. Meeting the minimums does not guarantee a seat.",
+  "rules": {
+   "prereq": 2.7
+  }
+ },
+ "531": {
+  "source": "https://marshafuerst.com/admission-criteria-for-the-adn-program/",
+  "ca": "n29",
+  "limited": true,
+  "extra": "https://www.rn.ca.gov/education/rnprograms.shtml",
+  "ranking": "Applicants are ranked by a composite score. Meeting the minimums does not guarantee a seat.",
+  "rules": {
+   "prereq": 2.7
+  }
+ },
+ "532": {
+  "source": "https://www.mjc.edu/hp/nursing.html",
+  "ca": "n30",
+  "extra": "https://catalog.mjc.edu/programs/MNURS_AS_612500",
+  "grade": "C or higher in each prerequisite.",
+  "deadline": "Second through fourth Thursday in February.",
+  "progress": "Prerequisite grades must be posted by the deadline.",
+  "rules": {
+   "science": 2.5,
+   "teas": 64
+  },
+  "courses": {
+   "anatomy": {
+    "grade": "C"
+   },
+   "physiology": {
+    "grade": "C"
+   },
+   "microbiology": {
+    "grade": "C"
+   }
+  }
+ },
+ "533": {
+  "source": "https://www.puc.edu/_media/pdf/academics/departments/nursing/LVN-to-RN-Nursing-Application.pdf",
+  "ca": "n31",
+  "limited": true,
+  "extra": "https://www.puc.edu/academics/departments/nursing-health-sciences/rn-education",
+  "grade": "C or better in each course.",
+  "age": "College courses do not expire. One year of full-time direct patient care within five years is required.",
+  "deadline": "May 15 for fall.",
+  "rules": {
+   "overall": 3,
+   "teas": 60
+  }
+ },
+ "534": {
+  "source": "https://carrington.edu/school-of-nursing/compare-nursing-programs/",
+  "ca": "n32",
+  "limited": true,
+  "extra": "https://carrington.edu/program/registered-nursing/",
+  "alternate": "https://www.sjvc.edu/alignment/",
+  "rules": {
+   "teas": 58
+  }
+ },
+ "535": {
+  "source": "https://carrington.edu/school-of-nursing/compare-nursing-programs/",
+  "ca": "n33",
+  "limited": true,
+  "extra": "https://carrington.edu/program/registered-nursing/",
+  "alternate": "https://www.sjvc.edu/alignment/",
+  "rules": {
+   "teas": 58
+  }
+ },
+ "536": {
+  "source": "https://dms.unitek.com/wp-content/uploads/dms-pdfs/800/20261105-catalog-uc-california.pdf#page=143",
+  "ca": "n34",
+  "limited": true,
+  "extra": "https://www.rn.ca.gov/pdfs/meetings/elc/elc_materials_nov26.pdf",
+  "rules": {
+   "teas": 58.7
+  }
+ },
+ "537": {
+  "source": "https://www.apu.edu/programs/bsn-transfer/",
+  "ca": "n35",
+  "limited": true,
+  "extra": "https://www.rn.ca.gov/education/rnprograms.shtml",
+  "grade": "C or better in each prerequisite.",
+  "deadline": "October 1 for spring, February 1 for summer and June 1 for fall. The page gives one list for all locations.",
+  "rules": {
+   "overall": 3,
+   "prereq": 2.7
+  },
+  "courses": {
+   "anatomy": {
+    "grade": "C"
+   },
+   "physiology": {
+    "grade": "C"
+   },
+   "microbiology": {
+    "grade": "C"
+   },
+   "chemistry": {
+    "grade": "C"
+   }
+  }
+ },
+ "538": {
+  "source": "https://www.apu.edu/programs/bsn-transfer/",
+  "ca": "n36",
+  "limited": true,
+  "extra": "https://www.rn.ca.gov/education/rnprograms.shtml",
+  "grade": "C or better in each prerequisite.",
+  "deadline": "October 1 for spring, February 1 for summer and June 1 for fall. The page gives one list for all locations.",
+  "rules": {
+   "overall": 3,
+   "prereq": 2.7
+  },
+  "courses": {
+   "anatomy": {
+    "grade": "C"
+   },
+   "physiology": {
+    "grade": "C"
+   },
+   "microbiology": {
+    "grade": "C"
+   },
+   "chemistry": {
+    "grade": "C"
+   }
+  }
+ },
+ "539": {
+  "source": "https://www.apu.edu/programs/bsn-transfer/",
+  "ca": "n37",
+  "limited": true,
+  "extra": "https://www.rn.ca.gov/education/rnprograms.shtml",
+  "grade": "C or better in each prerequisite.",
+  "deadline": "October 1 for spring, February 1 for summer and June 1 for fall. The page gives one list for all locations.",
+  "rules": {
+   "overall": 3,
+   "prereq": 2.7
+  },
+  "courses": {
+   "anatomy": {
+    "grade": "C"
+   },
+   "physiology": {
+    "grade": "C"
+   },
+   "microbiology": {
+    "grade": "C"
+   },
+   "chemistry": {
+    "grade": "C"
+   }
+  }
+ },
+ "540": {
+  "source": "https://ext.csuci.edu/programs/undergraduate/bs-nursing-track-1/",
+  "ca": "n38",
+  "limited": true,
+  "extra": "https://www.rn.ca.gov/education/rnprograms.shtml",
+  "paused": true
+ },
+ "541": {
+  "source": "https://www.csueastbay.edu/nursing/bsn-programs/prospective-students/pre-licensure-program.html",
+  "ca": "n39",
+  "extra": "https://www.csueastbay.edu/nursing/bsn-programs/prospective-students/nursing-pre-license-brochure-updated-12.10.2026.pdf#page=2",
+  "grade": "C or better in each prerequisite.",
+  "age": "All four science courses must be completed within seven years.",
+  "competitive": "The school calls a 3.60 GPA and TEAS of 80% competitive.",
+  "progress": "Final grades and official transcripts are due August 31. Later courses do not count.",
+  "deadline": "Spring entry \u00b7 August 1 to the CSU priority deadline, typically August 31.",
+  "rules": {
+   "science": 3,
+   "prereq": 3,
+   "teas": 70,
+   "reading": 65,
+   "english": 65
+  },
+  "courses": {
+   "anatomy": {
+    "grade": "C",
+    "years": 7
+   },
+   "physiology": {
+    "grade": "C",
+    "years": 7
+   },
+   "microbiology": {
+    "grade": "C",
+    "years": 7
+   },
+   "chemistry": {
+    "grade": "C",
+    "years": 7
+   }
+  }
+ },
+ "542": {
+  "source": "https://www.csusb.edu/nursing/prospective-students/don-bsn-admissions",
+  "ca": "n40",
+  "extra": "https://www.csusb.edu/pre-nursing/nursing-prerequisites",
+  "grade": "C in all eight courses. First letter grade is used.",
+  "progress": "Two sciences and two non-sciences must be complete. Finish the rest by the preceding spring for fall or preceding fall for spring.",
+  "deadline": "Fall 2027 \u00b7 Jan 4\u2013Feb 5, 2027. Spring 2028 \u00b7 Jun 10\u2013Jul 19, 2027.",
+  "rules": {
+   "overall": 3.5,
+   "prereq": 3
+  },
+  "courses": {
+   "ap1": {
+    "grade": "C",
+    "years": null
+   },
+   "ap2": {
+    "grade": "C",
+    "years": null
+   },
+   "microbiology": {
+    "grade": "C",
+    "years": null
+   }
+  }
+ },
+ "543": {
+  "source": "https://cape.csustan.edu/asbsn-program-eligibility",
+  "ca": "n41",
+  "limited": true,
+  "extra": "https://cape.csustan.edu/asbsn-how-apply",
+  "deadline": "Spring 2027 applications closed August 1, 2026. Spring 2028 applications run June 1 to August 1, 2027.",
+  "competitive": "Spring 2026 admits averaged 3.74 overall, 3.76 science and TEAS 86.5%. There were 112 applications for 40 seats. Scoring changes for spring 2028."
+ },
+ "544": {
+  "source": "https://www.cui.edu/program/accelerated-bachelor-of-science-in-nursing-absn/",
+  "ca": "n42",
+  "extra": "https://www.rn.ca.gov/education/rnprograms.shtml",
+  "grade": "B\u2212 for lab sciences and C for other prerequisites.",
+  "age": "Sciences within five years and nutrition within seven years of the start term.",
+  "deadline": "Summer 2027 due Mar 15, 2027. Fall 2027 due Jul 9, 2027.",
+  "rules": {
+   "overall": 3,
+   "prereq": 3
+  },
+  "courses": {
+   "anatomy": {
+    "grade": "B-",
+    "years": 5
+   },
+   "physiology": {
+    "grade": "B-",
+    "years": 5
+   },
+   "microbiology": {
+    "grade": "B-",
+    "years": 5
+   },
+   "chemistry": {
+    "grade": "B-",
+    "years": 5
+   }
+  }
+ },
+ "545": {
+  "source": "https://www.gurnick.edu/programs/bsn/",
+  "ca": "n43",
+  "extra": "https://www.gurnick.edu/faq/bsn-program-faqs/",
+  "ranking": "Highest qualifying totals on the school\u2019s point system receive offers.",
+  "deadline": "Apr 2, 2027 for the May 3, 2027 core start.",
+  "rules": {
+   "teas": 64
+  }
+ },
+ "546": {
+  "source": "https://www.msmu.edu/admission--aid/nursing-admission/absn-admission/",
+  "ca": "n44",
+  "extra": "https://www.msmu.edu/departments/nursing/undergraduate-programs/accelerated-bs-in-nursing-/",
+  "grade": "C or better in every prerequisite.",
+  "age": "Science within five years before starting.",
+  "progress": "Up to two in progress, only one science.",
+  "deadline": "Summer \u00b7 Aug 1\u2013Nov 1. Fall \u00b7 Dec 1\u2013Mar 1, by 11:59 pm Pacific.",
+  "rules": {
+   "overall": 3
+  },
+  "courses": {
+   "anatomy": {
+    "grade": "C",
+    "years": 5
+   },
+   "physiology": {
+    "grade": "C",
+    "years": 5
+   },
+   "microbiology": {
+    "grade": "C",
+    "years": 5
+   }
+  }
+ },
+ "547": {
+  "source": "https://www.nu.edu/degrees/nursing/programs/bachelor-science-nursing-bsn-generic-entry-california/",
+  "ca": "n45",
+  "limited": true,
+  "extra": "https://www.nu.edu/wp-content/uploads/2026/02/NU-Catalog-88-November-2025-2-5-2026.pdf#page=464"
+ },
+ "548": {
+  "source": "https://www.nu.edu/degrees/nursing/programs/bachelor-science-nursing-bsn-generic-entry-california/",
+  "ca": "n46",
+  "limited": true,
+  "extra": "https://www.nu.edu/wp-content/uploads/2026/02/NU-Catalog-88-November-2025-2-5-2026.pdf#page=464"
+ },
+ "549": {
+  "source": "https://www.samuelmerritt.edu/college-nursing/accelerated-bachelor-science-nursing",
+  "ca": "n47",
+  "extra": "https://www.rn.ca.gov/education/rnprograms.shtml",
+  "grade": "C or better in every prerequisite.",
+  "progress": "Prerequisites are due December 31 before a spring or summer start and August 15 before a fall start.",
+  "deadline": "Summer 2027 standard Apr 1, 2027. Fall 2027 priority Mar 1 and standard Jul 1, 2027."
+ },
+ "550": {
+  "source": "https://www.samuelmerritt.edu/college-nursing/accelerated-bachelor-science-nursing",
+  "ca": "n48",
+  "extra": "https://www.rn.ca.gov/education/rnprograms.shtml",
+  "grade": "C or better in every prerequisite.",
+  "progress": "Prerequisites are due December 31 before a spring or summer start and August 15 before a fall start.",
+  "deadline": "Summer 2027 standard Apr 1, 2027. Fall 2027 priority Mar 1 and standard Jul 1, 2027."
+ },
+ "551": {
+  "source": "https://www.samuelmerritt.edu/college-nursing/accelerated-bachelor-science-nursing",
+  "ca": "n49",
+  "extra": "https://www.rn.ca.gov/pdfs/meetings/elc/elc_materials_nov26.pdf",
+  "grade": "C or better in every prerequisite.",
+  "progress": "Prerequisites are due December 31 before a spring or summer start and August 15 before a fall start.",
+  "deadline": "Summer 2027 standard Apr 1, 2027. Fall 2027 priority Mar 1 and standard Jul 1, 2027."
+ },
+ "552": {
+  "source": "https://imperialvalley.sdsu.edu/academics/professional_studies/nursing/bs-in-nursing-transfer",
+  "ca": "n50",
+  "limited": true,
+  "extra": "https://imperialvalley.sdsu.edu/_resources/files/_nursing/bs-pre-licensure-transfer-critieria-fall-2025-son-iv.pdf",
+  "grade": "C or better in each prerequisite.",
+  "progress": "All prerequisites must be complete before admission. None may be in progress in the spring before entry.",
+  "deadline": "The fall 2026 window was October 1 to December 15, 2025.",
+  "ranking": "80-point system based on cumulative GPA, prerequisite GPA, TEAS and paid certified healthcare work. Imperial County applicants get preference.",
+  "rules": {
+   "overall": 3.2,
+   "teas": 80
+  },
+  "courses": {
+   "anatomy": {
+    "grade": "C"
+   },
+   "physiology": {
+    "grade": "C"
+   },
+   "microbiology": {
+    "grade": "C"
+   },
+   "chemistry": {
+    "grade": "C"
+   }
+  }
+ },
+ "553": {
+  "source": "https://catalog.stanbridge.edu/programs/bachelor-of-science-in-nursing-bsn/bsn-admission-policies/",
+  "ca": "n51",
+  "limited": true,
+  "extra": "https://www.stanbridge.edu/program/bsn",
+  "grade": "B or better in transferred prerequisite sciences.",
+  "ranking": "Interview rubric considers testing, prior degree, prerequisites and academic record."
+ },
+ "554": {
+  "source": "https://catalog.stanbridge.edu/programs/bachelor-of-science-in-nursing-bsn/bsn-admission-policies/",
+  "ca": "n52",
+  "limited": true,
+  "extra": "https://www.stanbridge.edu/program/bsn",
+  "grade": "B or better in transferred prerequisite sciences.",
+  "ranking": "Interview rubric considers testing, prior degree, prerequisites and academic record."
+ },
+ "555": {
+  "source": "https://www.unitekcollege.edu/programs/bachelors-degree-nursing/concord/",
+  "ca": "n53",
+  "limited": true,
+  "extra": "https://www.unitekcollege.edu/admissions/"
+ },
+ "556": {
+  "source": "https://www.unitekcollege.edu/programs/bachelors-degree-nursing/bakersfield/",
+  "ca": "n54",
+  "limited": true,
+  "extra": "https://www.unitekcollege.edu/admissions/"
+ },
+ "557": {
+  "source": "https://www.unitekcollege.edu/programs/bachelors-degree-nursing/",
+  "ca": "n55",
+  "limited": true,
+  "extra": "https://www.unitekcollege.edu/admissions/"
+ },
+ "558": {
+  "source": "https://www.unitekcollege.edu/programs/bachelors-degree-nursing/san-jose/",
+  "ca": "n56",
+  "limited": true,
+  "extra": "https://www.unitekcollege.edu/admissions/"
+ },
+ "559": {
+  "source": "https://www.unitekcollege.edu/programs/bachelors-degree-nursing/",
+  "ca": "n57",
+  "limited": true,
+  "extra": "https://www.rn.ca.gov/pdfs/meetings/elc/elc_materials_nov26.pdf"
+ },
+ "560": {
+  "source": "https://www.usfca.edu/sacramento/programs/nursing",
+  "ca": "n58",
+  "extra": "https://www.usfca.edu/admission/undergraduate/nursing-transfer-requirements",
+  "grade": "B or better in each prerequisite.",
+  "age": "Prerequisites within seven years.",
+  "progress": "Prerequisites may be completed or in progress when you apply.",
+  "deadline": "Fall \u00b7 March 1. One page wants transcripts by March 1 and another by March 3.",
+  "competitive": "Past admitted applicants had GPAs of 3.54 to 3.63.",
+  "rules": {
+   "overall": 3.3
+  },
+  "courses": {
+   "anatomy": {
+    "grade": "B",
+    "years": 7
+   },
+   "physiology": {
+    "grade": "B",
+    "years": 7
+   },
+   "microbiology": {
+    "grade": "B",
+    "years": 7
+   }
+  }
+ },
+ "561": {
+  "source": "https://westcoastuniversity.edu/programs/bachelor-science-nursing/los-angeles",
+  "ca": "n59",
+  "limited": true,
+  "extra": "https://westcoastuniversity.edu/get-started/requirements",
+  "deadline": "Terms start about every 10 weeks. Exact dates are not listed."
+ },
+ "562": {
+  "source": "https://westcoastuniversity.edu/programs/bachelor-science-nursing/orange-county",
+  "ca": "n60",
+  "limited": true,
+  "extra": "https://westcoastuniversity.edu/get-started/requirements",
+  "deadline": "Terms start about every 10 weeks. Exact dates are not listed."
+ },
+ "563": {
+  "source": "https://westcoastuniversity.edu/programs/bachelor-science-nursing/ontario",
+  "ca": "n61",
+  "limited": true,
+  "extra": "https://westcoastuniversity.edu/get-started/requirements",
+  "deadline": "Terms start about every 10 weeks. Exact dates are not listed."
+ },
+ "564": {
+  "source": "https://www.samuelmerritt.edu/entry-level-master-science-nursing-case-management",
+  "ca": "n62",
+  "extra": "https://www.rn.ca.gov/education/rnprograms.shtml",
+  "grade": "C or better.",
+  "progress": "Bachelor\u2019s degree and prerequisites due by entry.",
+  "deadline": "Spring 2028 priority Aug 1, 2027 in Sacramento."
+ },
+ "565": {
+  "source": "https://www.usfca.edu/nursing/programs/graduate/masters-nursing/admission/clinical-nurse-leader-meo-msn",
+  "ca": "n63",
+  "limited": true,
+  "extra": "https://www.rn.ca.gov/education/rnprograms.shtml",
+  "grade": "C or better.",
+  "age": "Anatomy, physiology and microbiology within five years.",
+  "paused": true
+ }
 }
