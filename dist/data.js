@@ -3459,9 +3459,9 @@ const rows=[
   "Glendale",
   "LVN",
   "Confirm with admissions",
-  "Wonderlic",
-  "Pass the entrance exam specified for vocational nursing in the catalog.",
-  "Confirm requirements for your campus and intake before applying.",
+  "Wonderlic \u00b7 303 verbal and 294 quantitative.",
+  "Age 18, high school diploma or GED, current CNA certificate or a nursing assistant diploma within five years, two recommendation letters, health clearance and background check.",
+  "From the July 2025 to June 2026 catalog. Confirm the current edition.",
   "https://www.amhsinc.com/assets/docs/catalog_comb.pdf#page=6"
  ],
  [
@@ -3470,9 +3470,9 @@ const rows=[
   "Anaheim (Orange County)",
   "LVN",
   "Confirm with admissions",
-  "Wonderlic SLE-Q",
-  "Review qualifying alternatives before scheduling the entrance test.",
-  "Confirm requirements for your campus and intake before applying.",
+  "Wonderlic SLE-Q 21. HESI 70% within 36 months or Wonderlic SLE 21 within five years may be used instead.",
+  "High school diploma or GED, background clearance, health screening and immunizations.",
+  "Offered in Los Angeles, Ontario and Orange County. The scores come from a school article, so confirm them in the current catalog.",
   "https://americancareercollege.edu/catalog/current/admissions-information/additional-admission-requirements-for-programs/additional-admission-requirements-for-vocational-nursing-programs"
  ],
  [
@@ -3503,10 +3503,10 @@ const rows=[
   "Reseda",
   "LVN",
   "Confirm with admissions",
-  "TEAS Proficient",
-  "The 2024 application sheet specifies proficiency. Confirm the current intake and background check requirements.",
-  "Confirm requirements for your campus and intake before applying.",
-  "https://www.asn.edu/wp-content/uploads/VN-Information-Sheet-2024-v04012024.pdf#page=1"
+  "TEAS \u00b7 58.7% or higher. One retake is allowed.",
+  "Age 18, high school diploma or GED, written English assessment, interview, physical, immunizations and drug screen.",
+  "From the 2025\u201326 catalog. Confirm the current edition.",
+  "http://www.asn.edu/wp-content/uploads/ASN_-Catalog_25-26-110325.pdf"
  ],
  [
   "CA",
@@ -3558,8 +3558,8 @@ const rows=[
   "Vacaville",
   "LVN",
   "Confirm with admissions",
-  "HESI",
-  "High school diploma or GED and entrance testing per the vocational nursing catalog.",
+  "Entrance tests \u00b7 math 80%, reading 60% and vocabulary 60%. Reading and vocabulary use the HESI. Three attempts within four weeks.",
+  "High school diploma or GED, interview after passing the tests, health screening, immunizations, background check and drug screen.",
   "Confirm requirements for your campus and intake before applying.",
   "https://blakeaustincollege.edu/wp-content/uploads/2026/09/7-2025-to-6-2027-BAC-Catalog-093026-.pdf#page=31"
  ],
@@ -3602,10 +3602,10 @@ const rows=[
   "Lancaster",
   "LVN",
   "Confirm with admissions",
-  "Confirm with admissions",
-  "High school diploma or GED equivalent. This campus uses a separate first-day checklist.",
+  "School entrance exam, by appointment. The exam and passing score are not named. Results are valid for one year.",
+  "High school diploma or GED, identification, Program Director interview, letter of recommendation, orientation, physical, immunizations, drug screen and background check.",
   "Confirm requirements for your campus and intake before applying.",
-  "https://ccicolleges.edu/wp-content/uploads/2025/05/Lancaster-VN-Quick-Facts-05.01.25.pdf#page=1"
+  "https://ccicolleges.edu/documents/vocational-nursing-quickfacts-2026"
  ],
  [
   "CA",
@@ -3647,9 +3647,9 @@ const rows=[
   "LVN",
   "Confirm with admissions",
   "Confirm with admissions",
-  "High school diploma or GED before application. Confirm the current campus offering.",
-  "Confirm requirements for your campus and intake before applying.",
-  "https://www.cerrocoso.edu/academics/departments/allied-health/lvn-program-application-deadline25-26.html"
+  "High school diploma or GED before applying. Anatomy and physiology, medical terminology, electronic health records and introductory psychology. English and statistics are recommended.",
+  "Call (760) 384-6219 to confirm which campus runs the next group.",
+  "https://www.cerrocoso.edu/academics/departments/allied-health/index.html"
  ],
  [
   "CA",
@@ -3668,9 +3668,9 @@ const rows=[
   "Sacramento",
   "LVN",
   "Confirm with admissions",
-  "TEAS",
-  "Complete the career center\u2019s required prerequisite coursework and check its separate testing chart.",
-  "Confirm requirements for your campus and intake before applying.",
+  "TEAS \u00b7 65% or better. CASAS reading 248 and math 236.",
+  "High school diploma or equivalent, active CNA, HHA, CMA, PCA or PCT certification and CPR. Math for medications, medical terminology, and anatomy and physiology.",
+  "Interview with the director, health clearance, drug test and background check.",
   "https://caj.scusd.edu/p/~board/career-and-academic-programs/post/vocational-nursing"
  ],
  [
@@ -3712,8 +3712,8 @@ const rows=[
   "Santa Ana",
   "LVN",
   "Confirm with admissions",
-  "Wonderlic SLE 18, HESI 75% or TEAS VII 50%",
-  "Ask which exam route applies. The separate course progression and exit standards do not count as admission scores.",
+  "Wonderlic SLE 18, HESI or TEAS 7 at 50%. The page lists HESI as both 75% and 70%, so confirm.",
+  "ATI SmartPrep course before starting, health exams, immunizations, background check and drug screen.",
   "Confirm requirements for your campus and intake before applying.",
   "https://cnicollege.edu/programs/vocational-nursing/"
  ],
@@ -3789,9 +3789,9 @@ const rows=[
   "San Luis Obispo",
   "LVN",
   "Confirm with admissions",
-  "Confirm with admissions",
-  "High school completion, current California CNA and anatomy. Medical terminology (NRAD 222) is required from the January 2027 application.",
-  "Confirm requirements for your campus and intake before applying.",
+  "The application instructions do not list an entrance exam.",
+  "High school completion, current California CNA, human biology with lab, English and math. Medical terminology (NRAD 222) is required from the January 2027 application.",
+  "Course list is from the 2026 instructions. Confirm the 2027 version.",
   "https://www.cuesta.edu/academics/divisions/nah/nursingdept/lvn-info/lvn-application-information/LVN-Program-Eligibility-Reqs-Prereqs.html"
  ],
  [
@@ -3800,8 +3800,8 @@ const rows=[
   "San Diego",
   "LVN",
   "Confirm with admissions",
-  "HESI reading and math",
-  "Verify each subject minimum before testing.",
+  "HESI \u00b7 70% in reading and 70% in math. Three tries a year. Scores are valid for one year.",
+  "High school diploma or GED, identification, director interview, medical clearance, BLS card, drug test and background check.",
   "Confirm requirements for your campus and intake before applying.",
   "https://dalradacareerinstitute.com/faq/"
  ],
@@ -3833,8 +3833,8 @@ const rows=[
   "Turlock",
   "LVN",
   "Confirm with admissions",
-  "Confirm with admissions",
-  "Use the vocational nursing admissions section of the 2026 catalog.",
+  "TEAS. Confirm the passing score.",
+  "TEAS entrance exam, high school diploma or GED, physical, drug test, immunizations, background check and BLS card.",
   "Confirm requirements for your campus and intake before applying.",
   "https://www.firstladypermanente.com/v/vspfiles/downloadables/2026StudentCatalog.pdf#page=66"
  ],
@@ -3855,7 +3855,7 @@ const rows=[
   "Glendale",
   "LVN",
   "Confirm with admissions",
-  "Confirm with admissions",
+  "Wonderlic SLE. The 2026 catalog does not show the vocational nursing score in its admissions section.",
   "Submit education documentation. Ask admissions about the specific nursing assessment.",
   "Confirm requirements for your campus and intake before applying.",
   "https://www.glendalecareer.com/getting-started/admissions/"
@@ -3877,9 +3877,9 @@ const rows=[
   "Concord",
   "LVN",
   "Confirm with admissions",
-  "Confirm with admissions",
-  "Check the prerequisite course start separately from the core program date.",
-  "Confirm requirements for your campus and intake before applying.",
+  "CCAT exam. Scores from 16 up earn 1 to 3 points in the selection table.",
+  "Essential Medical Bioscience course, or a waiver for recent equivalent classes with a C or better. Age 17 for that course and 18 when core classes start.",
+  "The selection table may not apply at every campus, so confirm with yours.",
   "https://www.gurnick.edu/programs/vocational-nursing/"
  ],
  [
@@ -3888,8 +3888,8 @@ const rows=[
   "Willow Campus",
   "LVN",
   "Confirm with admissions",
-  "CASAS",
-  "Age 18, diploma or equivalent and current CNA before CASAS assessment.",
+  "CASAS assessment. The required scores are not published on the page.",
+  "Age 18, diploma or equivalent, current CNA before the CASAS, an information session and the Transitions to Nursing module.",
   "Confirm requirements for your campus and intake before applying.",
   "https://www.hlpae.com/career-education-programs/licensed-vocational-nurse"
  ],
@@ -3922,19 +3922,19 @@ const rows=[
   "LVN",
   "Confirm with admissions",
   "Preadmission test 76%",
-  "High school diploma or GED. International credentials require equivalency evaluation.",
+  "Age 17 and a half or older, high school diploma or GED, interview, background check and proof of legal residence. International credentials require evaluation.",
   "Confirm requirements for your campus and intake before applying.",
   "https://homesteadschools.net/general-requirements/"
  ],
  [
   "CA",
   "Honor Health Sciences",
-  "Check campus",
+  "El Centro",
   "LVN",
   "Confirm with admissions",
   "Confirm with admissions",
   "The school advertises no prerequisite courses for high school graduates.",
-  "Confirm requirements for your campus and intake before applying.",
+  "The page has not listed a new group since 2023. Ask for the next start date.",
   "https://honorhealthsciences.com/our-school"
  ],
  [
@@ -3965,10 +3965,10 @@ const rows=[
   "Clovis",
   "LVN",
   "Confirm with admissions",
-  "Wonderlic SLE",
-  "Confirm the critical thinking and entry assessment thresholds in the Clovis addendum.",
-  "Confirm requirements for your campus and intake before applying.",
-  "https://www.iot.edu/wp-content/uploads/2026/01/IOT-Redding-Catalog-Addenda-1-16-2026.pdf#page=15"
+  "Wonderlic SLE 20, HESI A2 70th percentile and critical thinking exam 750.",
+  "High school diploma, GED or equivalent, or an associate degree. Physical exam, TB test, immunizations and drug screen.",
+  "Meeting the minimum scores does not guarantee a seat.",
+  "https://www.iot.edu/wp-content/uploads/2026/01/IOT-Clovis-Catalog-Addenda-1-16-2026-1.pdf"
  ],
  [
   "CA",
@@ -4033,7 +4033,7 @@ const rows=[
   "Confirm with admissions",
   "Confirm with admissions",
   "Job Corps requires high school completion or equivalent, which can be earned at a center. Check local program availability.",
-  "Confirm requirements for your campus and intake before applying.",
+  "This is an advanced Job Corps program, so students usually finish a basic training program first. Los Angeles is the only California center listed.",
   "https://www.jobcorps.gov/jobs/licensed-practical-vocational-nurse-"
  ],
  [
@@ -4193,12 +4193,12 @@ const rows=[
  [
   "CA",
   "Nurses' Development Center",
-  "Check campus",
+  "Cypress",
   "LVN",
   "Confirm with admissions",
   "HESI Admission Assessment. Pass the school medical terminology exam if unable to provide a recent course transcript.",
   "Age 17 for VN. Diploma, GED, 12th-grade equivalency or qualifying degree. Submit a written essay, photo ID materials, background and Live Scan checks and medical clearance.",
-  "Confirm requirements for your campus and intake before applying.",
+  "Classes are at 6101 Ball Road in Cypress. The catalog gives no minimum HESI admission score.",
   "https://nursesdevelopmentcenter.com/wp-content/uploads/2026/01/NDCI-CATALOG-.pdf#page=6"
  ],
  [
@@ -4263,9 +4263,9 @@ const rows=[
   "LVN",
   "Confirm with admissions",
   "Wonderlic Scholastic Exam 15 minimum.",
-  "ASVN route \u2022 diploma or equivalent, 17 by graduation, SSN or ITIN and interview. Three credits each in psychology, sociology, oral communication, a second communication course and algebra or higher. Anatomy and physiology I and II with labs at four credits each.",
+  "High school diploma or equivalent, Social Security number or ITIN, interview, background check, drug screening and BLS card. Age 17 by the end of the program. The associate degree route has extra college prerequisites.",
   "Confirm requirements for your campus and intake before applying.",
-  "https://questnursingschool.com/asvn/"
+  "https://questnursingschool.com/vn-program/"
  ],
  [
   "CA",
@@ -4325,12 +4325,12 @@ const rows=[
  [
   "CA",
   "Southeast California College",
-  "Check campus",
+  "San Bernardino",
   "LVN",
   "Confirm with admissions",
   "Confirm with admissions",
   "Proof of high school completion or GED.",
-  "The school lists campuses in San Bernardino and Monterey Park. The page does not mention an entrance exam.",
+  "The school also lists a Monterey Park campus. The page does not mention an entrance exam.",
   "https://mysoutheastcollege.com/vocational-nursing/"
  ],
  [
@@ -4352,7 +4352,7 @@ const rows=[
   "Confirm with admissions",
   "Confirm with admissions",
   "Minimum age 17. Review the remaining course prerequisites before enrollment.",
-  "Confirm requirements for your campus and intake before applying.",
+  "The school\u2019s page gives both an Orange address and a Stanton location. Confirm where classes meet.",
   "https://www.sskinstitute.org/homecare-training-vocational-nursing-program"
  ],
  [
@@ -4374,18 +4374,18 @@ const rows=[
   "Confirm with admissions",
   "Entrance test",
   "Check the current campus catalog for admission and proof of education.",
-  "Confirm requirements for your campus and intake before applying.",
+  "The current catalog lists vocational nursing only in San Bernardino. Ask for the exam name and passing score.",
   "https://summitcollege.edu/academic-catalog-html/"
  ],
  [
   "CA",
   "The Nurse Academy",
-  "Check campus",
+  "National City",
   "LVN",
   "Confirm with admissions",
-  "Confirm with admissions",
-  "Prior coursework may transfer after review of official transcripts. Maximum 150 hours.",
-  "Confirm requirements for your campus and intake before applying.",
+  "ATI TEAS \u00b7 60% or higher.",
+  "Age 18, high school diploma or GED, identification, physical and TB test, and a background check.",
+  "Prior coursework may transfer with a C or better after transcript review.",
   "https://thenurseacademy.com/vocational-nursing/"
  ],
  [
@@ -5043,10 +5043,10 @@ const rows=[
   "Madera",
   "LVN",
   "Confirm with admissions",
-  "Confirm with admissions",
-  "Historical 2023\u201324 catalog only. Minimum age 17, diploma or GED, AHA healthcare provider CPR, OT 10 medical terminology, FN 40 or 35 nutrition and anatomy and physiology 20 and 22.",
-  "Confirm these historical criteria before planning for the next cycle.",
-  "https://www.maderacollege.edu/_documents/admissions-and-aid/college-catalog/mcc-catalog-for-2023-2024.pdf#page=125"
+  "No entrance exam is required.",
+  "Anatomy and physiology (BIO 20 and 22), nutrition (FN 35 or 40) and medical terminology (OT 10).",
+  "Use the current application form. Older packets are not accepted.",
+  "https://www.maderacollege.edu/academics/courses/nursing-lvn.html"
  ],
  [
   "CA",
@@ -5263,9 +5263,9 @@ const rows=[
   "Fresno",
   "LVN",
   "Confirm with admissions",
-  "Confirm with admissions",
-  "Check the program checklist.",
-  "Confirm requirements for your campus and intake before applying.",
+  "CCAT exam. Scores from 16 up earn 1 to 3 points in the selection table.",
+  "Essential Medical Bioscience course, or a waiver for recent equivalent classes with a C or better. Age 17 for that course and 18 when core classes start.",
+  "The selection table may not apply at every campus, so confirm with yours.",
   "https://www.gurnick.edu/programs/vocational-nursing/"
  ],
  [
@@ -5274,9 +5274,9 @@ const rows=[
   "Modesto",
   "LVN",
   "Confirm with admissions",
-  "Confirm with admissions",
-  "Check the program checklist.",
-  "Confirm requirements for your campus and intake before applying.",
+  "CCAT exam. Scores from 16 up earn 1 to 3 points in the selection table.",
+  "Essential Medical Bioscience course, or a waiver for recent equivalent classes with a C or better. Age 17 for that course and 18 when core classes start.",
+  "The selection table may not apply at every campus, so confirm with yours.",
   "https://www.gurnick.edu/programs/vocational-nursing/"
  ],
  [
@@ -5285,9 +5285,9 @@ const rows=[
   "Sacramento",
   "LVN",
   "Confirm with admissions",
-  "Confirm with admissions",
-  "Check the program checklist.",
-  "Confirm requirements for your campus and intake before applying.",
+  "CCAT exam. Scores from 16 up earn 1 to 3 points in the selection table.",
+  "Essential Medical Bioscience course, or a waiver for recent equivalent classes with a C or better. Age 17 for that course and 18 when core classes start.",
+  "The selection table may not apply at every campus, so confirm with yours.",
   "https://www.gurnick.edu/programs/vocational-nursing/"
  ],
  [
@@ -5296,9 +5296,9 @@ const rows=[
   "San Jose",
   "LVN",
   "Confirm with admissions",
-  "Confirm with admissions",
-  "Check the program checklist.",
-  "Confirm requirements for your campus and intake before applying.",
+  "CCAT exam. Scores from 16 up earn 1 to 3 points in the selection table.",
+  "Essential Medical Bioscience course, or a waiver for recent equivalent classes with a C or better. Age 17 for that course and 18 when core classes start.",
+  "The selection table may not apply at every campus, so confirm with yours.",
   "https://www.gurnick.edu/programs/vocational-nursing/"
  ],
  [
@@ -5362,10 +5362,10 @@ const rows=[
   "Modesto",
   "LVN",
   "Confirm with admissions",
-  "Confirm with admissions",
-  "Check the California catalog for courses required before VN classes. Confirm your campus admissions assessment.",
-  "Confirm requirements for your campus and intake before applying.",
-  "https://www.iot.edu/wp-content/uploads/2026/01/2026-Catalog-IOT-CA-1.pdf#page=43"
+  "Wonderlic SLE 20, HESI A2 70th percentile and critical thinking exam 750.",
+  "High school diploma, GED or equivalent, or an associate degree. Physical exam, TB test, immunizations and drug screen.",
+  "Meeting the minimum scores does not guarantee a seat.",
+  "https://www.iot.edu/wp-content/uploads/2026/01/IOT-Modesto-Catalog-Addenda-1-5-2026.pdf"
  ],
  [
   "CA",
@@ -5373,10 +5373,10 @@ const rows=[
   "Redding",
   "LVN",
   "Confirm with admissions",
-  "Confirm with admissions",
-  "Check the California catalog for courses required before VN classes. Confirm your campus admissions assessment.",
-  "Confirm requirements for your campus and intake before applying.",
-  "https://www.iot.edu/wp-content/uploads/2026/01/2026-Catalog-IOT-CA-1.pdf#page=43"
+  "Wonderlic SLE 20 and Flexi Quiz 62.",
+  "High school diploma, GED or equivalent, or an associate degree. Physical exam, TB test, immunizations and drug screen.",
+  "Meeting the minimum scores does not guarantee a seat.",
+  "https://www.iot.edu/wp-content/uploads/2026/07/IOT-Redding-Catalog-Addenda-7-16-2026.pdf"
  ],
  [
   "CA",
@@ -5384,10 +5384,10 @@ const rows=[
   "Moreno Valley",
   "LVN",
   "Confirm with admissions",
-  "Confirm with admissions",
-  "Check current program prerequisites with the campus before enrollment.",
+  "School entrance exam, by appointment. The exam and passing score are not named. Results are valid for one year.",
+  "High school diploma or GED, identification, Program Director interview, letter of recommendation, orientation, physical, immunizations, drug screen and background check.",
   "Confirm requirements for your campus and intake before applying.",
-  "https://ccicolleges.edu/vocational-nursing-program"
+  "https://ccicolleges.edu/documents/vn-quickfacts-moreno-valley-2026"
  ],
  [
   "CA",
@@ -5395,10 +5395,10 @@ const rows=[
   "Oxnard",
   "LVN",
   "Confirm with admissions",
-  "Confirm with admissions",
-  "Check current program prerequisites with the campus before enrollment.",
+  "School entrance exam, by appointment. The exam and passing score are not named. Results are valid for one year.",
+  "High school diploma or GED, identification, Program Director interview, letter of recommendation, orientation, physical, immunizations, drug screen and background check.",
   "Confirm requirements for your campus and intake before applying.",
-  "https://ccicolleges.edu/documents/vn-quickfacts-oxnard-2026#page=1"
+  "https://ccicolleges.edu/documents/vn-quickfacts-oxnard-2026"
  ],
  [
   "CA",
@@ -5406,9 +5406,9 @@ const rows=[
   "Los Angeles",
   "LVN",
   "Confirm with admissions",
-  "Confirm with admissions",
-  "Check the program checklist.",
-  "Shared school material only. Confirm whether these policies apply at this location.",
+  "Wonderlic SLE-Q 21. HESI 70% within 36 months or Wonderlic SLE 21 within five years may be used instead.",
+  "High school diploma or GED, background clearance, health screening and immunizations.",
+  "Offered in Los Angeles, Ontario and Orange County. The scores come from a school article, so confirm them in the current catalog.",
   "https://americancareercollege.edu/catalog/current/admissions-information/additional-admission-requirements-for-programs/additional-admission-requirements-for-vocational-nursing-programs"
  ],
  [
@@ -5417,21 +5417,21 @@ const rows=[
   "Ontario",
   "LVN",
   "Confirm with admissions",
-  "Confirm with admissions",
-  "Check the program checklist.",
-  "Shared school material only. Confirm whether these policies apply at this location.",
+  "Wonderlic SLE-Q 21. HESI 70% within 36 months or Wonderlic SLE 21 within five years may be used instead.",
+  "High school diploma or GED, background clearance, health screening and immunizations.",
+  "Offered in Los Angeles, Ontario and Orange County. The scores come from a school article, so confirm them in the current catalog.",
   "https://americancareercollege.edu/catalog/current/admissions-information/additional-admission-requirements-for-programs/additional-admission-requirements-for-vocational-nursing-programs"
  ],
  [
   "CA",
   "Angeles University",
-  "Los Angeles",
+  "Glendale",
   "LVN",
   "Confirm with admissions",
-  "Confirm with admissions",
-  "Check the program checklist.",
-  "Shared school material only. Confirm whether these policies apply at this location.",
-  "https://angelesuniversity.edu/wp-content/SchoolCatalog.pdf#page=132"
+  "ATI TEAS VII is described in the university catalog. Confirm the score.",
+  "High school diploma or equivalent. Confirm other requirements with admissions.",
+  "The university now lists vocational nursing in Glendale and City of Industry, not Los Angeles.",
+  "https://angelesuniversity.edu/degrees-programs/vocational-nursing-program/"
  ],
  [
   "CA",
@@ -5450,9 +5450,9 @@ const rows=[
   "Lancaster",
   "LVN",
   "Confirm with admissions",
-  "Confirm with admissions",
-  "Check the program checklist.",
-  "Shared school material only. Confirm whether these policies apply at this location.",
+  "TEAS 55%. Up to three attempts a year, at least two weeks apart. Scores from the last year are accepted.",
+  "High school diploma or GED and the school\u2019s vocational nursing prerequisite course, passed with 75% or higher. Physical, immunizations, background check and drug screen.",
+  "Confirm the class schedule for Lancaster.",
   "https://hdmc.edu/wp-content/uploads/HDMC-Catalog-Updated-8-25-2026.pdf#page=24"
  ],
  [
@@ -5461,9 +5461,9 @@ const rows=[
   "Temecula",
   "LVN",
   "Confirm with admissions",
-  "Confirm with admissions",
-  "Check the program checklist.",
-  "Shared school material only. Confirm whether these policies apply at this location.",
+  "TEAS 55%. Up to three attempts a year, at least two weeks apart. Scores from the last year are accepted.",
+  "High school diploma or GED and the school\u2019s vocational nursing prerequisite course, passed with 75% or higher. Physical, immunizations, background check and drug screen.",
+  "The catalog lists a nursing classroom in Wildomar, near Temecula. Confirm where classes meet.",
   "https://hdmc.edu/wp-content/uploads/HDMC-Catalog-Updated-8-25-2026.pdf#page=24"
  ],
  [
@@ -5472,9 +5472,9 @@ const rows=[
   "Torrance",
   "LVN",
   "Confirm with admissions",
-  "Confirm with admissions",
-  "Check the program checklist.",
-  "Shared school material only. Confirm whether these policies apply at this location.",
+  "Preadmission test 76%",
+  "Age 17 and a half or older, high school diploma or GED, interview, background check and proof of legal residence. International credentials require evaluation.",
+  "Torrance is the main campus. Confirm the next start date.",
   "https://homesteadschools.net/general-requirements/"
  ],
  [
@@ -10137,7 +10137,8 @@ const info={
  "315": {
   "source": "https://americancareercollege.edu/catalog/current/admissions-information/additional-admission-requirements-for-programs/additional-admission-requirements-for-vocational-nursing-programs",
   "ca": "v3",
-  "limited": true
+  "limited": true,
+  "extra": "https://americancareercollege.edu/blog/lvn-prerequisites-program-details-educational-requirements"
  },
  "316": {
   "source": "https://www.angelesinstitute.edu/admissions/process",
@@ -10151,9 +10152,12 @@ const info={
   "limited": true
  },
  "318": {
-  "source": "https://www.asn.edu/wp-content/uploads/VN-Information-Sheet-2024-v04012024.pdf#page=1",
+  "source": "http://www.asn.edu/wp-content/uploads/ASN_-Catalog_25-26-110325.pdf",
   "ca": "v9",
-  "limited": true
+  "limited": true,
+  "rules": {
+   "teas": 58.7
+  }
  },
  "319": {
   "deadline": "Jan 1, 2027 at 7:30 am to Feb 12 at 6 pm.",
@@ -10209,10 +10213,11 @@ const info={
   "limited": true
  },
  "327": {
-  "source": "https://ccicolleges.edu/wp-content/uploads/2025/05/Lancaster-VN-Quick-Facts-05.01.25.pdf#page=1",
+  "source": "https://ccicolleges.edu/documents/vocational-nursing-quickfacts-2026",
   "ca": "v19",
   "limited": true,
-  "recheck": true
+  "extra": "https://ccicolleges.edu/vocational-nursing-program",
+  "deadline": "The next class listed starts January 4, 2027."
  },
  "328": {
   "source": "https://cdi.edu/how-to-enroll/",
@@ -10237,10 +10242,14 @@ const info={
   "ca": "v29"
  },
  "331": {
-  "source": "https://www.cerrocoso.edu/academics/departments/allied-health/lvn-program-application-deadline25-26.html",
+  "source": "https://www.cerrocoso.edu/academics/departments/allied-health/index.html",
   "ca": "v30",
   "limited": true,
-  "recheck": true
+  "extra": "https://www.cerrocoso.edu/academics/programs/coa/vocational-nursing-certificate.html",
+  "datesURL": "https://www.cerrocoso.edu/academics/departments/allied-health/lvn-program-application-deadline.html",
+  "deadline": "The 2026\u201327 deadline has passed. The next application will be posted when the 2027\u201328 program opens.",
+  "grade": "C or better in each prerequisite.",
+  "progress": "Prerequisites must be finished before the program starts."
  },
  "332": {
   "grade": "At least C in biology.",
@@ -10262,7 +10271,10 @@ const info={
  "333": {
   "source": "https://caj.scusd.edu/p/~board/career-and-academic-programs/post/vocational-nursing",
   "ca": "v32",
-  "limited": true
+  "deadline": "The 2027 application period has closed. Next dates are not posted.",
+  "rules": {
+   "teas": 65
+  }
  },
  "334": {
   "ranking": "Highest scores across NRS 100 sections earn places, subject to capacity.",
@@ -10290,7 +10302,9 @@ const info={
   "source": "https://www.collegeofthedesert.edu/students/acad-prog/health-sciences/nursing/lvn_app_instructions2026_2027.pdf#page=1",
   "ca": "v39",
   "limited": true,
-  "recheck": true
+  "recheck": true,
+  "deadline": "The college says fall 2027 application meetings will be posted in February.",
+  "datesURL": "https://www.collegeofthedesert.edu/students/acad-prog/health-sciences/nursing/infosessions.php"
  },
  "339": {
   "deadline": "Fall 2027 intake \u2022 first two weeks of February 2027. Applications open in odd years.",
@@ -10329,20 +10343,20 @@ const info={
  "344": {
   "source": "https://www.cuesta.edu/academics/divisions/nah/nursingdept/lvn-info/lvn-application-information/LVN-Program-Eligibility-Reqs-Prereqs.html",
   "ca": "v50",
-  "limited": true,
-  "deadline": "Applications are taken in January. Exact dates are not on this page.",
+  "deadline": "Applications are taken in January. The 2026 period was January 2\u201330 at 4 pm. Confirm the 2027 dates.",
   "grade": "C or better in each prerequisite.",
   "progress": "Prerequisites must be finished by December 31 before the January application.",
   "courses": {
    "anatomy": {
     "grade": "C"
    }
-  }
+  },
+  "ranking": "Random draw among eligible applicants. Extra entries for 500 or more CNA hours or for earlier eligible applications. No waitlist.",
+  "extra": "https://www.cuesta.edu/academics/documents/nursing-docs/lvn/2026_LVN_APP_INSTRUCTIONS.pdf"
  },
  "345": {
   "source": "https://dalradacareerinstitute.com/faq/",
-  "ca": "v51",
-  "limited": true
+  "ca": "v51"
  },
  "346": {
   "deadline": "January 2027 cohort referenced. Confirm next dates.",
@@ -10383,7 +10397,8 @@ const info={
  "350": {
   "source": "https://www.glendalecareer.com/getting-started/admissions/",
   "ca": "v57",
-  "limited": true
+  "limited": true,
+  "extra": "https://www.glendalecareer.com/pdfs/gcc_catalog.pdf"
  },
  "351": {
   "progress": "Required before submitting the application.",
@@ -10392,11 +10407,11 @@ const info={
  },
  "352": {
   "source": "https://www.gurnick.edu/programs/vocational-nursing/",
-  "deadline": "Prerequisite starts weekly. The school lists January 4, 2027 for full-time core classes. Core start dates are separate from filing deadlines. Check the location selector for part-time options.",
+  "deadline": "Core start dates listed for 2027 are February 16, March 29, May 10 and July 6. The page does not tie each date to a campus.",
   "extra": "https://www.gurnick.edu/programs/vocational-nurse/",
   "ca": "v59",
-  "recheck": true,
-  "alternate": "https://www.gurnick.edu/programs/vocational-nurse/"
+  "alternate": "https://www.gurnick.edu/programs/vocational-nurse/",
+  "ranking": "50-point system covering the CCAT, resume, education, healthcare experience, prerequisite grades and attendance. An interview may be added."
  },
  "353": {
   "source": "https://www.hlpae.com/career-education-programs/licensed-vocational-nurse",
@@ -10446,7 +10461,7 @@ const info={
   "ca": "v73"
  },
  "360": {
-  "source": "https://www.iot.edu/wp-content/uploads/2026/01/IOT-Redding-Catalog-Addenda-1-16-2026.pdf#page=15",
+  "source": "https://www.iot.edu/wp-content/uploads/2026/01/IOT-Clovis-Catalog-Addenda-1-16-2026-1.pdf",
   "ca": "v74",
   "limited": true
  },
@@ -10625,9 +10640,10 @@ const info={
   "ca": "v116"
  },
  "387": {
-  "source": "https://questnursingschool.com/asvn/",
+  "source": "https://questnursingschool.com/vn-program/",
   "ca": "v117",
-  "limited": true
+  "limited": true,
+  "extra": "https://questnursingschool.com/asvn/"
  },
  "388": {
   "deadline": "Spring 2028 entry \u2022 August 9\u201327, 2027 by 4:30 p.m. Allow two weeks for a student ID.",
@@ -10713,7 +10729,10 @@ const info={
  "398": {
   "source": "https://thenurseacademy.com/vocational-nursing/",
   "ca": "v131",
-  "limited": true
+  "deadline": "A part-time program starts in February 2027. Information sessions are listed for March 13, June 12 and September 11, 2027.",
+  "rules": {
+   "teas": 60
+  }
  },
  "399": {
   "grade": "C or better.",
@@ -11378,12 +11397,23 @@ const info={
   "recheck": true
  },
  "458": {
-  "source": "https://www.maderacollege.edu/_documents/admissions-and-aid/college-catalog/mcc-catalog-for-2023-2024.pdf#page=125",
-  "grade": "The 2023\u201324 catalog required at least C.",
-  "age": "Within five years of application in the 2023\u201324 catalog.",
+  "source": "https://www.maderacollege.edu/academics/courses/nursing-lvn.html",
+  "grade": "C or better in each prerequisite.",
+  "age": "Prerequisites within five years.",
   "ca": "v87",
-  "limited": true,
-  "recheck": true
+  "extra": "https://www.maderacollege.edu/_documents/academics/fillable-mcc_lvn_application_oct2025.pdf",
+  "progress": "No in-progress courses.",
+  "ranking": "Waitlist in the order complete applications arrive. Eligible veterans get priority. The first 30 are placed, plus three alternates.",
+  "courses": {
+   "anatomy": {
+    "grade": "C",
+    "years": 5
+   },
+   "physiology": {
+    "grade": "C",
+    "years": 5
+   }
+  }
  },
  "459": {
   "source": "https://docs.carrington.edu/catalog/Carrington-College-Catalog-Volume-XIII-December-2026.pdf#page=202",
@@ -11514,31 +11544,31 @@ const info={
  },
  "478": {
   "source": "https://www.gurnick.edu/programs/vocational-nursing/",
-  "deadline": "Prerequisite starts weekly. The school lists January 4, 2027 for full-time core classes. Core start dates are separate from filing deadlines. Check the location selector for part-time options.",
+  "deadline": "Core start dates listed for 2027 are February 16, March 29, May 10 and July 6. The page does not tie each date to a campus.",
   "ca": "v60",
-  "recheck": true,
-  "alternate": "https://www.gurnick.edu/programs/vocational-nurse/"
+  "alternate": "https://www.gurnick.edu/programs/vocational-nurse/",
+  "ranking": "50-point system covering the CCAT, resume, education, healthcare experience, prerequisite grades and attendance. An interview may be added."
  },
  "479": {
   "source": "https://www.gurnick.edu/programs/vocational-nursing/",
-  "deadline": "Prerequisite starts weekly. The school lists January 4, 2027 for full-time core classes. Core start dates are separate from filing deadlines. Check the location selector for part-time options.",
+  "deadline": "Core start dates listed for 2027 are February 16, March 29, May 10 and July 6. The page does not tie each date to a campus.",
   "ca": "v61",
-  "recheck": true,
-  "alternate": "https://www.gurnick.edu/programs/vocational-nurse/"
+  "alternate": "https://www.gurnick.edu/programs/vocational-nurse/",
+  "ranking": "50-point system covering the CCAT, resume, education, healthcare experience, prerequisite grades and attendance. An interview may be added."
  },
  "480": {
   "source": "https://www.gurnick.edu/programs/vocational-nursing/",
-  "deadline": "Prerequisite starts weekly. The school lists January 4, 2027 for full-time core classes. Core start dates are separate from filing deadlines. Check the location selector for part-time options.",
+  "deadline": "Core start dates listed for 2027 are February 16, March 29, May 10 and July 6. The page does not tie each date to a campus.",
   "ca": "v62",
-  "recheck": true,
-  "alternate": "https://www.gurnick.edu/programs/vocational-nurse/"
+  "alternate": "https://www.gurnick.edu/programs/vocational-nurse/",
+  "ranking": "50-point system covering the CCAT, resume, education, healthcare experience, prerequisite grades and attendance. An interview may be added."
  },
  "481": {
   "source": "https://www.gurnick.edu/programs/vocational-nursing/",
-  "deadline": "Prerequisite starts weekly. The school lists January 4, 2027 for full-time core classes. Core start dates are separate from filing deadlines. Check the location selector for part-time options.",
+  "deadline": "Core start dates listed for 2027 are February 16, March 29, May 10 and July 6. The page does not tie each date to a campus.",
   "ca": "v63",
-  "recheck": true,
-  "alternate": "https://www.gurnick.edu/programs/vocational-nurse/"
+  "alternate": "https://www.gurnick.edu/programs/vocational-nurse/",
+  "ranking": "50-point system covering the CCAT, resume, education, healthcare experience, prerequisite grades and attendance. An interview may be added."
  },
  "482": {
   "grade": "C or better in each prerequisite. P and CR, including AP, count as C. Convert quarter units to semester units first.",
@@ -11574,41 +11604,46 @@ const info={
   "limited": true
  },
  "487": {
-  "source": "https://www.iot.edu/wp-content/uploads/2026/01/2026-Catalog-IOT-CA-1.pdf#page=43",
+  "source": "https://www.iot.edu/wp-content/uploads/2026/01/IOT-Modesto-Catalog-Addenda-1-5-2026.pdf",
   "ca": "v75",
-  "limited": true,
-  "recheck": true
+  "limited": true
  },
  "488": {
-  "source": "https://www.iot.edu/wp-content/uploads/2026/01/2026-Catalog-IOT-CA-1.pdf#page=43",
+  "source": "https://www.iot.edu/wp-content/uploads/2026/07/IOT-Redding-Catalog-Addenda-7-16-2026.pdf",
   "ca": "v76",
-  "limited": true,
-  "recheck": true
+  "limited": true
  },
  "489": {
-  "source": "https://ccicolleges.edu/vocational-nursing-program",
+  "source": "https://ccicolleges.edu/documents/vn-quickfacts-moreno-valley-2026",
   "ca": "v20",
-  "limited": true
+  "limited": true,
+  "extra": "https://ccicolleges.edu/vocational-nursing-program",
+  "deadline": "The next class listed starts February 7, 2027."
  },
  "490": {
-  "source": "https://ccicolleges.edu/documents/vn-quickfacts-oxnard-2026#page=1",
+  "source": "https://ccicolleges.edu/documents/vn-quickfacts-oxnard-2026",
   "ca": "v21",
-  "limited": true
+  "limited": true,
+  "extra": "https://ccicolleges.edu/vocational-nursing-program"
  },
  "491": {
   "source": "https://americancareercollege.edu/catalog/current/admissions-information/additional-admission-requirements-for-programs/additional-admission-requirements-for-vocational-nursing-programs",
   "limited": true,
-  "ca": "v4"
+  "ca": "v4",
+  "extra": "https://americancareercollege.edu/blog/lvn-prerequisites-program-details-educational-requirements"
  },
  "492": {
   "source": "https://americancareercollege.edu/catalog/current/admissions-information/additional-admission-requirements-for-programs/additional-admission-requirements-for-vocational-nursing-programs",
   "limited": true,
-  "ca": "v5"
+  "ca": "v5",
+  "extra": "https://americancareercollege.edu/blog/lvn-prerequisites-program-details-educational-requirements"
  },
  "493": {
-  "source": "https://angelesuniversity.edu/wp-content/SchoolCatalog.pdf#page=132",
+  "source": "https://angelesuniversity.edu/degrees-programs/vocational-nursing-program/",
   "limited": true,
-  "ca": "v8"
+  "ca": "v8",
+  "extra": "https://angelesuniversity.edu/wp-content/SchoolCatalog.pdf#page=132",
+  "deadline": "Several start dates a year on a quarter schedule."
  },
  "494": {
   "source": "https://calinstitute.edu/vocational-nursing-program/",
@@ -11618,13 +11653,21 @@ const info={
  },
  "495": {
   "source": "https://hdmc.edu/wp-content/uploads/HDMC-Catalog-Updated-8-25-2026.pdf#page=24",
-  "limited": true,
-  "ca": "v67"
+  "ca": "v67",
+  "rules": {
+   "teas": 55
+  },
+  "deadline": "Year-round enrollment. Start dates are confirmed after approval.",
+  "extra": "https://hdmc.edu/vn-prep/"
  },
  "496": {
   "source": "https://hdmc.edu/wp-content/uploads/HDMC-Catalog-Updated-8-25-2026.pdf#page=24",
-  "limited": true,
-  "ca": "v68"
+  "ca": "v68",
+  "rules": {
+   "teas": 55
+  },
+  "deadline": "Year-round enrollment. Start dates are confirmed after approval.",
+  "extra": "https://hdmc.edu/vn-prep/"
  },
  "497": {
   "source": "https://homesteadschools.net/general-requirements/",
