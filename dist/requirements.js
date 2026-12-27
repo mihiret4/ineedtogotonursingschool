@@ -2004,6 +2004,283 @@ or('BSN|Warner Pacific University|Portland',{
  classes:['Human Anatomy and Physiology series, two semesters','Microbiology with lab','Chemistry with lab, above the 100 level','College math, above the 100 level','General Psychology','General Sociology','Life-Span Human Development'],
  submit:['Warner Pacific application','Essay of 500 words or less on diversity in health care','Resume or short answer about health care experience','Names of two professional references','Transcripts'],
  after:['$200 tuition deposit']})
+// Washington
+const wa=(name,lists)=>need([].concat(name).map(n=>'WA|'+n),lists)
+const waAfter=['Background check and drug screen','Vaccine records and TB test','American Heart Association BLS card']
+wa('LVN|Bates Technical College|Tacoma',{
+ eligibility:['3.0 GPA or higher across the seven prerequisites. A lower GPA may be reviewed case by case.','No entrance exam is listed','A nursing assistant class is encouraged, not required'],
+ classNote:'Each class is 5 credits. The page lists no minimum grade for each one.',
+ classes:['ENGL& 101 – English Composition I','PSYC& 100 – General Psychology','PSYC& 200 – Lifespan Psychology','BIOL& 160 – General Biology with lab','BIOL& 241 – Human Anatomy and Physiology I with lab','BIOL& 242 – Human Anatomy and Physiology II with lab','MATH& 146 – Statistics'],
+ submit:['Online application and $50 fee','Vaccine records and TB test'],
+ after:['Background check and ten-panel drug screen','American Heart Association BLS card']})
+wa('ADN|Bellevue College|Bellevue',{
+ eligibility:['3.0 GPA or higher in the science, math and psychology classes','3.0 GPA or higher in the communication classes','TEAS. A score of 70% or higher in each section earns points.','A CNA is not required, but it earns a point'],
+ classNote:'Finish all nine with a grade by the deadline. The guide gives class names, not numbers.',
+ classes:['Introduction to Chemistry','Human Anatomy and Physiology I','Human Anatomy and Physiology II','Microbiology','Lifespan Psychology','Introduction to Nutrition','Introduction to Statistics','English Composition and communications classes'],
+ submit:['Nursing application','TEAS scores','Recorded video response'],
+ after:['Vaccine records','American Heart Association BLS card']})
+const btcB=['MATH& 146 – Intro to Statistics, B or better','BIOL& 241 – Human Anatomy and Physiology 1, B or better','BIOL& 242 – Human Anatomy and Physiology 2, B or better'],btcC=['CHEM& 121 – Introduction to Chemistry, or CHEM& 161 – General Chemistry, B or better','ENGL& 101 – English Composition I, B or better'],btcD=['PSYC& 100 – General Psychology, C or better','BIOL& 160 – General Biology with lab, C or better']
+const btcFull=[...btcB,'BIOL& 260 – Microbiology, B or better',...btcC,'PSYC& 200 – Lifespan Psychology, B or better',...btcD,'Communication class, C or better. CMST& 210 does not count.','Humanities classes, 10 credits, C or better']
+const btcNote='Each class must be at least 5 quarter or 3 semester credits.'
+wa('ADN|Bellingham Technical College|Bellingham',{
+ eligibility:['Health care experience, approved before you apply. Training in a health field can count.','No overall GPA or entrance exam is listed'],
+ classNote:btcNote,classes:btcFull,
+ submit:['College application','Healthcare Experience Verification Form','Transcripts, sent 6 to 8 weeks early to be checked'],
+ after:[...waAfter,'Health insurance']})
+wa('Bridge|Bellingham Technical College|Bellingham',{
+ eligibility:['Active, unencumbered Washington or multistate LPN license','No overall GPA or entrance exam is listed'],
+ classNote:btcNote,classes:[...btcFull,'Practical nursing classes, 30 credits, if you studied somewhere else'],
+ submit:['College application','LPN Licensure Verification Form, approved before you apply','Transcripts, sent 6 to 8 weeks early to be checked'],
+ after:[...waAfter,'Health insurance']})
+wa('LVN|Bellingham Technical College|Bellingham',{
+ eligibility:['Health care experience, approved before you apply. Training in a health field can count.','No overall GPA or entrance exam is listed'],
+ classNote:btcNote,classes:[...btcB,...btcC,...btcD],
+ submit:['College application','Practical Nursing Certificate Admission Application','Healthcare Experience Verification Form','Transcripts, sent 6 to 8 weeks early to be checked'],
+ after:[...waAfter,'Health insurance']})
+wa('ADN|Big Bend Community College|Moses Lake',{
+ eligibility:['TEAS version 7 score of 60% or higher overall and 65% or higher in reading. Wait 90 days between tries.','No overall GPA is listed'],
+ classNote:'C or better in each class. Anatomy must be from the last seven years. These are the fall 2026 rules. The college expects to post 2027 rules in January.',
+ classes:['ENGL& 101 – English Composition','BIOL& 160 – General Biology with lab, or BIOL& 211','CHEM& 121 – Intro to Chemistry','BIOL& 241 – Anatomy and Physiology I','BIOL& 242 – Anatomy and Physiology II'],
+ also:['BIOL& 260 – Microbiology','NUTR& 101 – Nutrition','PSYC& 100 – Intro to Psychology','PSYC& 200 – Life-Span Development','ENGL& 102 – English','CMST& 210 or CMST& 220 – communication','MATH& 146 – Intro to Statistics','One humanities class'],
+ alsoNote:'You can take these before or during the program.',
+ submit:['College application','Nursing Cohort Application','Official transcripts','TEAS results, sent by ATI'],
+ after:['Three-day orientation in September','Vaccine records, including COVID-19']})
+wa('ADN|Centralia College|Centralia',{
+ eligibility:['Washington nursing assistant certification, pending when you apply and active when classes start','No overall GPA or entrance exam is listed'],
+ classNote:'2.0 or better in each class, 5 credits each. Math and science must be from the last 10 years. The better of your first two tries counts.',
+ classes:['ENGL& 101 – English Composition','MATH& 146 – Intro to Statistics','CMST& 220 – Public Speaking, or CMST 250 – Intercultural Communication','PSYC& 200 – Lifespan Psychology','ANTH& 206 – Cultural Anthropology, or SOC& 101 – Intro to Sociology','BIOL& 241 – Human Anatomy and Physiology 1','BIOL& 242 – Human Anatomy and Physiology 2','CHEM& 121 – Intro to Chemistry','BIOL& 260 – Microbiology'],
+ submit:['Nursing application and fee','Unofficial transcripts','Proof of nursing assistant status','Vaccine records and TB test'],
+ after:['Orientation']})
+wa('ADN|Clark College|Vancouver',{
+ eligibility:['3.0 GPA or higher in the listed classes','Kira video and written assessment, by invitation','Age 18 to start','A CNA is not required'],
+ classNote:'C or better in each class. Sciences must be from the last 7 years when you start, except BIOL& 160.',
+ classes:['ENGL& 101 – English Composition I, 5 credits','PSYC& 200 – Lifespan Psychology, 5 credits','CHEM& 121 – Intro to Chemistry, 5 credits','NUTR& 101 – Nutrition, 3 credits','BIOL& 160 – General Biology, 5 credits','BIOL& 241 – Anatomy and Physiology I, 5 credits','BIOL& 242 – Anatomy and Physiology II, 5 credits','BIOL& 260 – Microbiology, 5 credits'],
+ also:['PSYC& 100 – General Psychology, 5 credits','MATH& 146 – Statistics, 5 credits','Humanities, 10 credits'],
+ alsoNote:'Finish these before you start.',
+ submit:['Clark College application','NursingCAS application and $60 fee']})
+wa('ADN|Columbia Basin College|Pasco',{
+ eligibility:['TEAS from the last two years. No passing score is listed. You get two tries per school year.','2.0 GPA or higher in the required classes'],
+ classNote:'You do not have to finish these to apply, but each finished class earns points.',
+ classes:['CHEM& 121 or higher – Chemistry','BIOL& 241 – Human Anatomy and Physiology 1','BIOL& 242 – Human Anatomy and Physiology 2','BIOL& 260 – Microbiology','MATH& 146 – Introduction to Statistics','ENGL& 101, ENGL& 102 or ENGL& 235 – English','PSYC& 200 – Lifespan Psychology','CMST& 101, 210, 220 or CMST 260 – Communication Studies'],
+ submit:['NursingCAS application','Official transcripts from every college','TEAS score'],
+ after:['Vaccine records','American Heart Association BLS card','Background check']})
+wa('Bridge|Columbia Basin College|Pasco',{
+ eligibility:['Unrestricted Washington LPN license. New graduates need it by the summer start.','2.0 GPA or higher in every prerequisite and nursing class','No entrance exam is listed'],
+ classNote:'This program leads to a BSN. These are the summer 2026 rules, so ask about 2027. Most classes are 5 credits.',
+ classes:['BIOL& 160 – General Biology with Lab','BIOL& 241 – Anatomy and Physiology I with Lab','BIOL& 242 – Anatomy and Physiology II with Lab','BIOL& 260 – Microbiology with Lab','CHEM& 121 – Intro to Chemistry with Lab','ENGL& 101 – English Composition I','MATH& 146 – Statistics','PSYC& 100 – Introduction to Psychology','PSYC& 200 – Lifespan Psychology','CMST 101, 210, 220 or 260 – communication'],
+ also:['NUTR& 101 – Nutrition'],alsoNote:'You can take this during the program.',
+ submit:['LPN-BSN Program Application','Video essay, 5 to 10 minutes','Resume','Official transcripts from other colleges'],
+ after:['Orientation','Background check','Vaccine records','American Heart Association BLS card']})
+wa('BSN|Eastern Washington University|Spokane',{
+ eligibility:['3.0 GPA or higher in the prerequisites','3.0 GPA or higher in all college classes','Age 18 by the start term','In-person interview','No entrance exam is listed'],
+ classNote:'C or better in each class. Pass or fail, AP, IB and CLEP do not count. Finish the biology series at one college, and the chemistry series too.',
+ classes:['BIOL 232, 233 and 234 with labs – Human Anatomy and Physiology I, II and III','BIOL 235 and 235L – Elementary Medical Microbiology','CHEM 161 and 161L – General Chemistry for the Health Sciences','CHEM 162 and 162L – Organic Chemistry for the Health Sciences','CHEM 163 and 163L – Biochemistry for the Health Sciences','CSBS 320 – Statistics for the Social Sciences, or PSYC 310 – Psychological Statistics','FNDT 356 – Nutrition','PSYC 100 – General Psychology','PSYC 201 – Life-Span Development'],
+ submit:['Nursing application and $75 fee','Resume without references','Courses in Progress Form','Essay answers','Transcripts, for transfer students']})
+const edBio=['BIOL& 160 – General Biology with Lab, or BIOL& 211 – Cell Biology with Lab','BIOL& 241 – Human Anatomy and Physiology I with Lab, or BIOL& 231','BIOL& 242 – Human Anatomy and Physiology II with Lab, or BIOL& 232','CHEM& 121 – Intro to Chemistry with Lab','ENGL& 101 – English Composition I','MATH& 146 – Intro to Statistics','PSYC& 100 – General Psychology']
+wa('Bridge|Edmonds College|Lynnwood',{
+ eligibility:['LPN license by the start of fall quarter 2026, for the 2027 group','One year of LPN work, at least two days a week','2.5 GPA or higher in your practical nursing classes','No entrance exam is listed'],
+ classNote:'Each class is 5 credits. The page lists no minimum grade for each one.',
+ classes:[...edBio,'BIOL& 260 – Microbiology','NUTR& 101 – Nutrition','PSYC& 200 – Lifespan Psychology','CMST& 210, 220, 230 or ENGL& 102 – communication','Humanities, 10 credits'],
+ submit:['Application, in the college’s online course','Unofficial transcripts','Copy of your LPN license','Signed statement of your LPN work']})
+wa('LVN|Edmonds College|Lynnwood',{
+ eligibility:['2.5 GPA or higher in the prerequisites','TEAS, or the NLN NEX, PAX or HESI. There is no cutoff. The college prefers about 58% or higher overall and above 50% in reading.','Six months of paid direct patient care in a licensed role, such as CNA'],
+ classNote:'2.0 or better in each class, 5 credits each.',classes:edBio,
+ submit:['Nursing application','Test results','Proof of your health care work']})
+wa('ADN|Everett Community College|Everett',{
+ eligibility:['3.0 GPA or higher in the required science classes','NLN NEX score in the 57th RN percentile or higher','A CNA is not required, but it earns points'],
+ classNote:'C or better in each class. Finish the sciences by the deadline. The class list is on the college’s pathway map, terms 1 to 5, which this page does not name by number.',
+ classes:['Required science classes','Other classes on the pathway map'],
+ submit:['Application, in the college’s short online course','NEX score','Proof for points you claim, such as work, a license or a degree']})
+wa('BSN|Gonzaga University|Spokane',{
+ eligibility:['Apply as a high school senior. The school is not taking transfer students or current Gonzaga students.','3.0 GPA or higher in your first two years of college, to stay in the program','No nursing entrance exam is listed'],
+ classNote:'You take the prerequisites at Gonzaga in your first two years, with C or better in each one. You may retake one class once.',
+ classes:['No college classes needed to apply'],
+ submit:['Gonzaga first-year application']})
+wa('ADN|Grays Harbor College|Aberdeen',{
+ eligibility:['2.5 GPA or higher','TEAS score of 59% or higher overall, from the last three years. You get two tries per calendar year.','Washington nursing assistant license or class certificate','Age 18 by the first day'],
+ classNote:'C or better in each class, 5 credits each, finished by the end of spring quarter.',
+ classes:['BIOL& 160 – General Biology with Lab','BIOL& 241 – Anatomy and Physiology I with Lab','BIOL& 242 – Anatomy and Physiology II with Lab','BIOL& 260 – Microbiology with Lab','CHEM& 121 – Introduction to Chemistry with Lab','ENGL& 101 – English Composition I','MATH& 146 – Introduction to Statistics','PSYC& 100 – General Psychology','PSYC& 200 – Lifespan Psychology'],
+ also:['ENGL& 102, ENGL& 235 or CMST& 220 – communication, 5 credits','Humanities, 10 credits'],
+ alsoNote:'You can take these during the program.',
+ submit:['Nursing application','Transcripts by the first Monday in July','TEAS results by June 30','Nursing assistant license or certificate'],
+ after:['Background checks','Vaccine records and TB test','American Heart Association BLS card','Health insurance']})
+wa('LVN|Green River College|Auburn',{
+ eligibility:['3.0 GPA or higher in the prerequisites. Most students who get in have 3.2 to 4.0.','American Heart Association BLS card','Age 18 within three months of finishing the program','No entrance exam or CNA is listed'],
+ classNote:'2.5 or better in each class, 5 credits each. Classes do not expire. One may be in progress, but it earns no points.',
+ classes:['BIOL& 160 – General Biology with Lab, or BIOL& 211','BIOL& 241 – Anatomy and Physiology I','BIOL& 242 – Anatomy and Physiology II','CMST& 101, 210, 220, 230 or 240 – Communication Studies','ENGL& 101 – English Composition','MATH& 146 – Introduction to Statistics, or MATH 256','NUTR& 101 – Nutrition','PSYC& 100 – General Psychology','PSYC& 200 – Lifespan Psychology'],
+ submit:['College application','LPN application form','Transcript evaluation, for classes from outside Washington’s community colleges','Vaccine records and TB test'],
+ after:['Orientation','Background check and drug screen, if the clinical site asks']})
+const cptc=['CHEM& 121 – Introduction to Chemistry','BIOL& 160 – General Biology','BIOL& 241 – Human A & P 1 with Lab','BIOL& 242 – Human A & P 2 with Lab','ENGL& 101 – English Composition I','MATH& 146 – Introduction to Stats','PSYC& 100 – General Psychology']
+const cptcDocs=['Online nursing application, finished in one sitting','Official transcripts','Printed vaccine records and TB test','American Heart Association BLS card','Proof of health insurance']
+wa('LVN|Clover Park Technical College|Tacoma',{
+ eligibility:['2.7 GPA or higher overall','No entrance exam is listed'],
+ classNote:'C or better in each class, with a B- average. Each is 5 credits unless noted. Grades must be on your college transcript when you apply.',
+ classes:[...cptc,'COLL 102 – College Success for All, 3 credits'],submit:cptcDocs})
+wa('Bridge|Clover Park Technical College|Tacoma',{
+ eligibility:['Active, unencumbered Washington or multistate LPN license','2.7 GPA or higher overall','No entrance exam is listed'],
+ classNote:'C or better in each class, with a B- average. Each is 5 credits unless noted. Grades must be on your college transcript when you apply.',
+ classes:[...cptc,'BIOL& 260 – Microbiology with Lab','NUTR& 101 – Nutrition','PSYC& 200 – Lifespan Psychology','COLL 102 – College Success for All, 3 credits'],
+ submit:[...cptcDocs,'Copy of your LPN license','Work Experience Verification Form, if you claim points']})
+wa('Bridge|Green River College|Auburn',{
+ eligibility:['Active, unencumbered Washington LPN license','3.0 GPA or higher in the prerequisites','American Heart Association BLS card','No entrance exam is listed'],
+ classNote:'2.5 or better in each class, 5 credits each. Classes do not expire. One may be in progress. This program leads to a BSN.',
+ classes:['BIOL& 160 – General Biology with Lab, or BIOL& 211','BIOL& 241 – Human Anatomy and Physiology 1','BIOL& 242 – Human Anatomy and Physiology 2','BIOL& 260 – Microbiology','CHEM& 121 – Introduction to Chemistry','ENGL& 101 – English Composition I','PSYC& 100 – General Psychology','PSYC& 200 – Lifespan Psychology','MATH& 146 or MATH 256 – Statistics','CMST& 101, 210, 220, 230 or 240 – Communication Studies','NUTR& 101 – Nutrition','One humanities, fine arts or English class'],
+ submit:['College application','LPN-BSN Application','Transcript evaluation, for classes from outside Washington’s community colleges','Vaccine records','Government photo ID'],
+ after:['Background check and drug screen']})
+wa('BSN|Heritage University|Toppenish',{
+ eligibility:['3.0 GPA or higher overall','2.75 GPA or higher in the sciences','HESI A2 score of 75% or higher in each academic section, from the last two years','An interview, if the school asks'],
+ classNote:'C+ or better in each class. C or better is fine for general chemistry and anatomy. These rules are for transfer students. The page gives subjects, not class numbers.',
+ classes:['Introduction to General Chemistry with lab, 4 semester or 5 quarter credits','Organic and Biochemistry with lab, 4 semester or 5 quarter credits','Introduction to Biology with lab, 4 semester or 5 quarter credits','College English, 3 semester or 5 quarter credits','College Psychology or Sociology, 3 semester or 5 quarter credits'],
+ submit:['NursingCAS application','Four short essays, 250 words each','HESI A2 scores','Background check waiver','Application Cover Sheet']})
+wa('ADN|Highline College|Des Moines',{
+ eligibility:['Finished Washington-approved nursing assistant class, or an active nursing assistant license, by the deadline. An LPN license also counts.','No overall GPA or entrance exam is listed'],
+ classNote:'3.0 or better in each class. Statistics needs 2.7 or better. Each needs at least 4.5 credits. Classes have no time limit.',
+ classes:['BIOL& 241 – Human Anatomy and Physiology I','BIOL& 242 – Human Anatomy and Physiology II','BIOL& 260 – Microbiology','CHEM& 131 – Introduction to Organic/Biochemistry','CMST& 210, 220 or 240 – communication','ENGL& 101, ENGL& 102 or ENGL& 235 – English','MATH& 146 – Introduction to Statistics','NUTR& 101 – Nutrition','PSYC& 200 – Lifespan Developmental Psychology'],
+ submit:['College application, 1 to 2 weeks early','Nursing application and $45 fee','Nursing assistant certificate or license','Unofficial transcripts'],
+ after:['Official transcripts within two weeks','Vaccine records','Background check','Two orientations']})
+wa('ADN|Lake Washington Institute of Technology|Kirkland',{
+ eligibility:['3.0 GPA or higher in the four sciences','3.0 GPA or higher in English, statistics and psychology','TEAS score of 70 or higher, from the last two years','Essay on campus, for the top 50 applicants'],
+ classNote:'C or better in each class. Sciences and nutrition must be from the last 7 years.',
+ classes:['BIOL& 241 – Anatomy and Physiology 1','BIOL& 242 – Anatomy and Physiology 2','BIOL& 260 – Microbiology','CHEM& 121 – Introduction to Chemistry','ENGL& 101 – English Composition 1','MATH& 146 – Introduction to Statistics','PSYC& 200 – Lifespan Psychology','NUTR& 101 – Nutrition','CMST& 220, 230 or 240 – Communications'],
+ submit:['Online nursing application','Official transcripts from every school','TEAS score, sent by ATI'],
+ after:['Background check','Vaccine records','American Heart Association BLS card','Nursing orientation']})
+wa('ADN|Lower Columbia College|Longview',{
+ eligibility:['2.8 GPA or higher in the required support classes','TEAS: 69% or higher in reading, 63.3% or higher in math, 45.8% or higher in science and 60% or higher in English','Current Washington or Oregon nursing assistant certification','Avant STAMP 4S language test, if English is not your first language'],
+ classNote:'C or better in each class. The page does not give a class number for each subject, so ask for the list.',
+ classes:['English composition','Statistics','General psychology','Lifespan psychology','General biology','Anatomy and physiology I and II','Microbiology','Chemistry','NUTR& 101 – Nutrition, 5 credits'],
+ also:['ENGL& 102 – English Composition II, or CMST& 220 – Public Speaking, 5 credits','Humanities, 10 credits','One diversity class, 4 credits or more'],
+ alsoNote:'You can take these before or after you are admitted.',
+ submit:['Nursing application','TEAS score','Transcripts and evaluation request','Nursing assistant proof'],
+ after:['Vaccine records and TB test','American Heart Association CPR card','First Aid card']})
+wa('Bridge|Lower Columbia College|Longview',{
+ eligibility:['Current, unencumbered Washington, Oregon or multistate LPN license','2.8 GPA or higher in the required support classes','TEAS: 69% or higher in reading, 63.3% or higher in math, 45.8% or higher in science and 60% or higher in English','Kaplan Fundamentals exam score of 58% or higher','For the online option: 1,000 hours of LPN work in the last three years'],
+ classNote:'C or better in each class. The page does not give a class number for each subject, so ask for the list.',
+ classes:['English composition','Statistics','General psychology','Lifespan psychology','General biology','Anatomy and physiology I and II','Microbiology','Chemistry','NUTR& 101 – Nutrition, 5 credits'],
+ also:['NURS 209 – Nursing Success, 2 credits, for the campus option','ENGL& 102 – English Composition II, or CMST& 220 – Public Speaking, 5 credits','Humanities, 10 credits','One diversity class, 4 credits or more'],
+ alsoNote:'Finish NURS 209 before your first clinical.',
+ submit:['LPN2RN application','TEAS and Kaplan scores','Transcripts and evaluation request','LPN license'],
+ after:['Vaccine records and TB test','American Heart Association CPR card']})
+wa('BSN|Northwest University|Kirkland',{
+ eligibility:['3.0 GPA or higher in the prerequisites','Acceptance to the university','Recorded interview, if you qualify','No entrance exam is listed'],
+ classNote:'2.7 or better in the four core classes marked below. When you apply, up to six classes may be unfinished, and only one of those can be core.',
+ classes:['SCIE 2203/1 – Human Anatomy and Physiology I with lab, 4 credits (core)','SCIE 2213/1 – Human Anatomy and Physiology II with lab, 4 credits (core)','SCIE 1213/1 – Survey of Organic and Biochemistry with lab, 4 credits (core)','PSYC 1013 – General Psychology, 3 credits (core)','SCIE 1333/1 – General Chemistry I with lab, 4 credits','SCIE 3104 – Microbiology, 4 credits','SCIE 2613 – Diet and Nutrition, 3 credits','MATH 1313 – Introduction to Statistics, 3 credits','PSYC 2563 – Lifespan Psychology, 3 credits','ENGL 1013 and ENGL 1023 – Composition I and II, 6 credits','COMM 1213 – Speech, 3 credits','One sociology class, 3 credits'],
+ also:['BIBL 1053 – The Christian Scriptures','THEO 1093 – Foundations of Christian Faith','THEO 2063 – God and Society','THEO 2293 – Christian Vocation','UNIV 1091 – Life Together','General electives, 2 credits'],
+ alsoNote:'The university lists these with the prerequisites. Ask which ones transfer students need.',
+ submit:['University application','Nursing application','Self-analysis essay'],
+ after:['Vaccine records and TB test']})
+const olyDocs=['Online nursing application and $37 fee','Reflective statement, two pages or less','Resume, two pages or less','Official transcripts and evaluation request, for other colleges']
+wa('ADN|Olympic College|Bremerton',{
+ eligibility:['No overall GPA is listed','No entrance exam','A nursing assistant certificate is recommended, not required'],
+ classNote:'2.0 or better in each class. Finish these three by March 31.',
+ classes:['ENGL& 101 – English Composition I','CHEM& 121 – Introduction to Chemistry','BIOL& 241 – Anatomy and Physiology I'],
+ also:['BIOL& 242 – Anatomy and Physiology II, by the end of spring','BIOL& 260 – Microbiology, by the end of summer','NURSE 151 – Dosage Calculations and NURSE 152 – Pharmacology, 2.2 or better, by the end of summer','PSYC& 100 or PSYC 102 – psychology'],
+ alsoNote:'Finish these before you start.',
+ submit:olyDocs})
+wa('Bridge|Olympic College|Bremerton',{
+ eligibility:['Current, unencumbered Washington LPN license','No overall GPA or entrance exam is listed'],
+ classNote:'2.0 or better in each class, finished by August 31. You get three tries, and the latest grade counts.',
+ classes:['ENGL& 101 – English Composition I','CHEM& 121 – Introduction to Chemistry','BIOL& 241 – Anatomy and Physiology I','BIOL& 242 – Anatomy and Physiology II','BIOL& 260 – Microbiology','PSYC& 100 – General Psychology, or PSYC& 102 – Psychology of Adjustment','NURSE 151 – Dosage Calculation and NURSE 152 – Pharmacology, 2.2 or better, or NURSE 150 in fall'],
+ submit:[...olyDocs,'Proof of your LPN license'],after:['Orientation']})
+wa('LVN|Olympic College|Bremerton',{
+ eligibility:['No overall GPA or entrance exam is listed'],
+ classNote:'2.0 or better in each class, finished by August 31.',
+ classes:['ENGL& 101 – English Composition I','PSYC& 100 – Introduction to Psychology','BIOL& 241 – Anatomy and Physiology I. CHEM& 121 and BIOL& 160 come first.'],
+ also:['BIOL& 242 – Anatomy and Physiology II. The page lists both 2.0 and 2.2, so aim for 2.2 or better.','NURSE 150 – Applied Pharmacology and Dosage Calculations, or both NURSE 151 and NURSE 152, 2.2 or better'],
+ alsoNote:'You need these to start, not to apply.',
+ submit:olyDocs})
+wa('BSN|Pacific Lutheran University|Lynnwood',{
+ eligibility:['3.0 GPA or higher overall','A bachelor’s degree in another field, or at least 60 semester credits','No entrance exam is listed'],
+ classNote:'B- or better in each class. Sciences must be from the last six years when you start.',
+ classes:['BIOL 205 – Human Anatomy and Physiology I with Lab, 4 credits','BIOL 206 – Human Anatomy and Physiology II with Lab, 4 credits','BIOL 201 – Intro to Microbiology with Lab, 4 credits','CHEM 105 – Chemistry of Life, 4 credits','PSYC 320 – Development Across the Lifespan, 4 credits','STAT 231 – Introductory Statistics, 4 credits','NURA 120 – Nutrition in Healthcare, 1 credit'],
+ submit:['The online application']})
+wa('BSN|Pacific Lutheran University|Tacoma',{
+ eligibility:['3.0 GPA or higher overall','3.0 GPA or higher in the prerequisites','From high school: 3.4 weighted GPA or higher','No entrance exam is listed'],
+ classNote:'2.5 (B-) or better in each class. Sciences must be from the last 6 years.',
+ classes:['BIOL 205 – Anatomy and Physiology I with lab','BIOL 206 – Anatomy and Physiology II with lab','CHEM 105 – Chemistry of Life (Organic and Biochemistry)','BIOL 201 – Microbiology with lab','PSYC 320 – Developmental Psychology: Lifespan','STAT 231, 232 or 233 – statistics','NURS 120 – Nutrition'],
+ submit:['The transfer or first-year application','Prerequisite Review Form, if a class is not on the school’s list'],
+ after:['Background check']})
+wa('ADN|Peninsula College|Port Angeles',{
+ eligibility:['3.0 GPA or higher across anatomy and physiology I and II, microbiology and chemistry','TEAS: 64% or higher overall, 69% or higher in reading, 63.3% or higher in math, 45.8% or higher in science and 60% or higher in English to earn points. You get two tries per cycle.','Join the college’s nursing application group first'],
+ classNote:'2.0 or better in each class, finished by spring quarter. The page names only these. The full list is in the college catalog.',
+ classes:['BIO 241L – Anatomy and Physiology I with lab','BIO 242L – Anatomy and Physiology II with lab','BIO 260L – Microbiology with lab','CHEM 121L – Chemistry with lab','Humanities, 10 credits','Other classes in the college catalog'],
+ submit:['Application, in the college’s online course','TEAS scores','Essay','Resume','Health care license, if you have one'],
+ after:['Vaccine records','Background check','American Heart Association CPR card']})
+const pierce=['CHEM& 121 – Introduction to Chemistry with lab','BIOL& 241 – Human A&P 1 with lab','BIOL& 242 – Human A&P 2 with lab','BIOL& 260 – Microbiology with lab','ENGL& 101 – English Composition I','PSYC& 200 – Lifespan Psychology']
+const pierceNote='3.0 (B) or better in each class. Classes do not expire. MATH& 146 – Introduction to Statistics is also required from January 2028.'
+const pierceDocs=['Pierce College application','Online nursing application','Official transcripts from other colleges','Resume, on the college’s template']
+wa('ADN|Pierce College District|Puyallup',{
+ eligibility:['No overall GPA or entrance exam is listed','A nursing assistant certificate is recommended, not required'],
+ classNote:pierceNote,classes:pierce,submit:pierceDocs})
+wa('Bridge|Pierce College District|Puyallup',{
+ eligibility:['Active, unencumbered Washington LPN license','No overall GPA or entrance exam is listed'],
+ classNote:pierceNote,classes:pierce,submit:[...pierceDocs,'LPN license, later in the process']})
+wa("Bridge|Saint Martin's University|Lacey",{
+ eligibility:['Unrestricted Washington LPN license','3.0 GPA or higher overall','3.0 GPA or higher in the prerequisite sciences','No entrance exam is listed'],
+ classNote:'B or better in the sciences. You may repeat one science class once. This program leads to a BSN.',
+ classes:['BIO 121 – Human Biology','BIO 228/328 – Human Anatomy and Physiology I','BIO 229/329 – Human Anatomy and Physiology II','BIO 251 – Microbiology for Applied Health','CHM 121 – Introduction to Chemistry','MTH 101 – Intermediate Algebra','MTH 201 – Introduction to Statistics','NUR 203 – Human Nutrition','PSY 101 – Introduction to Psychology','PSY 215 – Lifespan Development'],
+ submit:['The online application'],
+ after:['Background check and drug screen','Vaccine records']})
+wa('BSN|Seattle Pacific University|Seattle',{
+ eligibility:['Transfer students: 3.5 GPA or higher in the prerequisites','Current Seattle Pacific students: 2.85 GPA or higher','Four prerequisites finished when you apply, including two sciences','No TEAS'],
+ classNote:'C or better in each class. You may repeat up to two. The page gives science class numbers without names, and does not list all nine classes.',
+ classes:['Two of these sciences: BIO 2129, BIO 2130, BIO 3351, CHM 1310 or CHM 1360','Two more prerequisites from the school’s list'],
+ submit:['Nursing application','Short statement on why you chose nursing','Work or volunteer hours and awards from the last three years','One professional reference','Official transcripts, for transfer students']})
+wa('BSN|Seattle University|Seattle',{
+ eligibility:['3.0 GPA or higher overall','3.0 GPA or higher in the prerequisites','7 of the 10 prerequisites done by the end of fall, including math and one of microbiology or anatomy','90 quarter credits, or a transfer or bachelor’s degree','No entrance exam is listed'],
+ classNote:'2.0 or better in each class. Sciences and statistics must be from the last 5 years, and math, psychology and nutrition from the last 10. You may repeat up to two.',
+ classes:['MATH 1024 – College Algebra for Business, or Precalculus or higher','MATH 1210 – Statistics','BIOL 1100 – Introductory Biology','CHEM 1200 – Introductory Chemistry','BIOL 2200 – Anatomy and Physiology I','BIOL 2210 – Anatomy and Physiology II','BIOL 2100 – Microbiology','PSYC 1200 – Introductory Psychology','PSYC 3220 – Lifespan Growth and Development','NURS 3705 – Nutrition'],
+ submit:['The online application','Transcripts']})
+const shore=['ENGL& 101 or ENGL& 102 – English Composition','MATH& 146 – Intro to Statistics','PSYC& 200 – Lifespan Psychology','NUTR& 101 – Nutrition','CHEM& 121 – Intro to Chemistry','BIOL& 241 – Human Anatomy and Physiology I','BIOL& 242 – Human Anatomy and Physiology II','BIOL& 260 – Microbiology']
+wa('ADN|Shoreline Community College|Seattle',{
+ eligibility:['TEAS score of 70% or higher in each section, or NLN NEX RN score of 145 or higher, from the last year. The NEX counts only through fall 2027.','A CNA is not required, but the work earns points'],
+ classNote:'2.0 or better in each class. Sciences must be from the last 10 years.',
+ classes:shore,
+ submit:['Nursing application and $20 fee, in one sitting','TEAS or NEX score report','Proof of classes in progress','Course Equivalence Form and official transcripts, in step 2']})
+wa('Bridge|Shoreline Community College|Seattle',{
+ eligibility:['Current Washington LPN license','One year of LPN work','TEAS or NLN NEX score, starting with fall 2027. The passing score listed for RN applicants is 70% or higher in each TEAS section, or 145 or higher on the NEX.'],
+ classNote:'2.0 or better in each class. LPN applicants have no time limit on classes.',
+ classes:shore,
+ submit:['Nursing application and $20 fee, in one sitting','LPN license','Employment/Volunteer form','TEAS or NEX score report']})
+const skagit=['CHEM& 121 – Chemistry','BIOL& 160 – General Biology','BIOL& 241 – A&P I','BIOL& 242 – A&P II','BIOL& 260 – Microbiology','NUTR& 101 – Nutrition','ENGL& 101 – Composition I','MATH& 146 – Statistics','PSYC& 100 – General Psychology','PSYC& 200 – Developmental Psychology','Humanities, 9 to 10 credits','ENGL& 102 – Composition II, or a listed match such as CMST& 210. This one is strongly recommended.']
+wa('ADN|Skagit Valley College|Mount Vernon',{
+ eligibility:['3.0 GPA or higher in the science classes','3.0 GPA or higher in the general education classes','Active nursing assistant (NAC) license. A pending one does not count.','American Heart Association BLS card','No entrance exam is listed'],
+ classNote:'C or better in each class. Sciences must be from the last 10 years.',
+ classes:skagit,
+ submit:['Nursing application','Copy of your NAC license','Copy of your BLS card','Transcript evaluation, for other colleges. Allow four to six weeks.']})
+wa('Bridge|Skagit Valley College|Mount Vernon',{
+ eligibility:['Current, unencumbered Washington LPN license','The page does not list a separate GPA or exam for LPNs. Ask the school.'],
+ classNote:'LPNs need the same classes as RN students. For them, it is C or better in each class, with sciences from the last 10 years.',
+ classes:skagit})
+const ww=['BIOL& 160 – General Biology with lab','BIOL& 241 – Human A&P I','BIOL& 242 – Human A&P II','BIOL& 260 – Microbiology','CHEM& 121 – Intro to Chemistry','ENGL& 101 – English Composition I','MATH& 146 – Intro to Statistics','NUTR& 101 – Nutrition','PSYC& 100 – General Psychology','PSYC& 200 – Lifespan Psychology']
+const wwAlso=['ENGL& 102 or another communication class, 5 credits','Humanities, 10 credits']
+wa('ADN|Walla Walla Community College|Walla Walla',{
+ eligibility:['2.0 GPA or higher in your college classes','Nursing assistant certificate or finished class, by September 1','No entrance exam'],
+ classNote:'2.0 or better in each class, 5 credits each. Finish them before fall.',
+ classes:ww,also:wwAlso,alsoNote:'Finish these before your second year.',
+ submit:['NursingCAS application','College application','Official transcripts, sent to NursingCAS','“What If” report from your college account'],
+ after:['$200 deposit','Background check and drug screen','Vaccine records and TB test','BLS card']})
+wa('Bridge|Walla Walla Community College|Walla Walla',{
+ eligibility:['Washington or multistate LPN license','You finished nursing school in the last five years','2.0 GPA or higher in your college classes','No entrance exam is listed'],
+ classNote:'2.0 or better in each class, 5 credits each. A program change may affect this option, so ask first.',
+ classes:ww,also:wwAlso,alsoNote:'Finish these before your second year.',
+ submit:['NursingCAS application, LPN to RN choice','College application','Official transcripts','Proof of LPN work'],
+ after:['A meeting with the nursing office']})
+wa('BSN|Walla Walla University|College Place',{
+ eligibility:['3.0 GPA or higher overall','96 college credits by the start date','No entrance exam, per the nursing FAQ. An older page lists one, so ask.'],
+ classNote:'C or better in classes you still have to finish. Sciences must be from the last 5 years. The page gives subjects, not class numbers, so ask for the Transfer Course guide.',
+ classes:['Anatomy and Physiology','Chemistry','Microbiology','Nutrition','Psychology','English and general studies'],
+ submit:['University application','Nursing application','Essays','Official transcripts']})
+wa(['Richland','Spokane','Yakima'].map(c=>'BSN|Washington State University|'+c),{
+ eligibility:['3.0 GPA or higher overall','3.0 GPA or higher in the prerequisites','TEAS score of 70 or higher, from the last year','60 semester or 90 quarter credits'],
+ classNote:'C or better in each class. Up to three may be in progress when you apply. The page gives subjects, not class numbers.',
+ classes:['Human Anatomy and Physiology with labs, 8 semester or 10 quarter credits','Chemistry with labs, 8 semester or 10 quarter credits','Microbiology with lab, 4 semester or 5 quarter credits','Statistics, 3 semester or 4 quarter credits','Human Nutrition, 3 semester or 4 quarter credits','Human Growth and Development, 3 semester or 4 quarter credits','Introduction to Psychology, 3 semester or 4 quarter credits','Introduction to Sociology, 3 semester or 4 quarter credits'],
+ submit:['NursingCAS application','Official transcripts from every college','TEAS score','Contact details for references']})
+wa('ADN|Yakima Valley College|Yakima',{
+ eligibility:['2.5 GPA or higher in the prerequisites and supporting classes','TEAS from the last two years: 58.7% or higher overall, 69% or higher in reading, 63.3% or higher in math, 45.8% or higher in science and 60% or higher in English. Your last try counts.'],
+ classNote:'C or better in each class.',
+ classes:['CHEM& 121 – Introduction to Chemistry','MATH& 146 – Introduction to Statistics','BIOL& 160 – General Biology','BIOL& 241 – Human Anatomy and Physiology I','BIOL& 242 – Human Anatomy and Physiology II','BIOL& 260 – Microbiology','ENGL& 101 – English Composition I','ENGL 102 – English Composition II','NUTR& 101 – Human Nutrition','PSYC& 100 – General Psychology','PSYC& 200 – Lifespan Psychology'],
+ also:['Humanities, 10 credits','Communication, 5 credits'],alsoNote:'Finish these before the fifth quarter.',
+ submit:['Nursing application','Vaccine records, signed by a provider','Unofficial transcripts from every school','Health care license, if you claim points','BLS card, if you have one']})
 })()
 const requirementSections=[['eligibility','What you need to apply'],['classes','Classes you need','classNote'],['also','Other classes','alsoNote'],['submit','What to send in'],['after','After you are accepted']]
 const requirementsFor=i=>requirementLists[[rows[i][0],rows[i][3],rows[i][1],rows[i][2]].join('|')]
