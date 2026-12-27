@@ -2281,6 +2281,258 @@ wa('ADN|Yakima Valley College|Yakima',{
  classes:['CHEM& 121 – Introduction to Chemistry','MATH& 146 – Introduction to Statistics','BIOL& 160 – General Biology','BIOL& 241 – Human Anatomy and Physiology I','BIOL& 242 – Human Anatomy and Physiology II','BIOL& 260 – Microbiology','ENGL& 101 – English Composition I','ENGL 102 – English Composition II','NUTR& 101 – Human Nutrition','PSYC& 100 – General Psychology','PSYC& 200 – Lifespan Psychology'],
  also:['Humanities, 10 credits','Communication, 5 credits'],alsoNote:'Finish these before the fifth quarter.',
  submit:['Nursing application','Vaccine records, signed by a provider','Unofficial transcripts from every school','Health care license, if you claim points','BLS card, if you have one']})
+wa('BSN|University of Washington|Seattle',{
+ eligibility:['Three natural science classes with a 3.0 GPA or higher, or four with a 2.8 GPA or higher','2.0 GPA or higher in all college classes','100 hours of hands-on health care in one place, within three months, in the last year','90 quarter credits before you start','No entrance exam is listed'],
+ classNote:'2.0 (C) or better in each class. These are the school’s sample class numbers, and matching classes count. You need a 2.8 GPA or higher across the six natural science subjects to start.',
+ classes:['General chemistry, 5 to 10 credits: CHEM 120, 142, 152 or 162','Organic chemistry, 5 to 10 credits: CHEM 220 and 221, or CHEM 237, 238 and 239','Human anatomy, or anatomy and physiology I, 5 credits: NURS 301','Human physiology, or anatomy and physiology II, 5 credits: BIOL 118 and 119','General microbiology, 5 credits: MICROM 301 and 302','Nutrition, 4 credits: NUTR 200','Lifespan growth and development, 5 credits: NURS 201','Statistics, 3 to 4 credits: STAT 220, EDPSY 490 or QMETH 201','College math or logic, 4 to 5 credits: MATH 111, 120 or 124, or PHIL 115 or 120','English composition, 5 credits: ENGL 111, 121 or 131','One more writing class, 3 to 5 credits','Social science, 10 more credits','Arts and humanities, 15 credits'],
+ submit:['Nursing application','Official transcripts from every college','Essays','One recommendation form','Descriptions of your health care, work and volunteer experience']})
+const tcc=['ENGL& 101 – English Composition I, B or better','CHEM& 121 – Introduction to Inorganic Chemistry, or CHEM& 161 – General Chemistry with lab I, B or better','BIOL& 241 – Human Anatomy and Physiology I, B or better','BIOL& 242 – Human Anatomy and Physiology II, B or better','BIOL& 260 – General Microbiology, B or better','PSYC& 200 – Lifespan Psychology, B or better','PSYC& 100 – General Psychology, C or better','BIOL& 160 – General Cell Biology, or BIOL& 211 or 222, C or better','MATH& 146 – Statistics, C or better','NUTR& 101 – Nutrition, C or better','ENGL& 102, 103 or 235 – English, C or better','CMST& 101, 210, 220 or 240 – communication, C or better','Humanities, 5 credits, C or better']
+const tccNote='Finish all 13 by the deadline. Classes do not expire, and you can retake them.'
+wa('ADN|Tacoma Community College|Tacoma',{
+ eligibility:['No overall GPA or entrance exam is listed','Health care experience is not required, but a license can earn points'],
+ classNote:tccNote,classes:tcc,
+ submit:['Nursing application','Unofficial transcripts from every college','Official transcripts from other colleges','Proof for points you claim, such as a license']})
+wa('Bridge|Tacoma Community College|Tacoma',{
+ eligibility:['Active, unencumbered LPN license','No overall GPA or entrance exam is listed'],
+ classNote:tccNote,classes:tcc,
+ submit:['Nursing application','LPN license','Unofficial transcripts from every college','Official transcripts from other colleges']})
+wa("BSN|Saint Martin's University|Lacey",{
+ eligibility:['3.0 GPA or higher overall','3.0 GPA or higher in the prerequisite sciences','From high school: three years of science, one with a lab, and math through algebra, with B or better','No entrance exam is listed'],
+ classNote:'B or better in each class. You may repeat one science class once.',
+ classes:['BIO 141 – Biology with lab, 4 credits','BIO 228/328 – Human Anatomy and Physiology I with lab, 4 credits','BIO 229/329 – Human Anatomy and Physiology II with lab, 4 credits','BIO 251 – Microbiology for Applied Health with lab, 4 credits','CHM 121 – Introduction to Chemistry with lab, 4 credits','MTH 101 – Intermediate Algebra, 3 credits, or placement','MTH 201 – Introduction to Statistics, 3 credits','NUR/EXS 203 – Human Nutrition, 3 credits','PSY 215 – Lifespan Development, 4 credits'],
+ submit:['Saint Martin’s application with the nursing questions','Transcripts from every college','Resume, for transfer students','Two letters of recommendation, for transfer students'],
+ after:waAfter})
+wa('ADN|Seattle Central College|Seattle',{
+ eligibility:['TEAS adjusted total score of 75% or higher, from the last 24 months. Scores are not rounded.','Active Washington nursing assistant (NA-C) certification','No overall GPA is listed'],
+ classNote:'2.5 or better in each class, 5 credits each, finished before you apply.',
+ classes:['BIOL& 160 – General Biology','BIOL& 241 – Human Anatomy and Physiology 1','BIOL& 242 – Human Anatomy and Physiology 2','BIOL& 260 – Microbiology','CHEM& 121 – Introduction to Chemistry','MATH& 146 – Introduction to Statistics','ENGL& 101 – English Composition','PSYC& 100 – General Psychology','PSYC& 200 – Lifespan Psychology'],
+ also:['ENGL& 102 – English Composition II','HUM 105 – Intercultural Communications','PHIL 102, 110 or 111 – humanities'],alsoNote:'Finish these by the end of the fifth quarter.',
+ submit:['Online nursing application','Transcript evaluation, for other colleges. Allow up to 10 weeks.','Criminal History Disclosure form','TEAS score','Nursing assistant certification'],
+ after:[...waAfter,'Health insurance']})
+wa('ADN|South Puget Sound Community College|Olympia',{
+ eligibility:['No overall GPA or entrance exam is listed'],
+ classNote:'Each class is 5 credits.',
+ classes:['BIOL& 241 – Human A & P 1, B+ or better','BIOL& 242 – Human A & P 2, B+ or better','BIOL& 260 – Microbiology, B or better','CHEM& 121 – Introduction to Chemistry, B or better','ENGL& 101 – English Composition I, B or better','MATH& 146 – Introduction to Statistics, B or better','PSYC& 200 – Lifespan Psychology, B or better'],
+ submit:['College application','Nursing Program Application and $35 fee','Unofficial transcripts'],
+ after:['Official transcripts','Vaccine records','Background check']})
+wa('ADN|Spokane Community College|Spokane',{
+ eligibility:['3.0 GPA or higher in these classes','Seven-hour Washington HIV and bloodborne pathogens class','No entrance exam is listed'],
+ classNote:'2.5 or better in each class. The highest grade counts. Sciences and statistics must be from the last ten years. This is from an older college document, so ask for current rules.',
+ classes:['BIOL 160 – General Biology with Lab','BIOL 241 – Human Anatomy and Physiology','BIOL 242 – Human Anatomy and Physiology','BIOL 260 – Microbiology','CHEM 121 – Intro to Chemistry with Lab','ENGL 101 – English Composition','MATH 146 – Introduction to Stats','PSYC 100 – General Psychology','PSYC 200 – Lifespan Psychology'],
+ also:['CMST 227 – Intercultural Communication','ENGL 102 – Composition II','HUM 101 – Intro to Humanities, or another listed humanities class'],alsoNote:'Finish these before you start the program.',
+ submit:['Signed admission requirements form'],
+ after:waAfter})
+wa('LVN|Spokane Community College|Spokane',{
+ eligibility:['The document we could open shows only how points are scored. Ask the college for its GPA and exam rules.'],
+ classNote:'These three classes count for points. Ask for the full class list.',
+ classes:['BIOL 241 – Anatomy and Physiology 1','BIOL 242 – Anatomy and Physiology 2','PSYC 100 – General Psychology'],
+ submit:['Points worksheet','Proof of work or volunteer hours, if you claim points']})
+wa('ADN|Wenatchee Valley College|Wenatchee',{
+ eligibility:['TEAS, with a minimum score in each subject. The page does not list the scores.','Nursing assistant class certificate, or a current Washington NA-C license','Age 18 by the first day'],
+ classNote:'C or better in each class. The class list is in the college’s prerequisites document, which we could not open.',
+ classes:['See “ADN Prerequisites” on the nursing admission page'],
+ submit:['Nursing application','TEAS score report with your name','Nursing assistant proof','Official transcripts from other colleges']})
+// Idaho
+const idh=(name,lists)=>need([].concat(name).map(n=>'ID|'+n),lists)
+idh('LVN|College of Western Idaho|Nampa',{
+ eligibility:['Kaplan Nursing Admissions Exam score above 60%, from the last five years. You get two tries a year.','A CNA is not required, but it can earn points','No minimum GPA is listed'],
+ classNote:'C or better in each class. Math and sciences must be from the last seven years.',
+ classes:['HLTH 101 – Medical Terminology','GEM 3 – Mathematical Ways of Knowing','One science choice: BIOL 127 – Human Structure and Function with lab','Or BIOL 226, BIOL 227 and BIOL 228 with labs','Or MMBS 111, BIOL 227 and BIOL 228 with labs'],
+ also:['ENGL 101 – English','PSYC 101 – psychology'],alsoNote:'You need these to graduate. Finishing them early earns points.',
+ submit:['Signed application, in a sealed envelope','Kaplan results','Copies of certificates, if you have any','In-Progress Course Verification form, if you are still in a class'],
+ after:['Background check']})
+idh('ADN|College of Western Idaho|Nampa',{
+ eligibility:['Kaplan Nursing Admissions Exam. No passing score is listed. It is worth up to 10 points.','Two professional references','No minimum GPA is listed. Math and science grades earn points.'],
+ classNote:'You do not have to finish these to apply. Each one finished or in progress earns points.',
+ classes:['GEM 3 – math','BIOL 227 and 227L – Human Anatomy and Physiology I with lab','BIOL 228 and 228L – Human Anatomy and Physiology II with lab','MMBS 111 – Introductory Microbiology, or MMBS 250 – General Microbiology, with lab','ENGL 101 – Writing and Rhetoric I','ENGL 102 – Writing and Rhetoric II','PHIL 103 – Introduction to Ethics, or PHIL 123 – Artificial Intelligence and Ethics','PSYC 101 – Introduction to Psychology','SOC 101 – Introduction to Sociology','One global class: HLTH 280, HLTH 115 or MMBS 106'],
+ submit:['Application, in a sealed envelope','Kaplan results','Two professional references','Copies of certificates, if you have any']})
+idh('BSN|Boise State University|Boise',{
+ eligibility:['2.5 GPA or higher in all college classes','3.0 GPA or higher in the classes marked “3.0 group”','An interview','No entrance exam is listed'],
+ classNote:'C or better in each class.',
+ classes:['ENGL 101 – Introduction to College Writing','ENGL 102 – Introduction to College Writing and Research','PSYC 101 – General Psychology','BIOL 227 – Human Anatomy and Physiology (3.0 group)','BIOL 228 – Human Anatomy and Physiology II (3.0 group)','CHEM 101 and 101L – Essentials of Chemistry, or CHEM 111 and 111L – General Chemistry (3.0 group)','HLTH 207 – Nutrition (3.0 group)','MATH 153 – Statistical Reasoning, or MATH 254 – Introduction to Statistics (3.0 group)'],
+ also:['BIOL 205 – Introductory Microbiology','HLTH 300 – Pathophysiology','SOC 101, SOC 102, SOC 230, SOCWRK 101 or HLTH 110'],alsoNote:'These can be in progress when you apply.',
+ submit:['Nursing application and $20 fee'],
+ after:['Intent to Enroll form and $100 fee','Background check and drug and alcohol test','Final transcripts']})
+idh('BSN|Brigham Young University-Idaho|Rexburg',{
+ eligibility:['You must already be a student at the university','3.4 GPA or higher in the core classes','3.0 GPA or higher overall','No TEAS is listed'],
+ classNote:'The core classes can be in progress when you apply. The page gives class numbers without names.',
+ classes:['CHEM 101 and 101L – chemistry with lab, C- or better','BIO 264 and 264L – anatomy and physiology with lab, B- or better','BIO 265 and 265L – anatomy and physiology with lab, B- or better'],
+ also:['NURS 105. From spring 2027, PUBH 240 replaces it.','MATH 221B','NUTR 150','BIO 381','BIO 221','BIO 222'],alsoNote:'C- or better in each one, finished before you start.',
+ submit:['Online application form','Vaccine records and TB blood test','Physical exam form','American Heart Association BLS card','Photo','Resume','Two recommendations, one personal and one professional','Unofficial transcripts'],
+ after:['Ten-panel drug test']})
+idh('ADN|Carrington College|Boise',{
+ eligibility:['TEAS combined score of 58% or higher','Current Idaho LPN license, or a multistate license that includes Idaho','Age 18 or older','Current CPR card'],
+ classNote:'In Boise, this program is only for LPNs. We found no prerequisite classes listed, so ask an advisor to confirm.',classes:['No prerequisite classes listed']})
+idh('LVN|Carrington College|Boise',{
+ eligibility:['TEAS combined score of 53% or higher','Age 18 or older','Current CPR card'],
+ classNote:'We found no prerequisite classes listed for this program. Ask an advisor to confirm.',classes:['No prerequisite classes listed'],
+ after:['Background check and drug screen']})
+const ceiAfter=['American Heart Association BLS card','QuantiFERON TB blood test','Health insurance','Orientation and a one-day bootcamp']
+idh('ADN|College of Eastern Idaho|Idaho Falls',{
+ eligibility:['3.0 GPA or higher in the prerequisites','One of these: TEAS 62% or higher, ACT 22 or higher, or SAT 1100 or higher','Current CNA, LPN license, or NUR 101 with C+ or better'],
+ classNote:'C+ or better in each class. Science must be from the last 5 years and math from the last 10. These rules are from the January 2025 guide.',
+ classes:['ENGL 101 – Writing and Rhetoric 1, 3 credits','MATH 153 – Statistical Reasoning, 3 credits','PSYC 101 or SOC 101 – psychology or sociology, 3 credits','BIO 227 – Anatomy and Physiology 1 with lab, 4 credits','MICRO 111 – Intro to Microbiology with lab, 4 credits'],
+ also:['ENGL 102 – Writing and Rhetoric 2, 3 credits','COMM 101 – Fundamentals of Oral Communication, 3 credits','BIO 228 – Anatomy and Physiology 2 with lab, 4 credits','ENGL 175 – Literature and Ideas, or another arts class, 3 credits'],alsoNote:'You need these only for the alternative schedule.',
+ submit:['Nursing application','Background check','One signed recommendation letter from an employer','TEAS, ACT or SAT score','Vaccine records','Physical exam form','CNA or LPN proof'],
+ after:ceiAfter})
+idh('LVN|College of Eastern Idaho|Idaho Falls',{
+ eligibility:['2.5 high school GPA or higher, or college GPA if you have six or more credits','One of these: TEAS 60% or higher, ACT 22 or higher, or SAT 1100 or higher','High school diploma or GED','Age 18 by the second semester'],
+ classNote:'The guide lists no required classes. These rules are from the December 2024 guide.',classes:['NUR 101 or a CNA is recommended, not required'],
+ submit:['Nursing application','Background check','Vaccine records','Physical exam form','TEAS, ACT or SAT score'],
+ after:['American Heart Association or Red Cross BLS card','QuantiFERON TB blood test','Health insurance','Orientation and a one-day bootcamp']})
+const csiAfter=['Physical exam','American Heart Association BLS card','Vaccine records and TB test','Health insurance','Orientation in person']
+idh('ADN|College of Southern Idaho|Twin Falls',{
+ eligibility:['3.0 GPA or higher in the prerequisites','TEAS score of 58.7% or higher, from the last six months. You get three tries, two weeks apart.','Current CNA','Age 18 or older','Current student at the college'],
+ classNote:'C or better in each class. Math and science must be from the last five years.',
+ classes:['BIOL 227 – Human Anatomy and Physiology 1 with lab','ALLH 220 – Fundamentals of Nutrition','MATH 143 – Precalculus I: Algebra, or MATH 254 – Statistical Reasoning','PSYC 101 – Introduction to Psychology','One general education speech class (COMM)'],
+ submit:['Online program application','Copy of your CNA','Unofficial transcripts','TEAS score report'],after:csiAfter})
+idh('LVN|College of Southern Idaho|Twin Falls',{
+ eligibility:['2.5 GPA or higher in prerequisites you have finished','TEAS score of 58.7% or higher, from the last six months. You get three tries, two weeks apart.','Current CNA, or NURP 103 – Introduction to Practical Nursing'],
+ classNote:'C or better in each class. Math and science must be from the last five years.',
+ classes:['MATH 123 – Math in Modern Society. Required from fall 2027.','BIOL 105 and 105L – Human Structure and Function with lab','ENGL 101 – English Composition','PSYC 101 – General Psychology','NURP 103 – Introduction to Practical Nursing. Required for everyone from fall 2027.'],
+ submit:['Online program application','Copy of your CNA','Unofficial transcripts','TEAS score report'],after:['Background check',...csiAfter]})
+const unitekId={
+ eligibility:['Age 17 or older','High school diploma or GED','A passing score on the entrance exam. The school does not list the exam or the score.','An interview with admissions'],
+ classNote:'The school’s pages list no prerequisite classes. Ask the campus to confirm.',classes:['No prerequisite classes listed'],
+ submit:['The online application','Proof of high school completion','Valid ID','Social Security number or tax ID number']}
+idh(['BSN|Unitek College of Nursing|Boise','BSN|Unitek College of Nursing|Idaho Falls','LVN|Unitek College of Nursing|Boise','LVN|Unitek College of Nursing|Idaho Falls'],unitekId)
+idh('MSN|Unitek College of Nursing|Boise',{
+ eligibility:['The school’s page says this program has stopped taking new students, but it also lists a next start date. Call before you plan on it.','A bachelor’s degree in another field','HESI, unless your college GPA is 3.0 or higher. No passing score is listed.'],
+ classNote:'The page asks for prerequisite classes but does not name them.',classes:['Ask the school for the class list'],
+ submit:['The online application','Transcripts for your bachelor’s degree and prerequisites']})
+idh('ADN|Idaho State University|Pocatello',{
+ eligibility:['TEAS from the last 12 months. No passing score is listed. You get two tries, 30 days apart.','No minimum GPA is listed. GPA counts in the ranking.'],
+ classNote:'C or better in each class. The page suggests three semesters.',
+ classes:['ENGL 1101 – Writing and Rhetoric I, 3 credits','ENGL 1102 – Writing and Rhetoric II, 3 credits','COMM 1101 – Fundamentals of Oral Communication, 3 credits','BIOL 2227 – Human Anatomy and Physiology 1 with lab, 4 credits','BIOL 2228 – Human Anatomy and Physiology 2 with lab, 4 credits','PSYC 1101 – Introduction to Psychology, 3 credits','NTD 2239 – Nutrition, or NTD 3340, 3 credits','MATH 1153 – Statistical Reasoning, 3 credits','HO 2208 – Introduction to Pathology, or BIOL 2229 – Introduction to Pathobiology, 3 credits','One more social science class, not psychology, 3 credits, D- or better'],
+ submit:['Online application and $35 fee','Application checklist','Advising Signature Form','Proof of direct patient care experience, if you have it','TEAS score']})
+idh('LVN|Idaho State University|Pocatello',{
+ eligibility:['2.0 GPA or higher overall','TEAS from the last 12 months. No passing score is listed. You get two tries, 30 days apart.','Current CNA card, or military medic record','Current CPR card'],
+ classNote:'C or better in each class. The page gives class numbers without names.',
+ classes:['HO 1111, or BIOL 2227 and BIOL 2228 with labs – anatomy and physiology','ENGL 1101 – English composition','LLIB 1115 – library class','Online dosage calculation math class'],
+ submit:['Online application and $35 fee','Application checklist','Advising Signature Form','Proof of direct patient care experience, if you have it','TEAS score']})
+const lcRule=['2.5 GPA or higher in all college classes','2.75 GPA or higher in anatomy, chemistry, microbiology and statistics','No entrance exam'],lcClasses=['Anatomy and Physiology I with lab','Anatomy and Physiology II with lab','Chemistry with lab','Microbiology with lab','Statistics','Nutrition','Written and oral communication']
+const lcNote='C or better in each class. The page gives subjects, not class numbers.'
+idh('BSN|Lewis-Clark State College|Lewiston',{
+ eligibility:[...lcRule,'A nursing assistant class or LPN license, by August 1 for fall or January 1 for spring'],
+ classNote:lcNote+' Classes have no age limit.',classes:lcClasses,
+ submit:['NursingCAS application and $65 fee','Official transcripts from every college'],after:['Background check','Health records']})
+idh('Bridge|Lewis-Clark State College|Lewiston',{
+ eligibility:['Active, unencumbered LPN or LVN license',...lcRule.slice(0,2),'No entrance exam is listed'],
+ classNote:lcNote+' This program leads to a BSN.',classes:lcClasses.slice(0,6),
+ submit:['NursingCAS application and $65 fee','Official transcripts from every college'],after:['Background check','Health records']})
+idh("ADN|North Idaho College|Coeur D'alene",{
+ eligibility:['3.0 GPA or higher in the degree classes','TEAS adjusted score of 58.7% or higher'],
+ classNote:'C or better in each class.',
+ classes:['ENGL-101 – English','BIOL-227 – anatomy and physiology I','PSYC-101 – psychology','COMM-101 – communication','One college math class that meets degree rules'],
+ submit:['College application','Nursing program application','Official college transcripts','TEAS results'],after:['Background check']})
+idh("LVN|North Idaho College|Coeur D'alene",{
+ eligibility:['2.5 GPA or higher in the program classes','TEAS results. No passing score is listed.','Current CNA from any state'],
+ classNote:'C or better in each class. Lab science and medical terminology must be from the last seven years.',
+ classes:['CAOT-179 – Medical Terminology','PHAR-150 – Introduction to Pharmacology','ENGL-101 – English Composition','MCTE-102 – Computational Skills for Allied Health','BIOL-175 – Human Biology','PSYC-101 – Introduction to Psychology'],
+ submit:['Practical nursing application','CNA certificate','TEAS results'],after:['Background check']})
+idh('BSN|Northwest Nazarene University|Nampa',{
+ eligibility:['3.0 GPA or higher','A meeting with a nursing advisor','Age 18 to start','No entrance exam is listed'],
+ classNote:'C or better in each class.',
+ classes:['BIOL2010 and 2010L – Human Anatomy and Physiology I with lab, 4 credits','BIOL2030 and 2030L – Human Anatomy and Physiology II with lab, 4 credits','BIOL2420 and 2420L – Microbiology with lab, 4 credits','BIOL3820 – Pathophysiology, 3 credits','MATH2240, or PSYC3640 with PSYC2245L – statistics, 3 to 4 credits','PSYC2100 – Lifespan Development, 3 credits. This one is strongly recommended.'],
+ submit:['University application','BSN application, after your advisor approves','Unofficial transcripts, then official ones','Background check']})
+// Alaska
+const ak=(name,lists)=>need([].concat(name).map(n=>'AK|'+n),lists)
+const uaaAfter=['Vaccine records','BLS card','Background check and drug screen','Health insurance']
+ak('ADN|University of Alaska Anchorage|Anchorage',{
+ eligibility:['2.0 GPA or higher in the prerequisites','TEAS overall score of 58.7 or higher, from the last 36 months. The highest score counts.','Kira video interview'],
+ classNote:'C or better in each class by the deadline.',
+ classes:['BIOL A111 – Anatomy and Physiology I with lab','WRTG A111 – Writing Across Contexts','PSY A150 – Lifespan Development','MATH A105 – Intermediate Algebra, or high school algebra with an ALEKS score of 55 or higher','CHEM 054 or higher, or high school chemistry with C or better'],
+ also:['BIOL A112 and A112L – Anatomy and Physiology II with lab','BIOL A240 and A240L – Introductory Microbiology for Health Sciences with lab','WRTG A211, A212, A213, A214 or A2W – writing','COMM A111, A235, A237 or A241 – communication'],alsoNote:'Finish these by the start of the program.',
+ submit:['NursingCAS application','TEAS score','Kira interview'],after:uaaAfter})
+ak(['Anchorage','Fairbanks'].map(c=>'BSN|University of Alaska Anchorage|'+c),{
+ eligibility:['3.0 GPA or higher in the prerequisites','TEAS overall score of 58.7 or higher, from the last 36 months. The highest score counts.','Kira video interview'],
+ classNote:'C or better in each class by the deadline.',
+ classes:['BIOL A111 and A111L – Anatomy and Physiology I with lab','BIOL A112 and A112L – Anatomy and Physiology II with lab','CHEM A103 – Intro General Chemistry','CHEM A104 – Intro to Organic and Biochemistry','WRTG A111 – Writing Across Contexts','WRTG A211, A212, A213, A214 or A2W – writing','PSY A150 – Lifespan Development','MATH A121 or MATH A151, or an ALEKS score of 65 or higher','PHIL A101, PHIL A201 or ENGL A120 – reasoning'],
+ also:['BIOL A240 and A240L – Microbiology with lab','PHIL A301, A302 or A305 – ethics','DN A203 – Nutrition for Health Sciences','STAT A200 – statistics'],alsoNote:'Finish these by the start of the program.',
+ submit:['NursingCAS application','TEAS score','Kira interview'],after:uaaAfter})
+const apu=['HS 20500 – Culturally Safe Healthcare: Inquiry and Practice. Take this one at the university.','SC 16100 – Principles of Biology I','SC 17000 – Principles of Chemistry I','SC 26000 – Human Anatomy and Physiology I','SC 26200 – Human Anatomy and Physiology II','MT 11000 – Algebra for Health Sciences','PY 21500 – Lifespan Human Development','WRIT 10100 – Writing and Research I: Argumentation']
+ak('ADN|Alaska Pacific University|Anchorage',{
+ eligibility:['2.5 GPA or higher overall','3.0 GPA or higher in the prerequisites','An interview, if you are selected','No entrance exam is listed'],
+ classNote:'C or better in each class, from the last 10 years, 4 credits each. Finish them by the deadline.',classes:apu,
+ submit:['University application and fee','Official college transcripts','High school transcript, if you have under 24 college credits','Cover letter','Resume','Prerequisite course inventory']})
+ak('Bridge|Alaska Pacific University|Anchorage',{
+ eligibility:['Unencumbered Alaska LPN license','2.5 GPA or higher overall','High school diploma or GED','You finished an accredited practical nursing program','No entrance exam is listed'],
+ classNote:'C or better in each class, from the last 10 years, 4 credits each.',classes:apu,
+ also:['NUR 11500 – LPN to RN Transition'],alsoNote:'Take this after you get in, before nursing classes.',
+ submit:['Online application','Official transcripts from every school','High school transcript, if you have under 24 college credits','Cover letter','Resume','Your first choice of clinical site']})
+ak('LVN|Alaska Pacific University|Anchorage',{
+ eligibility:['2.5 GPA or higher overall','Health care experience, such as CNA, medical assistant, health aide, EMT or paramedic','An interview','No entrance exam is listed'],
+ classNote:'C or better in each class, from the last 10 years.',
+ classes:['HS 20500 – Culturally Safe Healthcare, 4 credits','SC 26000 – Human Anatomy and Physiology with lab, 4 credits'],
+ submit:['Application and $35 fee','College transcripts','High school transcript, if you have under 24 college credits','Proof of health care experience']})
+ak('LVN|UAF Community and Technical College|Fairbanks',{
+ eligibility:['An interview','No minimum GPA or entrance exam is listed'],
+ classNote:'You do not take these first. You need to place into them.',
+ classes:['WRTG F111X – college writing placement','MATH F105 – math placement'],
+ submit:['LPN program application','Vaccine records and two-step TB test','American Heart Association CPR and first aid cards','Alaska State Troopers background check']})
+// Hawaii
+const hi=(name,lists)=>need([].concat(name).map(n=>'HI|'+n),lists)
+hi('ADN|Kapiʻolani Community College|Honolulu',{
+ eligibility:['2.5 GPA or higher in the prerequisites and co-requisites, not counting chemistry','TEAS adjusted total score of 65% or higher, from the last 3 years, taken at a testing center. An internal checklist on the form mentions 78%, so ask.','2.0 GPA or higher at the college, if you study there'],
+ classNote:'C or better in each class. There is no time limit. The form gives class numbers without names.',
+ classes:['PHYL 141 with lab – anatomy and physiology I','PHYL 142 with lab – anatomy and physiology II','MICR 130 – microbiology','Chemistry: one year in high school, or one 3-credit college class','ENG 100 – English','MATH 100 or higher – math','HDFS 230 – human development','PSY 100 or ANTH 200 – psychology or anthropology'],
+ also:['PHRM 203 – General Pharmacology','One humanities class'],alsoNote:'These are co-requisites.',
+ submit:['UH System Application Form','TEAS score profile, plus the official report from ATI','Transcripts, with prerequisites highlighted','“MyPlan” essay','Stamped envelope addressed to you']})
+hi('LVN|Kapiolani Community College|Honolulu',{
+ eligibility:['2.5 GPA or higher in the prerequisites','2.0 GPA or higher at the college, if you study there','TEAS, taken at a testing center. No passing score is listed on the page.','Hawaii-approved nurse aide class of 135 hours or more, or nurse aide work'],
+ classNote:'C or better in each class. Sciences must be from the last five years. The full list is in the college’s PRCN Curriculum PDF.',
+ classes:['ZOOL/PHYL 141 – Human Anatomy and Physiology I','ZOOL/PHYL 142 – Human Anatomy and Physiology II','PHRM 203 – General Pharmacology','English','Math','Medical terminology, 15 hours'],
+ submit:['UH System Application Form','Application checklist for the PRCN program','TEAS score','Nurse aide proof']})
+const hcc=['PHYL 141 and 141L – Human Anatomy and Physiology I with lab, 4 credits','PHYL 142 and 142L – Human Anatomy and Physiology II with lab, 4 credits','MICR 130 – Microbiology, 3 credits','MICR 140L – Microbiology Lab, 1 to 2 credits','ENG 100 – Composition I, 3 credits','HDFS 230 – Human Development, 3 credits','MATH 100 – Survey of Mathematics or higher, 3 credits. MATH 120 does not count.']
+const hccRule=['2.0 GPA or higher overall','TEAS adjusted score of 58.7% or higher'],hccDocs=['Intent to Apply application and checklist','Transcripts, with prerequisites highlighted','Point Allocation Worksheet','Printed TEAS scores']
+hi('ADN|Hawaii Community College|Hilo',{
+ eligibility:hccRule,classNote:'C or better in each class, finished by the end of spring. C- does not count. The GPA and exam rules are from the 2025-26 guide.',classes:hcc,submit:hccDocs})
+hi('LVN|Hawaiʻi Community College|Hilo',{
+ eligibility:hccRule,classNote:'C or better in each class, finished by the end of spring. C- does not count. The 2025-26 guide does not name the practical nursing classes.',
+ classes:['Ask the college for the practical nursing class list'],submit:hccDocs})
+hi('BSN|Chaminade University of Honolulu|Honolulu',{
+ eligibility:['2.75 GPA or higher from every college','16 or more college credits','No entrance exam is listed'],
+ classNote:'C or better in each class. These rules are for transfer students. The page gives subjects, not class numbers.',
+ classes:['Math 100 or higher. Statistics does not count.','Chemistry','Biology'],
+ submit:['Online application and $50 fee','Official transcripts from every college','Nursing Acknowledgement Form'],after:['$200 deposit']})
+hi('BSN|Hawaii Pacific University|Kaneohe',{
+ eligibility:['3.0 GPA or higher in all college classes','3.0 GPA or higher in the prerequisites','TEAS overall score of 70% or higher, from the last two years. You get three tries, 14 days apart.'],
+ classNote:'C or better in each class. Up to two may be in progress. These are the competitive rules for transfer and current students.',
+ classes:['BIOL 2030 and 2031 – Anatomy and Physiology I with lab','BIOL 2032 and 2033 – Anatomy and Physiology II with lab','BIOL 2040 and 2041 – Microbiology with lab','CHEM 1000 – Introduction to Chemistry','MATH 1123 – Statistics'],
+ submit:['Two professional recommendation letters','Personal statement','Official transcripts from other colleges','TEAS score']})
+hi(['ADN','LVN'].map(t=>t+'|Kauai Community College|Lihue'),{
+ eligibility:['2.75 GPA or higher in the prerequisites','TEAS level of Proficient or higher in every section'],
+ classNote:'C or better in each class. C- does not count.',
+ classes:['ENG 100 – Composition I, 3 credits','MATH 100, or another FQ math class, 3 credits','PHYL 141 and 141L – Human Anatomy and Physiology I with lab, 4 credits','PHYL 142 and 142L – Human Anatomy and Physiology II with lab, 4 credits','MICR 130 – General Microbiology, 3 credits','HDFS 230 – Human Development, 3 credits','NURS 212 – Pathophysiology, 3 credits','One Cultural Environment class, 3 credits, for the RN degree only']})
+hi('BSN|University of Hawaii at Hilo|Hilo',{
+ eligibility:['2.7 GPA or higher in all college classes','3.0 GPA or higher in the natural sciences','TEAS score of 70% or higher, from the last year. You get up to three retakes, two weeks apart.'],
+ classNote:'C or better in each class. Classes you took more than twice do not count. The page gives class numbers without names.',
+ classes:['CHEM 141','BIOL 243 and 243L','BIOL 244 and 244L','BIOL 275 and 275L','NURS 203','NURS 348'],
+ also:['General education classes'],alsoNote:'You can have up to 16 credits left, with up to 8 of them in science.',
+ submit:['UH Hilo application, or Change of Program form','Nursing application form','TEAS reports for every try']})
+hi('BSN|University of Hawaii at Manoa|Honolulu',{
+ eligibility:['3.0 GPA or higher in all college classes','3.0 GPA or higher in the prerequisites','TEAS overall score of 78% or higher, from the last 3 years','Two of these TEAS scores: 83.3% or higher in reading, 86.7% or higher in math, 66.7% or higher in science, 80% or higher in English'],
+ classNote:'32 credits. You need 16 done when you apply, including anatomy and physiology and microbiology. Finish the rest by August 1.',
+ classes:['PHYL 141 and 141L – Human Anatomy and Physiology with lab, 4 credits, B or better','PHYL 142 and 142L – Human Anatomy and Physiology with lab, 4 credits, B or better','MICR 130 – General Microbiology, 3 credits, B or better','Quantitative Reasoning (FQ), 3 credits, B or better','CHEM 151, 152, 161 or 162, or BIOC 141, 244 or 341, 3 credits, C or better','Written Communication (FW), 3 credits, C or better','COMG 151 or COMG 251 – Public Speech, 3 credits, C or better','PSY 100 – Survey of Psychology, 3 credits, C or better','HDFS 230 – Human Development, 3 credits, C or better','Global and Multicultural Perspectives (FG), 3 credits, C or better'],
+ submit:['University application and $70 fee','NursingCAS application','Official transcripts from colleges outside UH','Official TEAS profile for every try','Personal statement with four short answers','Resume']})
+hi('BSN|University of Hawaii Maui College|Kahului',{
+ eligibility:['TEAS level of Proficient or higher','No minimum GPA is listed. GPA breaks ties.'],
+ classNote:'Anatomy, physiology and microbiology must be from the last 10 years. The page gives class numbers without names, and no minimum grade.',
+ classes:['ENG 100 – English, 3 credits','MATH 100, 103 or 115 – math, 3 credits','HDFS 230 or PSY 240 – human development, 3 credits','PHYL 141 and 141L – anatomy and physiology I with lab, 4 credits','PHYL 142 and 142L – anatomy and physiology II with lab, 4 credits','MICR 130 – microbiology, 3 credits','One humanities class, 3 credits'],
+ submit:['Nursing application','Official transcripts and evaluation request, for colleges outside UH'],after:['Background check and drug test']})
+hi('LVN|University of Hawaii Maui College|Kahului',{
+ eligibility:['TEAS adjusted score of 62% or higher, from the last three years. You get three tries in 12 months.','Six months of paid nurse aide work in the last two years','No minimum GPA is listed'],
+ classNote:'C or better in each class, 3 credits each. Human biology and pharmacology must be from the last ten years. This is from a spring 2022 sheet, so ask for current rules.',
+ classes:['ENG 22 – Intro to Composition, or ENG 100 – Composition I','MATH 75x – Intro to Math Reasoning, or higher','BIOL 100 – Human Biology','PHRM 203 – General Pharmacology','PSY 100 – Survey of Psychology'],
+ submit:['College application','Official transcripts from colleges outside UH','TEAS report, sent by ATI','Nurse aide letter from your employer']})
+idh('BSN|Idaho State University|Pocatello',{
+ eligibility:['3.0 GPA or higher in the Set A classes','TEAS total score of 60% or higher, from the last 18 months. Scores must arrive 5 days before the deadline.','A meeting with the nursing advisor'],
+ classNote:'These are the Set A classes. C or better in each class, finished before you apply.',
+ classes:['BIOL 2227 – Human Anatomy and Physiology 1 with lab, or BIOL 3301, 4 credits','BIOL 2228 – Human Anatomy and Physiology 2 with lab, or BIOL 3302, 4 credits','BIOL 2233 – Principles of Microbiology with lab, 4 credits','CHEM 1101 – Introduction to Chemistry, or CHEM 1111 – General Chemistry I with lab, 3 to 5 credits','PSYC 1101 – Introduction to Psychology, 3 credits','PSYC 2225 – Child Development, 3 credits','One Cultural Diversity class, 3 credits'],
+ also:['BIOL 2229 – Introduction to Pathobiology, or BIOL 3306, 3 credits','PPRA 3315 or DHS 3315 – Pharmacology for Nursing, 3 credits','NTD 3340 – Nutrition for Health Professionals, 3 credits','LLIB 1115 – Introduction to Information Research, 3 credits','PHIL 2230 – Medical Ethics, 3 credits','MATH 1153 – Statistical Reasoning, 3 credits','General education classes'],
+ alsoNote:'These are the Set B classes. Finish them with C or better before the program starts, and keep a 3.0 GPA.',
+ submit:['University application and $50 fee','Nursing application. Your advisor gives you access.','TEAS score'],
+ after:['Physical exam and vaccine records','American Heart Association BLS card','Orientation']})
 })()
 const requirementSections=[['eligibility','What you need to apply'],['classes','Classes you need','classNote'],['also','Other classes','alsoNote'],['submit','What to send in'],['after','After you are accepted']]
 const requirementsFor=i=>requirementLists[[rows[i][0],rows[i][3],rows[i][1],rows[i][2]].join('|')]
