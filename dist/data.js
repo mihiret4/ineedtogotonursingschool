@@ -1821,7 +1821,7 @@ const rows=[
   "Bridge",
   "No minimum is listed. The college’s score chart starts at a 2.0.",
   "ATI PN Predictor, $76, two attempts. The lowest passing score is 53.9%. Yours depends on your GPA.",
-  "ENGL C1000, any Math 100-level class, PSYC C1000, BIOL 124 Anatomy, BIOL 125 Physiology and BIOL 128 Microbiology, plus a California LVN license.",
+  "ENGL C1000, any Math 100-level class, PSYC C1000, BIOL 124 Anatomy, BIOL 125 Physiology and BIOL 128 Microbiology, plus a California LVN license. Allan Hancock’s own LVN students can apply before they have it.",
   "One RN class starts each spring. Dates and fees can change, so download the newest packet before you apply.",
   "https://www.hancockcollege.edu/pathways/health-sciences/rn.php"
  ],
