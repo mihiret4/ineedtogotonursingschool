@@ -2469,7 +2469,7 @@ const rows=[
   "Menifee",
   "ADN",
   "2.5 cumulative",
-  "TEAS. Confirm cutoff for your intake.",
+  "ATI TEAS \u00b7 62% or higher.",
   "ANAT 101 and 102, BIOL 125, statistics or MATH 100+ and approved English composition or critical writing.",
   "Confirm requirements for your campus and intake before applying.",
   "https://msjc.edu/nursingandalliedhealth/adn/"
@@ -2524,7 +2524,7 @@ const rows=[
   "Blythe",
   "ADN",
   "2.5 prerequisite GPA",
-  "ATI TEAS results required.",
+  "ATI TEAS · 62.5% or higher, from the last two years.",
   "Check the program checklist.",
   "Confirm requirements for your campus and intake before applying.",
   "https://paloverde.edu/academics/nursing/rn.html"
@@ -2644,7 +2644,7 @@ const rows=[
   "Santa Monica College",
   "Santa Monica",
   "ADN",
-  "2.3 science",
+  "2.5 science on the college\u2019s criteria sheet. Its admission page says 2.3.",
   "NLN NEX by invitation, not TEAS.",
   "Human anatomy, physiology and microbiology plus at least three semester units of English composition.",
   "Confirm requirements for your campus and intake before applying.",
@@ -9729,7 +9729,7 @@ const info={
   "grade": "C or higher. Pass treated as C, no pass counts as a repeat. Three or more science or English repeats with D, F, FW or NP deduct five points. W and EW excluded.",
   "age": "No recency requirement.",
   "progress": "All prerequisites completed and grades posted before application.",
-  "deadline": "Posted schedule Jan 15\u201331 for fall and Jul 1\u201321 for spring. Confirm the closing date, as the application banner references Jul 15.",
+  "deadline": "January 15 to about February 2 for fall, and July 1 to July 15 for spring. A closing date on a weekend or holiday moves to the next business day.",
   "ranking": "80% by highest points and 20% random. No waitlist.",
   "rules": {
    "teas": 62

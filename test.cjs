@@ -180,7 +180,7 @@ for(let i of ids){
 for(let k in applications){
  const a=applications[k],i=ids.find(i=>[rows[i][0],rows[i][3],rows[i][1],rows[i][2]].join('|')===k)
  assert(i!==undefined&&applyBox(i).includes(a.name),k)
- for(let url of [a.url,...a.links.map(l=>l[1])])assert(url.startsWith('https://'),k)
+ for(let url of [a.url,...(a.links||[]).map(l=>l[1])])assert(url.startsWith('https://'),k)
 }
 const rn=ids.find(i=>admissionToolFor(i)?.groups),lvn=ids.find(i=>admissionToolFor(i)?.seats)
 assert.equal(ids.filter(admissionToolFor).length,Object.keys(admissionTools).length)
@@ -203,12 +203,15 @@ assert(pickedAt('Merced College','ADN').includes('Merit and lottery'))
 assert(pickedAt('Citrus College','ADN').includes('<b>Merit.'))
 assert(pickedAt('Los Angeles Trade-Tech College','ADN').includes('In order'))
 assert(pickedAt('Los Medanos College','ADN').includes('<b>Merit.'))
-const yearly={opens:[6,1],closes:[7,31]},winter={opens:[11,1],closes:[1,15]}
+const yearly={yearly:[[[6,1],[7,31]]]},winter={yearly:[[[11,1],[1,15]]]},once={dates:[['2027-02-01','2027-02-15']]}
 assert.equal(windowStatus(yearly,new Date(2026,11,26)),'Closed right now. Opens June 1, 2027 and closes July 31, 2027.')
 assert.equal(windowStatus(yearly,new Date(2027,6,31)),'Open now. Closes July 31, 2027.')
 assert.equal(windowStatus(yearly,new Date(2027,2,1)),'Closed right now. Opens June 1, 2027 and closes July 31, 2027.')
 assert.equal(windowStatus(winter,new Date(2026,11,26)),'Open now. Closes January 15, 2027.')
 assert.equal(windowStatus(winter,new Date(2027,0,3)),'Open now. Closes January 15, 2027.')
+assert.equal(windowStatus(once,new Date(2027,1,15)),'Open now. Closes February 15, 2027.')
+assert(windowStatus(once,new Date(2027,1,16)).startsWith('The last dates we have ended February 15, 2027'))
+assert.equal(windowStatus({}),'')
 console.log('National listings complete and unique')
 console.log('Closed programs hidden and basic listings labeled')
 `)
