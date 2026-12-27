@@ -1815,6 +1815,195 @@ az('LVN|Yavapai College|Prescott',{
  classNote:'The application does not ask for college classes.',classes:['No prerequisite classes listed'],
  submit:['Signed application checklist','TEAS report','Workshop certificate','High school diploma or GED','CNA or LNA proof','Residency proof and driver’s license','Health Care Provider Signature form','Arizona DPS Level I fingerprint card, front and back'],
  after:['Background check, drug test and vaccine records','American Heart Association BLS card, taken in person','Two REAL ID-compliant IDs','Health insurance']})
+// Oregon
+const or=(name,lists)=>need([].concat(name).map(n=>'OR|'+n),lists)
+const orAfter=['Background check and drug screen','Vaccine records','American Heart Association BLS card']
+or('ADN|Portland Community College|Portland',{
+ eligibility:['3.0 GPA or higher in the prerequisites','30 of the 45 prerequisite credits done by the end of fall term, including BI 231Z and math'],
+ classNote:'C or better in each class. The latest grade counts. For 2027, sciences, math, nutrition and human development must be from 2020 or later. Finish the rest by the end of spring term.',
+ classes:['BI 231Z – Anatomy and Physiology I, 4 credits','BI 232Z – Anatomy and Physiology II, 4 credits','BI 233Z – Anatomy and Physiology III, 4 credits','BI 234 – Microbiology, 4 to 5 credits','MTH 95 – Intermediate Algebra or higher, or ALEKS placement','FN 225 – Nutrition, 4 credits','PSY 215 – Human Development, 4 credits','WR 121Z – English Composition I, 3 to 4 credits','WR 122Z – English Composition II, 3 to 4 credits','Social science electives, 6 to 8 credits']})
+const ohsuClasses=['Anatomy and physiology with lab, the full series, 12 quarter credits','Microbiology with lab, 4 quarter credits','Nutrition, 3 quarter credits','Human development from birth to death, 3 quarter credits','WR 121 and WR 122 – college writing, 6 quarter credits','Social science electives, 8 quarter credits. Human development counts toward these.','Math 95 – Intermediate Algebra or higher, or a math placement test']
+const ohsu=when=>({
+ eligibility:['3.0 GPA or higher in the prerequisites','28 quarter or 19 semester credits of prerequisites, including one anatomy and physiology class with lab','No entrance exam is listed'],
+ classNote:'C- or better in each class. The latest grade counts. Sciences must be from the last 7 years. Math and one anatomy class are due by the end of '+when+' term. OHSU accepts matching classes from any accredited college.',
+ classes:ohsuClasses,
+ submit:['NursingCAS application','Official transcripts, sent to NursingCAS','Math placement score report, if you used a test','Short essay on life or health care experience']})
+or(['Portland','Ashland','Monmouth'].map(c=>'BSN|Oregon Health & Science University|'+c),ohsu('fall'))
+or(['Klamath Falls','La Grande'].map(c=>'BSN|Oregon Health & Science University|'+c),ohsu('winter'))
+or('BSN|Oregon Health & Science University|Bend',{
+ eligibility:['A bachelor’s degree in another field, finished before you start','3.0 GPA or higher overall','3.0 GPA or higher in the prerequisites','One anatomy and physiology class with lab','No entrance exam is listed'],
+ classNote:'B- or better in each class. The latest grade counts. Anatomy, nutrition, microbiology and genetics must be from the last seven years. The page gives subjects, not class numbers.',
+ classes:['Human anatomy and physiology with lab, 12 quarter credits','Microbiology with lab, 3 to 4 quarter credits','Nutrition, 3 quarter credits','Human development from birth to death, 3 quarter credits','Introduction to genetics, 3 credits','Statistics, 3 credits'],
+ submit:['NursingCAS application','Official transcripts, sent to NursingCAS','Essays on leadership, community work and nursing-related experience']})
+or('ADN|Blue Mountain Community College|Pendleton',{
+ eligibility:['3.0 GPA or higher','At least 28 prerequisite credits','No entrance exam is listed'],
+ classNote:'Finish all prerequisites by the end of summer term 2027. We could not read the college’s class list. Look for “Prerequisite Requirements for 2027-2029” on its nursing page.',
+ classes:['The class list is in the college’s prerequisite document'],
+ submit:['Nursing application and $50 fee','Official transcripts from every college','Leadership Verification Form','Healthcare Work Experience Form','Community Service Volunteer Verification Form'],
+ after:['An interview or essay comes first, for students who move to step 2']})
+or('BSN|Bushnell University|Eugene',{
+ eligibility:['With a bachelor’s degree: 2.75 GPA or higher','Without one: 3.0 GPA or higher and at least 80 semester credits','Current CNA or LPN license','No nursing entrance exam is listed'],
+ classNote:'B- or better in each class. Sciences must be from the last 7 years. Nutrition and development must be from the last 10. The checklist gives subjects, not class numbers.',
+ classes:['General Biology, covering cells, molecules and genetics','Human Anatomy and Physiology series with labs','Microbiology with lab','General Nutrition','Human Growth and Development, or Developmental Psychology','One elective in science, behavior or humanities'],
+ submit:['The online application','Official transcripts from every college','Proof of your CNA or LPN license','TOEFL or IELTS score, if asked']})
+or('ADN|Carrington College|Portland',{
+ eligibility:['TEAS combined score of 58% or higher, not taken online','One associate degree nursing information session'],
+ classNote:'We found no prerequisite classes listed for this program. Ask an advisor to confirm.',classes:['No prerequisite classes listed'],
+ after:['Vaccine records before on-campus classes']})
+or('ADN|Central Oregon Community College|Bend',{
+ eligibility:['3.0 GPA or higher in the prerequisites','TEAS and Health Sciences Reasoning Test scores. No passing scores are listed.','You do not need a CNA to apply'],
+ classNote:'C or better in each class. Chemistry, anatomy and microbiology must be from the last five years.',
+ classes:['BI 231Z – Human Anatomy and Physiology I, 4 credits','BI 232Z – Human Anatomy and Physiology II, 4 credits','BI 233Z – Human Anatomy and Physiology III, 4 credits','BI 234 – Microbiology, 4 credits','MTH 105Z – Math in Society, or another listed math class, 4 credits','WR 121Z – Composition I, 4 credits'],
+ submit:['Program application','TEAS and Health Sciences Reasoning Test scores'],
+ after:orAfter})
+or('ADN|Chemeketa Community College|Salem',{
+ eligibility:['Kaplan entrance exam, once per application period. A score of 70% or higher earns points, and 95% or higher earns all 20.','No minimum GPA is listed. A 3.25 or higher earns all 13 GPA points.'],
+ classNote:'C or better in each class, finished by the end of winter term. Anatomy and physiology must be from fall 2019 or later. This is from the college’s 2027 draft guide.',
+ classes:['BI 231, 232 and 233 – Anatomy and Physiology series, 12 credits','MTH 095 – Intermediate Algebra or higher, 3 to 4 credits. A placement test does not count.','WR 121 – college writing or higher, 3 to 4 credits','PSY 201 – General Psychology, 3 to 4 credits','PSY 237 – Human Development, 3 to 4 credits','General education elective, 4 credits','One more elective, 3 credits'],
+ submit:['Application and $25 fee','Official transcripts and Request for Evaluation form, for classes from other colleges','Healthcare Experience form, if you claim points','Community Service form, if you claim points'],
+ after:['Background check and drug screen','TB test and vaccine records','American Heart Association BLS card','Orientation']})
+or('ADN|Clackamas Community College|Milwaukie',{
+ eligibility:['3.0 GPA or higher in the prerequisites','28 of the 45 credits done by the end of fall 2026, including BI-231 and math','No entrance exam is listed'],
+ classNote:'C or better in each class. Anatomy and microbiology must be from summer 2017 or later. Finish the rest by the end of spring 2027. AP, IB and CLEP do not count.',
+ classes:['BI-231, BI-232 and BI-233 – Anatomy and Physiology I, II and III, 12 credits','BI-234 – Microbiology, 4 credits','MTH-095, MTH-098 or higher, or math placement','PSY-215 – Introduction to Developmental Psychology, 4 credits','WR-121Z and WR-122Z – English Composition, 8 credits','FN-225 – Nutrition, 4 credits','At least 9 credits of arts and letters, social science or natural science, with 6 in social science'],
+ submit:['NursingCAS application and $65 fee','Official transcripts from every college, sent to NursingCAS','Personal statement, about 500 to 600 words','Healthcare training, work and volunteer forms, if you claim points'],
+ after:['Ten-panel drug screen and background check','Vaccine records','American Heart Association BLS card','Two orientations on campus']})
+or('ADN|Clatsop Community College|Astoria',{
+ eligibility:['3.0 GPA or higher in the prerequisites','TEAS level of Proficient or higher, taken after August 16, 2026','28 credits already finished. Classes in progress do not count.'],
+ classNote:'C or better in each class. The first three are required to apply. Sciences and math must be from after September 1, 2020.',
+ classes:['BI 231 – Human Anatomy and Physiology I with lab','WR 121 – English Composition, 3 to 4 credits, or a bachelor’s degree','MTH 95 or higher, 4 credits or more'],
+ also:['BI 232 and BI 233 – Anatomy and Physiology II and III with labs','BI 234 – Microbiology, 4 to 5 credits','WR 122 or WR 227 – Technical Writing','NFM 225 – Human Nutrition, 4 credits','PSY 215 – Developmental Psychology','A class with human genetics, such as BI 112 or BI 221Z','One arts and letters class','One social science class'],
+ alsoNote:'These count toward your 28 credits.',
+ submit:['Completed application and $75 fee','TEAS score','Official transcripts from other colleges','Pre-Requisite Course Completion Form','Phase I Points by Category form','Point forms for work, volunteering, residency or language, if you claim them'],
+ after:['$100 deposit by May 17, 2027','Orientations in June and September']})
+or('ADN|Columbia Gorge Community College|The Dalles',{
+ eligibility:['3.0 GPA or higher in the prerequisites','28 of the 45 credits done by the deadline','Health Sciences Reasoning Test and essay, for the top 70 applicants. No passing score is listed.'],
+ classNote:'C or better in each class. Finish these two by the end of fall 2026, from the last 7 years.',
+ classes:['BI 231Z – Human Anatomy and Physiology I, 4 credits','MTH 95 – Intermediate Algebra, 4 credits, or placement into MTH 111Z'],
+ also:['BI 232Z and BI 233Z – Anatomy and Physiology II and III, 8 credits','BI 234 – Microbiology, 4 to 5 credits','BI 221Z – Principles of Biology: Cells','FN 225 – Nutrition, 3 to 4 credits','PSY 201Z – General Psychology, 3 to 4 credits','PSY 215 – Human Development, 3 to 4 credits','WR 121Z – Composition I, 4 credits','WR 122Z – Composition II, or WR 227Z – Technical Writing, 4 credits'],
+ alsoNote:'Finish these by the end of spring 2027.',
+ submit:['Online Nursing Program Application and $50 fee','Checklist and Course Planning Sheet','Official transcripts from every college','College admissions application, for new students','License, residency or DD214 papers, if you claim points'],
+ after:['$100 deposit and first Hepatitis B shot by June 17, 2027','Orientation July 22, 2027','Program meeting August 26, 2027']})
+or('LVN|Concorde Career College|Portland',{
+ eligibility:['Wonderlic SLE score of 17 or higher, and HESI A2 score of 70 or higher. The catalog lists both, so ask if you need one or both.','High school diploma or GED','Age 18 by the start of clinicals'],
+ classNote:'We found no prerequisite classes listed for this program. Ask an advisor to confirm.',classes:['No prerequisite classes listed']})
+or('BSN|Concordia University-Saint Paul|Portland',{
+ eligibility:['3.0 GPA or higher overall','3.0 GPA or higher in the sciences','TEAS from the last year: 65% or higher overall, 70% or higher in reading, 64% or higher in math, 60% or higher in English and 46% or higher in science','54 college credits outside nursing, an associate degree, or a bachelor’s degree in another field'],
+ classNote:'C or better in each class. Sciences and math must be from the last 7 years, and psychology from the last 10. You need BIO 120 – General Biology I, or a match, before the sciences.',
+ classes:['BIO 315 – Human A&P I with Lab, 4 credits','BIO 316 – Human A&P II with Lab, 4 credits','BIO 300 – Microbiology, 4 credits','CHE 105 – Chemistry for Health Sciences, 4 credits','PSY 150 – Lifespan Developmental Psychology, 3 credits','MAT 165 – Quantitative Reasoning for Health Care Professionals, 3 credits'],
+ submit:['The online application','Official transcripts','TEAS scores','English test, if English is not your first language'],
+ after:['Background check']})
+or('BSN|Corban University|Salem',{
+ eligibility:['Apply to Corban as a first-year student. The school’s 2020 announcement says transfer students cannot join.','Ask the school for its GPA and exam rules'],
+ classNote:'You study two years at Corban, then take George Fox nursing classes. The page does not list the classes.',
+ classes:['Ask the school for the class list']})
+or('BSN|George Fox University|Newberg',{
+ eligibility:['3.0 GPA or higher overall','3.0 GPA or higher in the sciences','No entrance exam is listed'],
+ classNote:'C or better in each class. C- and pass or fail grades do not count. Sciences must be from the last seven years. These rules are for transfer students.',
+ classes:['BIOL 221 – Anatomy and Physiology I','BIOL 222 – Anatomy and Physiology II','BIOL 367 – Microbiology','CHEM 150 – General, Organic and Biological Chemistry','COMM 111 – Communication in Society','WRIT 111 – Caring for Words, or English composition','MATH 120 – Intermediate Algebra','MATH 240 – Statistical Procedures','PSYC 150 – General Psychology','PSYC 310 – Lifespan Human Development','THEO 380 – Ethics','NURS 220 – Nutrition Essentials'],
+ submit:['George Fox application, then the nursing application','Prerequisite verification','Two short essays','Resume, two pages or less','Official transcripts']})
+or('LVN|Institute of Technology|Salem',{
+ eligibility:['Wonderlic SLE score of 20 or higher on campus. Ask about the shorter online version, which is pass or fail.','Computer skills test (CLIK) score of 14 or higher','Policy quiz score of 75% or higher','Age 18 by the start of the program','High school diploma or GED','One information session'],
+ classNote:'The school says you do not need any classes first.',classes:['No prerequisite classes needed'],
+ submit:['The online application','Government photo ID','High school diploma or GED','One typed letter of recommendation','Unofficial transcripts, if you want points for college classes','Drug-free statement','Background check'],
+ after:['Orientation','Vaccine records, TB test and American Heart Association BLS card by term 3']})
+or(['ADN','LVN'].map(t=>t+'|Klamath Community College|Klamath Falls'),{
+ eligibility:['3.0 GPA or higher in the 45 prerequisite credits','Kaplan nursing entrance exam, once per cycle. No passing score is listed. It is worth up to 20 points.'],
+ classNote:'These are the 2026 rules. The guide does not list every class by number, so ask the college for the full list.',
+ classes:['Anatomy and Physiology III with lab, from the last 7 years','Math, from the last 7 years','Other classes to reach 45 credits'],
+ submit:['The online application','License and employer letter, if you claim work points','Military or language proof, if you claim points']})
+or('ADN|Lane Community College|Eugene',{
+ eligibility:['3.0 GPA or higher in the prerequisites','25 prerequisite credits, including BI 231 and math','No entrance exam'],
+ classNote:'C or better in each class. C- does not count. These are the 2026 rules, so ask about 2027.',
+ classes:['BI 231 – Anatomy and Physiology I, 4 credits, by the end of winter term','MTH 95 or higher, 4 to 5 credits'],
+ also:['BI 232 – Anatomy and Physiology II, 4 credits','BI 233 – Anatomy and Physiology III, 4 credits, from the last 7 years','PSY 215 – Human Development, 3 to 4 credits','WR 121 – English Composition I, 3 to 4 credits','WR 122 – English Composition II, 3 to 4 credits'],
+ alsoNote:'Finish these before fall. They can count toward your 25 credits.',
+ submit:['Online application and $60 fee','$25 college deposit','Transcripts from other colleges','Point Petition Sheet','Proof for each point you claim'],
+ after:['Orientation in June','Background check and ten-panel drug screen','Vaccine records','American Heart Association BLS card']})
+or('LVN|Lane Community College|Eugene',{
+ eligibility:['No minimum GPA is listed','No entrance exam is listed'],
+ classNote:'C or better in each class. Pass grades do not count. Finish these two before you apply.',
+ classes:['BI 231Z – Human Anatomy and Physiology 1, 4 credits','MTH 095 – Intermediate Algebra or higher, 5 credits'],
+ also:['BI 232Z – Human Anatomy and Physiology 2, 4 credits','BI 233Z – Human Anatomy and Physiology 3, 4 credits, from the last 7 years','WR 121Z – Composition I, 4 credits','PSY 215 – Lifespan Developmental Psychology, 4 credits'],
+ alsoNote:'Finish these before you start the program.',
+ after:['Background check and drug test','Vaccine records']})
+or('BSN|Linfield University|Portland',{
+ eligibility:['3.0 GPA or higher in the prerequisites','3.0 GPA or higher in the sciences','2.65 GPA or higher in anatomy and physiology','60 semester or 90 quarter credits that transfer','No entrance exam is listed'],
+ classNote:'C or better in each class. Anatomy, physiology and microbiology must be from the last seven years. Only your first two tries at anatomy or physiology count.',
+ classes:['BIOL 212 – Human Anatomy, 4 credits','BIOL 213 – Human Physiology, 4 credits','BIOL 275 – Introduction to Microbiology, 4 credits, or BIOL 361 – General Microbiology','BIOL 210 – biology, or a listed chemistry pair such as CHEM 210 and CHEM 211','HHPA 280 – Nutrition, 3 credits','MATH 140 – Introduction to Statistics, 4 credits','PSYC 155 – Lifespan Developmental Psychology, 4 credits','INQS 125 – Inquiry Seminar, 4 credits, or college writing'],
+ after:['Background check and drug screen','Vaccine records and TB test','American Heart Association BLS card','Health insurance']})
+or('MSN|Linfield University|Portland',{
+ eligibility:['A bachelor’s degree in another field','3.0 GPA or higher in the prerequisites','3.0 GPA or higher in the sciences','2.65 GPA or higher in anatomy and physiology','An interview','No entrance exam'],
+ classNote:'C or better in each class. Only your first two tries at anatomy and physiology count. The page gives subjects, not class numbers.',
+ classes:['Anatomy and physiology with labs, the full series, from the last seven years','Microbiology with lab, from the last seven years','Biology with lab, or chemistry with lab','Lifespan developmental psychology','Human nutrition','Statistics'],
+ after:['Background check and drug screen','Vaccine records and TB test','American Heart Association BLS card','Health insurance']})
+or('ADN|Linn-Benton Community College|Lebanon',{
+ eligibility:['3.0 GPA or higher overall','HESI A2 score of 75% or higher, taken at the college between December and March','Active health care credential, such as CNA, EMT, medical assistant or LPN','Hepatitis B proof'],
+ classNote:'C or better in each class. Finish these three before you apply. Math must be from the last five years.',
+ classes:['MTH 95, MTH 105Z or higher','WR 121Z – Composition I','BI 231 – Anatomy and Physiology I'],
+ also:['BI 232 – Anatomy and Physiology II','BI 233 – Anatomy and Physiology III, from the last five years','BI 234 – Microbiology, from the last five years','NUTR 225 – Nutrition','PSY 215 – Developmental Psychology'],
+ alsoNote:'Finish these before the program starts.',
+ submit:['Nursing application','Official transcripts by April 9, 2027','Hepatitis B test or vaccine record','Your address history for the last 90 days'],
+ after:['Orientation in June','Background check and drug test','Vaccine records, TB test and physical exam','American Heart Association BLS card']})
+or('ADN|Mt Hood Community College|Gresham',{
+ eligibility:['3.0 GPA or higher','28 of the 45 credits done, including BI231 and math','No entrance exam is listed'],
+ classNote:'C or better in each class. These are the fall 2026 rules, so ask about 2027.',
+ classes:['BI231 – Human Anatomy and Physiology I','MTH095 – Intermediate Algebra with Right Triangle Trigonometry, or MTH098 – Quantitative Reasoning II, or higher'],
+ also:['BI232 and BI233 – Human Anatomy and Physiology II and III','BI234 – Microbiology','BI102, BI112 or BI221Z – biology','FN225 or HE225 – Nutrition','PSY237 – Human Development','WR121Z – Composition I','WR122Z – Composition II, or WR227Z – Technical Writing','One social science class'],
+ alsoNote:'Pick from these to reach 28 credits. Finish all of them before the program starts.'})
+or('ADN|Oregon Coast Community College|Newport',{
+ eligibility:['No minimum GPA is listed','No exam score is listed. The college may ask for an essay, exam or interview.','You do not need a CNA to apply'],
+ classNote:'C or better in each class. The page gives class numbers without names. There is no time limit on math or science.',
+ classes:['BI231 – anatomy and physiology I','BI232 – anatomy and physiology II','MTH95 – intermediate algebra','MP111 – medical terminology','PSY201 – introductory psychology','PSY215 – human development','WR121 – writing','WR122, WR123 or WR227 – writing'],
+ also:['BI233','BI234','FN225','Arts and letters'],
+ alsoNote:'You can finish these after you are admitted.',
+ submit:['Nursing application and $200 fee','Letter of recommendation','Completed point sheet','Work verification form, if you need it','Official transcripts'],
+ after:['$200 fee to hold your seat']})
+or('ADN|Rogue Community College|Grants Pass',{
+ eligibility:['3.0 GPA or higher in the prerequisites','28 of the 45 credits done, including math and anatomy and physiology I','No entrance exam is listed'],
+ classNote:'C- or better in each class. Anatomy and physiology must be from the last seven years. This is from the 2025-26 catalog, and we could not read its full class table.',
+ classes:['BI 231 and BI 231L – Anatomy and Physiology I with lab','MTH 95 or higher, 4 credits','BI 221Z – biology, or a genetics class','PSY 201Z – psychology','WR 121 and WR 122Z or WR 227Z – writing','Electives, such as NFM 225 or PSY 215'],
+ submit:['Nursing application','Transcripts'],
+ after:['Background check and drug screen','Vaccine records','American Heart Association CPR card']})
+or('ADN|Southwestern Oregon Community College|Coos Bay',{
+ eligibility:['28 credits done by the end of fall term, before you apply','Kaplan admission exam and essay, if you are invited. No passing score is listed.','No minimum GPA is listed on the page'],
+ classNote:'C or better in each class. You need 45 set credits before you start. The full list is in the college’s Nursing Information Packet, which we could not open.',
+ classes:['BI 231Z – Anatomy and Physiology I, from the last 7 years'],
+ submit:['Nursing Program Application'],
+ after:['Background check and drug screen','Vaccine records']})
+or('ADN|Sumner College|Portland',{
+ eligibility:['The school’s pages describe practical nursing and BSN programs, not this one. Ask if it is still open.'],
+ classNote:'The school does not list classes for this program.',classes:['Ask the school for the class list']})
+or(['Bend','Portland'].map(c=>'BSN|Sumner College|'+c),{
+ eligibility:['TEAS. No passing score is listed.','High school diploma or GED','A panel interview'],
+ classNote:'The school says you do not need any classes first.',classes:['No prerequisite classes needed'],
+ submit:['BSN application','Four essays','One letter of recommendation']})
+or('LVN|Sumner College|Portland',{
+ eligibility:['Accuplacer test. No passing score is listed.','High school diploma or GED','An interview with admissions'],
+ classNote:'We found no prerequisite classes listed for this program. Ask an advisor to confirm.',classes:['No prerequisite classes listed'],
+ submit:['Practical Nursing Application','Three essays','Two references']})
+or('ADN|Tillamook Bay Community College|Tillamook',{
+ eligibility:['TEAS, with official scores in by the deadline. No passing score is listed.','CNA before the program starts. An LPN also counts.','No minimum GPA is listed'],
+ classNote:'A, B or C earns points in each class. The packet does not list credits for each one.',
+ classes:['BI 231, BI 232 and BI 233 – Human Anatomy and Physiology 1, 2 and 3','BI 234 – Microbiology','NUTR 240 or FN 225 – Human Nutrition','PSY 201 – Introduction to Psychology','PSY 215 – Human Development','AH 100 – Medical Terminology','NA 100 – Nursing Assistant, or your CNA certificate','COMM 111 – Public Speaking','MTH 105 or higher – college-level math','WR 121 – English Composition I','WR 122 – English Composition II'],
+ submit:['Forms 1, 2, 3 and 4, by email','Unofficial transcripts','Health care certificates, such as CNA or BLS','Vaccine record','Residency proof or DD214, if you claim points'],
+ after:['Orientation','Five-week pre-nursing class, with 75% or higher','Fingerprints, background check and drug screen','Liability insurance']})
+or('ADN|Treasure Valley Community College|Ontario',{
+ eligibility:['3.0 GPA or higher in the pre-nursing classes','30 credits done to apply, including math and one anatomy and physiology class','No entrance exam is listed'],
+ classNote:'C or better in each class, 41 credits. Biology and chemistry must be from the last 5 years, with an in-person lab.',
+ classes:['BIOL 231Z – Human Anatomy and Physiology I, 4 credits. BIOL 101 comes first.','BIOL 232Z – Human Anatomy and Physiology II, 4 credits. CHEM 104Z comes first.','BIOL 233Z – Human Anatomy and Physiology III, 4 credits','BIOL 234 – Microbiology with Lab, 4 credits','MATH 95 – Intermediate Algebra I or higher, 5 credits','WR 121Z – Composition I, 4 credits','WR 122Z – Composition II, 4 credits','PSYC 201Z – Introduction to Psychology I, 4 credits','PSYC 237 – Seasons of Life, 4 credits','FNUTT 225 – Nutrition, 4 credits']})
+or('BSN|University of Portland|Portland',{
+ eligibility:['3.0 GPA or higher overall','At least 54 semester or 81 quarter credits','No entrance exam is listed'],
+ classNote:'B- or better in anatomy, physiology and microbiology, and C or better in the rest. These rules are for transfer students. The page gives subjects, not class numbers.',
+ classes:['Anatomy and Physiology with labs, before you apply','Microbiology with lab, before you apply','General chemistry, from high school or college','Other classes on the school’s Prerequisites and Equivalency Guidelines page'],
+ submit:['The online application','Transcripts from every college'],
+ after:['Background check and drug screen','BLS card','Vaccine records']})
+or('BSN|Warner Pacific University|Portland',{
+ eligibility:['2.5 GPA or higher overall','2.5 GPA or higher in the prerequisite sciences','Junior standing with general education done','No entrance exam is listed'],
+ classNote:'Sciences must be from the last seven years. The page gives subjects, not class numbers, and no minimum grade for each class.',
+ classes:['Human Anatomy and Physiology series, two semesters','Microbiology with lab','Chemistry with lab, above the 100 level','College math, above the 100 level','General Psychology','General Sociology','Life-Span Human Development'],
+ submit:['Warner Pacific application','Essay of 500 words or less on diversity in health care','Resume or short answer about health care experience','Names of two professional references','Transcripts'],
+ after:['$200 tuition deposit']})
 })()
 const requirementSections=[['eligibility','What you need to apply'],['classes','Classes you need','classNote'],['also','Other classes','alsoNote'],['submit','What to send in'],['after','After you are accepted']]
 const requirementsFor=i=>requirementLists[[rows[i][0],rows[i][3],rows[i][1],rows[i][2]].join('|')]

@@ -241,7 +241,32 @@ const applications=(()=>{
   'AZ|BSN|Arizona College of Nursing|Tempe':{url:'https://apply.arizonacollege.edu/',name:'Apply online',how:['Meet with an admissions representative to start.']},
   'AZ|BSN|Arizona College of Nursing|Tucson':{url:'https://apply.arizonacollege.edu/',name:'Apply online',how:['Meet with an admissions representative to start.']},
   'AZ|ADN|Jersey College|Tempe':{url:'https://www.jerseycollege.edu/admissions',name:'Go to the admissions page',how:['Ask the school for the next start date.']},
-  'AZ|ADN|Jersey College|Tucson':{url:'https://www.jerseycollege.edu/admissions',name:'Go to the admissions page',how:['Ask the school for the next start date.']}
+  'AZ|ADN|Jersey College|Tucson':{url:'https://www.jerseycollege.edu/admissions',name:'Go to the admissions page',how:['Ask the school for the next start date.']},
+  'OR|ADN|Blue Mountain Community College|Pendleton':{url:'https://bluecc.edu/pathways-programs/nursing/',name:'Go to the nursing page to apply',dates:[['2027-01-04','2027-02-16']],how:['Pay the $50 fee when you apply.']},
+  'OR|BSN|Bushnell University|Eugene':{url:'https://bushnelluniversity.my.site.com/TX_CommunitiesSelfReg?startURL=%2FTargetX_Portal__PB',name:'Apply online',how:['August start: apply December 15 to April 1.','January start: apply December 15 to September 1.','Seats can fill early.']},
+  'OR|ADN|Chemeketa Community College|Salem':{url:'https://www.chemeketa.edu/programs-classes/program-finder/nursing/',name:'Go to the nursing page to apply',dates:[['2027-02-01','2027-02-05']],how:['The window is only five days long.']},
+  'OR|ADN|Clackamas Community College|Milwaukie':{url:'https://nursingcas.liaisoncas.org/apply/',name:'Apply on NursingCAS',dates:[['2026-09-01','2027-02-16']],how:['Send transcripts to NursingCAS, not to the college.']},
+  'OR|ADN|Clatsop Community College|Astoria':{url:'https://www.clatsopcc.edu/learning-communities/nursing/',name:'Go to the nursing page to apply',dates:[['2027-01-04','2027-02-16']],how:['You can email your packet to the college.']},
+  'OR|ADN|Columbia Gorge Community College|The Dalles':{url:'https://www.cgcc.edu/nursing-admissions',name:'Go to the admission page to apply',how:['Due February 25, 2027 at 5:30 p.m.','Apply by January 28 for 2 extra points.']},
+  'OR|BSN|Concordia University-Saint Paul|Portland':{url:'https://absn.csp.edu/apply-now/',name:'Apply online',how:['Ask the school for the next deadline.']},
+  'OR|BSN|George Fox University|Newberg':{url:'https://slate.georgefox.edu/apply/status',name:'Go to the application',yearly:[[[12,15],[4,1]],[[7,1],[9,15]]],how:['December to April is for fall. July to September is for spring.','Send the George Fox application first.']},
+  'OR|ADN|Linn-Benton Community College|Lebanon':{url:'https://apply.linnbenton.edu/',name:'Apply online',dates:[['2027-03-15','2027-03-26']],how:['Choose “Nursing Application.”']},
+  'OR|MSN|Linfield University|Portland':{url:'https://www.linfield.edu/admission/index.html',name:'Go to the admission page',how:['Classes start in January. Ask the school for the deadline.']},
+  'OR|BSN|Linfield University|Portland':{url:'https://www.linfield.edu/admission/index.html',name:'Go to the admission page',how:['Ask the school for the next deadline.']},
+  'OR|ADN|Southwestern Oregon Community College|Coos Bay':{url:'https://www.socc.edu/nursing/how-to-apply-nursing/',name:'Go to the page to apply',dates:[['2027-01-02','2027-02-15']],how:['Due by 5 p.m. on the last day.']},
+  'OR|ADN|Tillamook Bay Community College|Tillamook':{url:'https://tillamookbaycc.edu/wp-content/uploads/2026/10/Application_Packet_RN_Fa28.pdf',name:'Open the application packet (PDF)',how:['Due April 30, 2027 at 5 p.m.']},
+  'OR|ADN|Treasure Valley Community College|Ontario':{url:'https://www.tvcc.cc/admissions/apply.cfm',name:'Apply to the college',how:['Ask the college for the nursing application dates.']},
+  'OR|BSN|University of Portland|Portland':{url:'https://admissions.up.edu/portal/application',name:'Apply online',how:['Fall 2027 closes January 15, 2027.']},
+  'OR|BSN|Warner Pacific University|Portland':{url:'https://www.warnerpacific.edu/academics/degrees-and-majors-minors/bsn-degree-program-application-process/',name:'Go to the application page',how:['Ask the school for the deadline.']},
+  'OR|LVN|Sumner College|Portland':{url:'https://sumnercollege.edu/apply-online/',name:'Apply online',how:['Book your test and interview with the school.']},
+  'OR|BSN|Oregon Health & Science University|Bend':{url:'https://nursingcas.liaisoncas.org/apply/',name:'Apply on NursingCAS',how:['Apply by January 5.']},
+  'OR|BSN|Oregon Health & Science University|Ashland':{url:'https://nursingcas.liaisoncas.org/apply/',name:'Apply on NursingCAS',how:['For fall, apply by February 15.','The final deadline is April 15.']},
+  'OR|BSN|Oregon Health & Science University|Klamath Falls':{url:'https://nursingcas.liaisoncas.org/apply/',name:'Apply on NursingCAS',how:['For fall, apply by February 15.','The final deadline is April 15.']},
+  'OR|BSN|Oregon Health & Science University|La Grande':{url:'https://nursingcas.liaisoncas.org/apply/',name:'Apply on NursingCAS',how:['For fall, apply by February 15.','The final deadline is April 15.']},
+  'OR|BSN|Oregon Health & Science University|Monmouth':{url:'https://nursingcas.liaisoncas.org/apply/',name:'Apply on NursingCAS',how:['For fall, apply by February 15.','The final deadline is April 15.']},
+  'OR|BSN|Oregon Health & Science University|Portland':{url:'https://nursingcas.liaisoncas.org/apply/',name:'Apply on NursingCAS',how:['For fall, apply by February 15.']},
+  'OR|BSN|Sumner College|Bend':{url:'https://sumnercollege.edu/apply-online/',name:'Apply online',how:['New groups start about every 10 weeks.']},
+  'OR|BSN|Sumner College|Portland':{url:'https://sumnercollege.edu/apply-online/',name:'Apply online',how:['New groups start about every 10 weeks.']}
  }
  for(const city of ['Glendale','San Diego','Bakersfield','Riverside','West Covina'])all['CA|ADN|Marsha Fuerst School of Nursing|'+city]={url:'https://marshafuerst.com/nursing-application/',name:'Apply online',how:['The school does not list opening or closing dates. Call 1-888-740-9449 to ask about the next class.','After you apply, you attend an information session, an interview and a campus tour.']}
  return all
