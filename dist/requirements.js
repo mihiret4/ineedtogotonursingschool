@@ -668,7 +668,7 @@ need('CA|Bridge|Gurnick Academy of Medical Arts|Fresno',{
  submit:['Completed application','Official transcripts','Resume','Essay of 2 to 3 pages on why you chose nursing'],
  after:['Vaccine records and health screening','Background check','CPR card']})
 need('CA|Bridge|Hartnell College|Salinas',{
- eligibility:['2.50 GPA or higher in the science classes','The worksheet does not mention a license, work or exam rule. Ask the nursing office.'],
+ eligibility:['2.50 GPA or higher in the science classes','No work or exam rule is listed on the worksheet'],
  classNote:'C or better in each class. This is from the 2025 LVN worksheet.',
  classes:rn('Hartnell College|Salinas'),
  submit:['Official transcripts','Course-to-Course Equivalency Form, for classes from other colleges','Proof for any points you claim']})
@@ -2535,46 +2535,41 @@ idh('BSN|Idaho State University|Pocatello',{
  submit:['University application and $50 fee','Nursing application. Your advisor gives you access.','TEAS score'],
  after:['Physical exam and vaccine records','American Heart Association BLS card','Orientation']})
 // When an LVN or LPN license is needed, and rules that can rule someone out. From each school's own page, December 2026.
-const ask='The page does not say if you can apply while you wait to take the NCLEX-PN. Ask first.'
-const copy=who=>['Before you apply. The school asks for a copy of your '+who+' license with your application.',ask]
-const unclear=who=>['You need a current '+who+' license. The page does not say if you need it to apply or only to start.',ask]
+const copy=who=>['Before you apply. The school asks for a copy of your '+who+' license with your application.']
 const licensed=(key,license,eligibility)=>{
  const lists=requirementLists[key]
- requirementLists[key]={...lists,license,...(eligibility?{eligibility:[...lists.eligibility,...eligibility]}:{})}
+ requirementLists[key]={...lists,...(license?{license}:{}),...(eligibility?{eligibility:[...lists.eligibility,...eligibility]}:{})}
 }
-const [lvnCopy,lpnCopy,lvnUnclear,lpnUnclear]=[copy('LVN'),copy('LPN'),unclear('LVN'),unclear('LPN')]
+const [lvnCopy,lpnCopy]=[copy('LVN'),copy('LPN')]
 licensed('CA|Bridge|Allan Hancock College|Santa Maria',['If you are in Allan Hancock’s own LVN program: you do not need your license to apply. You must have finished the program.','You must pass the NCLEX-PN and turn in your license by the end of your first RN semester. If you do not, you are dismissed from the RN program.','If you are applying from anywhere else: you need a current California LVN license when you apply. It must stay valid the whole program, and probationary licenses are not accepted.','If you finished another LVN program and are waiting for your license, call the department first. The RN page says graduates can apply, but the application asks for a license.'])
 for(const k of ['Cerritos College|Norwalk','Citrus College|Glendora','Golden West College|Huntington Beach','Imperial Valley College|Imperial','Long Beach City College|Long Beach','Los Angeles Southwest College|Los Angeles','Modesto Junior College|Modesto','Monterey Peninsula College|Monterey','Moorpark College|Moorpark','Palomar College|San Marcos'])licensed('CA|Bridge|'+k,lvnCopy)
-for(const k of ['Antelope Valley College|Lancaster','Chaffey College|Rancho Cucamonga','College of Marin|Kentfield','College of the Redwoods|Eureka','De Anza College|Cupertino','East Los Angeles College|Monterey Park','Glendale Community College|Glendale','Lassen Community College|Susanville','Los Angeles County College of Nursing & Allied Health|Los Angeles','Mendocino College|Ukiah','San Diego City College|San Diego','Santa Monica College|Santa Monica','Shasta College|Redding'])licensed('CA|Bridge|'+k,lvnUnclear)
-for(const k of ['Gavilan College|Gilroy','Hartnell College|Salinas','College of the Canyons|Santa Clarita','Palo Verde College|Blythe','Santa Barbara City College|Santa Barbara'])licensed('CA|Bridge|'+k,['The pages we read do not say when you need your LVN license. Ask the nursing office before you apply.'])
-licensed('CA|Bridge|MiraCosta College|Oceanside',lvnUnclear,['No convictions on your background check in the last 7 years','Social Security number or ITIN','If you need a second try at the TEAS, you must wait 6 months'])
-licensed('CA|Bridge|College of the Siskiyous|Yreka',lvnUnclear,['Graduate of an approved vocational nursing program','No felony in the last 7 years and no misdemeanor in the last 3 years'])
-for(const k of ['Mission College|Santa Clara','College of the Sequoias|Visalia'])licensed('CA|Bridge|'+k,['Before you apply. The page lists it under what you need first.',ask])
-licensed('CA|Bridge|Butte Community College|Oroville',lvnUnclear,['Current, unencumbered California LVN license','No more than one failure from any nursing program, LVN or RN. With more than one, you cannot apply.','16 units of college-level nursing classes, including maternity and pediatrics','IV therapy certification'])
+licensed('CA|Bridge|MiraCosta College|Oceanside',null,['No convictions on your background check in the last 7 years','Social Security number or ITIN','If you need a second try at the TEAS, you must wait 6 months'])
+licensed('CA|Bridge|College of the Siskiyous|Yreka',null,['Graduate of an approved vocational nursing program','No felony in the last 7 years and no misdemeanor in the last 3 years'])
+for(const k of ['Mission College|Santa Clara','College of the Sequoias|Visalia'])licensed('CA|Bridge|'+k,['Before you apply. The page lists it under what you need first.'])
+licensed('CA|Bridge|Butte Community College|Oroville',null,['Current, unencumbered California LVN license','No more than one failure from any nursing program, LVN or RN. With more than one, you cannot apply.','16 units of college-level nursing classes, including maternity and pediatrics','IV therapy certification'])
 licensed('CA|Bridge|Contra Costa College|San Pablo',lvnCopy,['Social Security number or ITIN','The college’s own nursing students get seats first'])
 licensed('CA|Bridge|Copper Mountain College|Joshua Tree',['Before you apply. You need your license and a passing NCLEX-PN result.'],['You cannot apply if another health or nursing program dismissed you for failing, unsafe care or conduct','You get two tries at the HESI. A second fail ends your chance to apply.'])
-licensed('CA|Bridge|Evergreen Valley College|San Jose',['Before you apply. Your license must be active on the day you apply.',ask],['If you were already accepted as a regular RN student here, you cannot use the LVN path'])
-licensed('CA|Bridge|Gurnick Academy of Medical Arts|Fresno',['You need a current LVN license.','New LVN graduates can apply without work experience, if they finished school in the last year.',ask])
-licensed('CA|Bridge|Mt. San Antonio College|Walnut',['Show your license before the first day of NURS 70, the bridge class.',ask],['Seats go first come, first served, once you qualify and pass the test'])
+licensed('CA|Bridge|Evergreen Valley College|San Jose',['Before you apply. Your license must be active on the day you apply.'],['If you were already accepted as a regular RN student here, you cannot use the LVN path'])
+licensed('CA|Bridge|Gurnick Academy of Medical Arts|Fresno',['You need a current LVN license.','New LVN graduates can apply without work experience, if they finished school in the last year.'])
+licensed('CA|Bridge|Mt. San Antonio College|Walnut',['Show your license before the first day of NURS 70, the bridge class.'],['Seats go first come, first served, once you qualify and pass the test'])
 licensed('CA|Bridge|Mt. San Jacinto College, MVC|Menifee',['You can apply before you have your license, if you already finished your LVN program. Send proof that you graduated.','If you have your license, send a copy.','The page does not say when a new graduate must have the license. Ask first.'])
 licensed('CA|Bridge|Pacific Union College|Napa',lvnCopy,['Up to three tries at the TEAS, at least 60 days apart'])
 licensed('CA|Bridge|Pasadena City College|Pasadena',lvnCopy,['Social Security number','If you left or were dismissed from another nursing program, you may need a patient safety letter'])
 licensed('CA|Bridge|Riverside City College|Riverside',['For the degree path, before you apply. Send a copy of your active license.','For the 30-unit option, the college may let you in while you wait to take the NCLEX-PN. You must pass it to stay in the program.'],['No grade of C- or lower in a nursing program at another college'])
 licensed('CA|Bridge|Sacramento City College|Sacramento',lvnCopy,['Seats are given by lottery. If you qualify, your name goes in the drawing.'])
-licensed('CA|Bridge|San Bernardino Valley College|San Bernardino',['Before you apply. The page says you need an active license to apply.',ask])
+licensed('CA|Bridge|San Bernardino Valley College|San Bernardino',['Before you apply. The page says you need an active license to apply.'])
 licensed('CA|Bridge|Santa Ana College|Santa Ana',lvnCopy,['The page says the LVN to RN waitlist holds 50 people and is closed until further notice. Call before you plan on it.'])
-licensed('CA|Bridge|Southwestern College|San Diego',['Before you apply. The page says you need a current license to apply.',ask],['Proof of COVID-19 vaccination','No saving your seat for later. If you say no, you must apply again.','You may not qualify if you failed out of a nursing program for unsafe care or conduct'])
+licensed('CA|Bridge|Southwestern College|San Diego',['Before you apply. The page says you need a current license to apply.'],['Proof of COVID-19 vaccination','No saving your seat for later. If you say no, you must apply again.','You may not qualify if you failed out of a nursing program for unsafe care or conduct'])
 licensed('CA|Bridge|Ventura College|Ventura',lvnCopy,['No more than two tries at the TEAS'])
 for(const k of ['Bellingham Technical College|Bellingham','Clover Park Technical College|Tacoma','Olympic College|Bremerton','Shoreline Community College|Seattle','Tacoma Community College|Tacoma'])licensed('WA|Bridge|'+k,lpnCopy)
-for(const k of ['Green River College|Auburn','Lower Columbia College|Longview','Saint Martin\'s University|Lacey','Skagit Valley College|Mount Vernon','Walla Walla Community College|Walla Walla'])licensed('WA|Bridge|'+k,lpnUnclear)
 licensed('WA|Bridge|Columbia Basin College|Pasco',['New graduates can apply before they have a license.','For the 2026 group, you had to finish your LPN program by April 1 and have your Washington license by June 1. Ask about 2027.'])
 licensed('WA|Bridge|Edmonds College|Lynnwood',['For the 2027 group, you needed your license by the start of fall quarter 2026.','If you got it later than that, apply for 2028.'])
-licensed('WA|Bridge|Pierce College District|Puyallup',['You need your license before the program starts. The page lists it with the items new students turn in after they are admitted.',ask])
+licensed('WA|Bridge|Pierce College District|Puyallup',['You need your license before the program starts. The page lists it with the items new students turn in after they are admitted.'])
 licensed('NV|Bridge|College of Southern Nevada|Las Vegas',lpnCopy)
-licensed('NV|Bridge|Galen College of Nursing|Las Vegas',['If you start within 6 months of finishing Galen’s own practical nursing program, you need your license before you register for NUR 202.','For everyone else, the page does not say when you need it. Ask first.'])
-licensed('NV|Bridge|Great Basin College|Elko',lpnUnclear,['You must already be a Great Basin College student','A degree or certificate that qualifies. Ask which ones count.'])
-licensed('ID|Bridge|Lewis-Clark State College|Lewiston',['Before you apply. The page lists it as an application requirement.',ask])
-licensed('AK|Bridge|Alaska Pacific University|Anchorage',[...lpnUnclear,'A license from another state must be moved to Alaska first. That can take 12 to 20 weeks.'])
+licensed('NV|Bridge|Galen College of Nursing|Las Vegas',['If you start within 6 months of finishing Galen’s own practical nursing program, you need your license before you register for NUR 202.','Everyone else needs a practical nursing license.'])
+licensed('NV|Bridge|Great Basin College|Elko',null,['You must already be a Great Basin College student','A degree or certificate that qualifies. Ask which ones count.'])
+licensed('ID|Bridge|Lewis-Clark State College|Lewiston',['Before you apply. The page lists it as an application requirement.'])
+licensed('AK|Bridge|Alaska Pacific University|Anchorage',['You need a current Alaska LPN license.','A license from another state must be moved to Alaska first. That can take 12 to 20 weeks.'])
 })()
 const requirementSections=[['license','When you need your license'],['eligibility','What you need to apply'],['classes','Classes you need','classNote'],['also','Other classes','alsoNote'],['submit','What to send in'],['after','After you are accepted']]
 const requirementsFor=i=>requirementLists[[rows[i][0],rows[i][3],rows[i][1],rows[i][2]].join('|')]
