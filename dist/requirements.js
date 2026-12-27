@@ -1634,6 +1634,187 @@ nv('LVN|Unitek College|Reno',{
 nv('BSN|Unitek College|Reno',{
  eligibility:['Age 17 or older','High school diploma or GED','An entrance exam and interview. The page does not list a passing score.'],...noneListed,
  submit:['The application','Proof of high school completion','Valid ID','Social Security number or federal tax ID']})
+// Arizona
+const az=(name,lists)=>need([].concat(name).map(n=>'AZ|'+n),lists)
+az(['GateWay Community College|Phoenix','Chandler-Gilbert Community College|Mesa','Estrella Mountain Community College|Avondale','Glendale Community College|Glendale','Mesa Community College|Mesa','Paradise Valley Community College|Phoenix','Phoenix College|Phoenix','Scottsdale Community College|Scottsdale'].map(s=>'ADN|'+s),{
+ eligibility:['HESI A2 scores of 80% or higher in English and 75% or higher in math, taken on the same day in the last 24 months. You get up to three attempts a year, 60 days apart.','High school graduation or GED','Level One fingerprint clearance card from Arizona DPS. Allow up to 8 weeks.'],
+ classNote:'C or better in each class. The nursing packet gives class numbers without all the names.',
+ classes:['MAT 140, 141 or 142 – College Math, 3 credits','BIO 156 or BIO 181 – biology, or one year of high school biology with lab','BIO 201 – Human Anatomy and Physiology I, 4 credits','CHM 130 and 130LL – chemistry with lab, or one year of high school chemistry with lab','ENG 101 or ENG 107 – First Year Composition, 3 credits'],
+ also:['BIO 202 – Human Anatomy and Physiology II, 4 credits','PSY 101 – Introduction to Psychology, 3 credits','BIO 205 – Microbiology, 4 credits','One humanities class, 2 credits','CRE 101 – Critical Reading, up to 3 credits','ENG 102 or ENG 108 – First Year Composition, 3 credits'],
+ alsoNote:'Finish these during the program. BIO 202 is best before you start.',
+ submit:['Official HESI A2 scores','Fingerprint clearance card','Official transcripts, at your first-choice college','Proof of identity and residency, for new students'],
+ after:['Accept your seat within 7 business days','Vaccine and health records','Background check and drug screen']})
+az(['GateWay Community College|Phoenix','Glendale Community College|Glendale','Mesa Community College|Mesa'].map(s=>'LVN|'+s),{
+ eligibility:['Current CNA or LNA, or direct patient care work in the last five years: one year full time or two years part time','HESI A2 score of 75% or higher in English, or the reading class or placement below','HESI A2 score of 75% or higher in math, or a math class below','Level One fingerprint clearance card from Arizona DPS'],
+ classNote:'You can use HESI A2 scores in place of the reading and math classes.',
+ classes:['NCE 150 – Basic Certified Nursing Assistant, or NUR 158 – Nurse Assisting, unless you have the license or work experience','RDG 100 or higher – reading, or CRE 101 placement','MAT 082 or MAT 090 – math'],
+ after:['Background check','Health and safety records']})
+az('LVN|Pima Community College|Tucson',{
+ eligibility:['NLN Nursing Entrance Exam (NEX) with Proctor360, for fall 2027. The page does not list a passing score. Scores last one year and you can test twice a year.'],
+ classNote:'C or better in each class, or Accuplacer placement instead. The page gives class numbers without names.',
+ classes:['REA 091 – reading, or placement into REA 112','WRT 090 or WRT 096 – writing, or placement into WRT 101','MAT 092 or MAT 097 – math, or placement into MAT 142 or MAT 151'],
+ submit:['Practical Nurse Application (PDF)','Unofficial transcript with posted grades','Accuplacer score reports, if you used placement','NEX scores']})
+az('ADN|Pima Community College|Tucson',{
+ eligibility:['NLN Nursing Entrance Exam (NEX) with Proctor360. The page does not list a passing score. Scores last one year and you can test twice a year.','No minimum number of points. Higher scores rank first.'],
+ classNote:'Grades must be posted on a Pima transcript before you apply. We could not read the class list on the program requirements page, so ask an advisor for it.',
+ classes:['WRT 101. You can take it in the first part of the program.'],
+ submit:['The application, in the MyPima portal'],
+ after:['Orientation the semester before','Arizona DPS fingerprint clearance card','Urine drug screen','Vaccine records and TB test','Health insurance','American Heart Association BLS card']})
+az('MSN|Alliant International University|Mesa',{
+ eligibility:['A bachelor’s degree in another field','3.0 GPA or higher, or a GPA exemption petition','HESI A2. The passing score is not published.'],
+ classNote:'C or better in each class, from the last seven years. The page gives subjects, not class numbers.',
+ classes:['Human Anatomy and Physiology I and II with labs, 8 credits','Microbiology with lab, 4 credits','Statistics, 3 credits','Developmental or Lifespan Psychology, 3 credits'],
+ submit:['The online application'],
+ after:['Background check and drug screen, before classes start']})
+az('MSN|Alverno College|Mesa',{
+ eligibility:['A bachelor’s degree in another field','3.0 GPA or higher is preferred','No entrance exam is listed'],
+ classNote:'C or better in each class, from the last seven years. The page gives subjects, not class numbers.',
+ classes:['Human Anatomy and Physiology I with lab, 4 credits','Human Anatomy and Physiology II with lab, 4 credits','Microbiology with lab, 3 credits','Chemistry or Biochemistry, 3 credits','Developmental Psychology, 3 credits','Abnormal Psychology, 3 credits','Statistics, 3 credits'],
+ submit:['NursingCAS application','Official transcripts from every college','Personal statement','Health form and physical','Background check','American Heart Association BLS card']})
+az(['Phoenix','Tempe','Tucson'].map(c=>'BSN|Arizona College of Nursing|'+c),{
+ eligibility:['2.75 GPA or higher from high school or college. This is waived if your HESI A2 score is 75% or higher.','HESI A2 weighted score of 60% or higher','High school diploma or GED'],
+ classNote:'You take general education at the school. Earlier college classes may transfer.',classes:['No prerequisite classes listed'],
+ submit:['The online application','College transcripts, if you want credit for past classes']})
+az('BSN|Arizona State University|Phoenix',{
+ eligibility:['TEAS score, for students who compete for a seat. No passing score is listed.','Students admitted directly from high school must keep a 3.5 GPA or higher in the prerequisites'],
+ classNote:'C or better in each class. This is from the 2025 degree checklist.',
+ classes:['BIO 201 – Human Anatomy and Physiology I, 4 credits','BIO 202 – Human Anatomy and Physiology II, 4 credits','MIC 205 and MIC 206 – Microbiology with lab, 4 credits','CHM 101 – Introductory Chemistry, 4 credits','HCR 240 – Human Pathophysiology, 4 credits','NTR 241 – Human Nutrition, 3 credits','PSY 101 – Introduction to Psychology, 3 credits','CDE 232 – Human Development, or PSY 341 – Developmental Psychology, 3 credits','STP 226 – Elements of Statistics, 3 credits','One math class, 3 credits','HCR 210 – Ethics for the Health Care Professional, 3 credits','HCR 220 – Introduction to Health Professions and the U.S. Health Care System, 3 credits','HCR 230 – Culture and Health, 3 credits'],
+ also:['ENG 101 and ENG 102 – First-Year Composition, 6 credits'],
+ alsoNote:'C or better. Part of the first year.',
+ submit:['ASU application','The nursing advancement application','TEAS score']})
+az('MSN|Arizona State University|Phoenix',{
+ eligibility:['A bachelor’s degree in any field but nursing','3.0 GPA or higher in the last 60 credits of that degree','TEAS score of 58.7% or higher'],
+ classNote:'ASU may assign any of these when it admits you. B or better in each one.',
+ classes:['BIO 201 – Human Anatomy and Physiology I','BIO 202 – Human Anatomy and Physiology II','CDE 232 – Human Development','CHM 101 – Introductory Chemistry','HCR 240 – Human Pathophysiology','MIC 205 and MIC 206 – Microbiology with lab','NTR 241 – Human Nutrition','A statistics class, 3 credits'],
+ submit:['Graduate application and fee','Official transcripts','Prerequisite class information','TEAS score'],
+ after:['Background check and drug screen']})
+az('ADN|Arizona Western College|Yuma',{
+ eligibility:['2.5 GPA or higher from every college','HESI A2 scores of 75% or higher in math, 75% or higher in English and 75% or higher overall, from the last 24 months','CNA or LNA license, or proof you are enrolled in the class','One nursing information session in the last 24 months','Placement into MAT 142 or higher'],
+ classNote:'C or better in each class. They can be in progress. The form gives class numbers without names.',
+ classes:['ENG 101 – English','BIO 201 – anatomy and physiology I'],
+ also:['BIO 202','PSY 101','FAS 238 or PSY 238','BIO 205','ENG 102','MAT 142 or higher','One Institutions in the Americas class','One humanities class'],
+ alsoNote:'Each one you finish early earns 5 points.',
+ submit:['Forms A and B','License number, or proof of enrollment','HESI scores for every attempt','Unofficial transcripts from every college','Proof of the information session'],
+ after:['Drug screen','Health and safety records']})
+az('LVN|Arizona Western College|Yuma',{
+ eligibility:['You must already be in the college’s associate degree nursing program','HESI PN exit exam score of 850 or higher'],
+ classNote:'This is an exit option, not a separate program. Apply to the associate degree instead.',
+ classes:['NUR 221']})
+az('BSN|Unitek College of Nursing|Phoenix',{
+ eligibility:['Admissions test score of 58.7% or higher. The school does not name the test.'],
+ classNote:'The school enrolls students straight into the BSN.',classes:['No prerequisite classes needed'],
+ submit:['The application']})
+az(['Mesa','Phoenix','Tucson'].map(c=>'ADN|Carrington College|'+c),{
+ eligibility:['TEAS combined score of 58% or higher','One associate degree nursing information session'],
+ classNote:'We found no prerequisite classes listed for this program. Ask an advisor to confirm.',classes:['No prerequisite classes listed']})
+const cac={
+ eligibility:['2.75 GPA or higher in the nursing classes listed here','HESI scores of 80% or higher in reading, grammar, vocabulary and math, and 70% or higher in anatomy and physiology, within three attempts','Arizona LNA or LPN license','One information session in the last year'],
+ classNote:'C or better in anatomy and physiology, from the last 5 years.',
+ classes:['BIO 181 – General Biology I, BIO 156, or placement','BIO 201 – Anatomy and Physiology I, 4 credits','BIO 202 – Anatomy and Physiology II, 4 credits','Placement into ENG 101 – College Composition I','Placement into MAT 141 – College Mathematics or higher'],
+ submit:['The nursing application, given out at the information session']}
+az(['Coolidge','San Tan Valley'].map(c=>'ADN|Central Arizona College|'+c),cac)
+az(['Coolidge','San Tan Valley'].map(c=>'LVN|Central Arizona College|'+c),{...cac,
+ also:['ENG 101 – College Composition I, 3 credits','ENG 102 – College Composition II, 3 credits','PSY 101 – Introduction to Psychology, 3 credits','MAT 141 – College Mathematics or higher, 3 to 4 credits'],
+ alsoNote:'Finish these during the program. This is from the March 2025 program map.'})
+az('BSN|Chamberlain University|Phoenix',{
+ eligibility:['HESI A2, TEAS, ACT or SAT results from the last five years. The page does not list a passing score.','High school diploma or GED'],
+ classNote:'The school says you do not need any classes first.',classes:['No prerequisite classes needed'],
+ submit:['The application','Transcripts from every school','Test results'],
+ after:['Drug screen, background check and fingerprints']})
+az('ADN|Cochise County Community College|Sierra Vista',{
+ eligibility:['TEAS score of 66.1 or higher. You get two attempts in each application period.','A pre-nursing advising meeting','Fingerprint clearance card'],
+ classNote:'B or better in the sciences, math and nursing. Science must be from the last 7 years, and NUR 203 from the last 5. Finish them before or during the semester you take the TEAS.',
+ classes:['BIO 201 – Human Anatomy and Physiology I, 4 credits','BIO 202 – Human Anatomy and Physiology II, 4 credits','BIO 205 – Microbiology, 4 credits','MAT 142 – College Mathematics, 3 credits','NUR 203 – Update to Pharmacology, 3 credits','ENG 101 – Composition, 3 credits','PSY 101 – Introduction to Psychology, 3 credits','PSY 240 – Developmental Psychology, 3 credits'],
+ submit:['Nursing Program Application, by mail','Waiver of Licensure','Official transcripts from other colleges','Copy of your fingerprint clearance card','ATI transcript, if you took the TEAS somewhere else']})
+az('LVN|Cochise County Community College|Sierra Vista',{
+ eligibility:['TEAS score of 58.4% or higher','A pre-nursing advising meeting'],
+ classNote:'The page does not name any classes. See the LPN Admissions Criteria PDF on it.',classes:['No class names or numbers on the program page'],
+ submit:['The online LPN application']})
+az('ADN|Coconino Community College|Flagstaff',{
+ eligibility:['3.0 GPA or higher in the six prerequisites','NLN NEX score in the 50th percentile or higher on the RN rank, taken in person in the last 12 months. You get two attempts a year.','Active Arizona CNA or LNA','Arizona DPS Level 1 fingerprint clearance card'],
+ classNote:'C or better in each class, with final grades posted. Classes do not expire.',
+ classes:['ENG 101 – College Composition I, 3 credits','ENG 102 – College Composition II, 3 credits','MAT 140 – College Math with Algebra Review or higher, 3 to 5 credits','CHM 130 – Fundamental Chemistry or higher, 4 credits','BIO 201 – Anatomy and Physiology I, 4 credits','BIO 202 – Anatomy and Physiology II, 4 credits'],
+ submit:['The online application','Unofficial transcripts from every college','NEX score report','Proof of your CNA or LNA','Healthcare Experience Verification Form, if you claim points']})
+az('BSN|Creighton University|Phoenix',{
+ eligibility:['A bachelor’s degree in another field, finished 45 days before you start','3.0 GPA or higher','No entrance exam is listed'],
+ classNote:'C or better in each class. Sciences must be from the last 10 years. Finish two of the first three before the deadline. The page gives subjects, not class numbers.',
+ classes:['Human Anatomy, or Anatomy and Physiology I, 4 credits','Human Physiology, or Anatomy and Physiology II, 4 credits','General Chemistry, 4 credits. Introductory chemistry does not count.','Microbiology, 4 credits','Statistics, 3 credits','General Psychology, 3 credits','Developmental Psychology, 3 credits','Cultural Anthropology or General Sociology, 3 credits','Ethics, 3 credits','Human Nutrition, 2 to 3 credits'],
+ submit:['NursingCAS application','Official transcripts from every college','Personal statement with five short answers','Contacts for three references'],
+ after:['Official transcript showing your degree']})
+az('ADN|Eastern Arizona College|Thatcher',{
+ eligibility:['TEAS score of 58.7% or higher','The college’s reading test at a 12th-grade level or higher','DPS fingerprint clearance card'],
+ classNote:'C or better in each class. Higher grades earn more points.',
+ classes:['BIO 201','CHM 130 or higher','PSY 101','MAT 100, or placement into MAT 154','HCE 116 – Medical Dosage Calculations, or 70% or higher on the challenge exam'],
+ also:['BIO 202','BIO 205','ENG 101','ENG 102','HCE 240','NUR 219, B or better'],
+ alsoNote:'Finishing these early earns points.',
+ submit:['Nursing Program Application for Admission','Official transcripts from other colleges','TEAS score','Fingerprint clearance card'],
+ after:['American Heart Association BLS card','Arizona LNA, medical assistant certificate or paramedic license','Background check and drug screen','Physical exam and vaccine records']})
+az(['Chandler','Sun City','Tucson','West Valley (Phoenix)'].map(c=>'BSN|Grand Canyon University|'+c),{
+ eligibility:['A bachelor’s degree in another field, or at least 60 college credits, depending on the site','3.0 GPA or higher in your last 60 credits','3.25 GPA or higher in the prerequisites','HESI A2: 80% or higher in reading, vocabulary and grammar, 80% or higher in math, and 75% or higher in anatomy and physiology. You get up to four attempts.'],
+ classNote:'C or better in each class, from the last 7 years. 24 credits.',
+ classes:['BIO-202 and 202L – Human Anatomy and Physiology II with lab, 4 credits','BIO-205 and 205L – Microbiology with lab, 4 credits','BIO-319 – Applied Nutrition, 4 credits','BIO-322 – Applied Pathophysiology, 4 credits','CHM-101 and 101L – General, Organic and Biochemistry with lab, 4 credits','PSY-357 – Lifespan Development, 4 credits'],
+ submit:['The online application','Official transcripts from every college','HESI A2 scores','GCU background check','Fingerprint clearance card'],
+ after:['Drug screen before your first clinical']})
+az('BSN|Grand Canyon University|Phoenix',{
+ eligibility:['2.8 unweighted high school GPA or higher, or 2.5 or higher with an ACT of 19 or higher or an SAT of 1000 or higher','Age 16 or older','High school graduation'],
+ classNote:'You do not need college classes to start. You take these at GCU before the nursing classes, along with others. Ask how students move into the nursing part.',
+ classes:['BIO-201 and 201L, then BIO-202 and 202L – Human Anatomy and Physiology I and II with labs','ENG-105 and ENG-106 – English Composition I and II','MAT-274 – Probability and Statistics'],
+ submit:['The online application. There is no fee or essay.','Official transcripts','ACT or SAT scores, if you use them']})
+az(['Tempe','Tucson'].map(c=>'ADN|Jersey College|'+c),{
+ eligibility:['One of these: ACT 19 or higher, SAT 990 or higher, or 165 or higher on the school’s own exam with 80 or higher in reading','Age 18 or older','High school diploma or equivalent','An interview and a recommendation for admission'],
+ classNote:'We found no prerequisite classes listed for this program. Ask an advisor to confirm.',classes:['No prerequisite classes listed'],
+ submit:['Proof of high school completion','Proof of citizenship, permanent residence or asylum status','Program deposit of $500 or more']})
+az('ADN|Mohave Community College|Lake Havasu City',{
+ eligibility:['3.0 GPA or higher in the prerequisite classes','TEAS version 7 score of 62% or higher, taken in person. Wait 30 days between attempts.','Active CNA or LNA, or an assisted living caregiver certificate with 6 months of recent work','Healthcare provider CPR certification','The nursing program competency exam'],
+ classNote:'The page gives class numbers without names, and no minimum grade for each class.',
+ classes:['BIO 181 or BIO 160','BIO 201','BIO 202','BIO 205','CHM 130 or higher','ENG 101','MAT 101 or higher','PSY 101 or PSY 245']})
+az('BSN|Northern Arizona University|Flagstaff',{
+ eligibility:['HESI A2, by invitation. The passing score is not listed.','Ask the nursing school for the minimum GPA. The pages we read do not list one.'],
+ classNote:'30 to 32 units. The catalog gives class numbers without names or minimum grades.',
+ classes:['BIO 181, or both CHM 130 and CHM 130L, 3 to 5 units','BIO 201, 201L, 202 and 202L, and BIO 205 and 205L, 12 units','BIO 320 or NUR 370, 3 units','NTS 135, or another approved human nutrition class, 3 units','PSY 101 and PSY 240, 6 units','STA 270 or PSY 230, 3 units'],
+ also:['General studies classes'],
+ alsoNote:'Finish the rest of these before the nursing program too.',
+ submit:['Nursing program application','Transcripts, for transfer students']})
+const npc={
+ eligibility:['HESI Admission Assessment, from the last 18 months. No passing score is listed.','3.0 GPA or higher is preferred','Math: a NextGen score of 250, an ACT of 21, or MAT 142 or higher, in the last year','NAT 101 in the last year, or an Arizona CNA or LNA'],
+ classNote:'C or better in each class. Science must be from the last eight years. 23 credits.',
+ classes:['BIO 181 – General Biology, 4 credits','BIO 201 – Human Anatomy and Physiology I, 4 credits','BIO 202 – Human Anatomy and Physiology II, 4 credits','BIO 205 – Microbiology, 4 credits','CHM 130 – Fundamental Chemistry, 4 credits','ENL 101 – College Composition I, 3 credits'],
+ submit:['Notarized application','Notice of No Guarantee of Licensure','Official transcripts from other colleges','Printed degree audit','HESI report','Arizona DPS Level 1 fingerprint card, front and back','Driver’s license, front and back','Nursing assistant proof from the state board'],
+ after:['Drug screen','Health insurance','Physical exam and vaccine records','CPR and First Aid cards','Laptop with a webcam']}
+az('ADN|Northland Pioneer College|Show Low',npc)
+az('LVN|Northland Pioneer College|Show Low',{...npc,eligibility:['You apply to the associate degree program and can leave after the first year with this certificate',...npc.eligibility]})
+az(['Mesa','Tucson'].map(c=>'ADN|Pima Medical Institute|'+c),{
+ eligibility:['Wonderlic score of 23 or higher','Math test score of 80% or higher (24 of 30)','Kaplan admissions test: 54% or higher overall and 63% or higher in reading','High school diploma or equivalent','DPS fingerprint clearance card','An interview'],
+ classNote:'The handout says prerequisites are in the catalog. These are first-semester classes you take at the school.',
+ classes:['ENG 137 – Composition and Communication, 3 credits','BIO 147 – Human Anatomy and Physiology, 4 credits','MTH 155 – Applied Mathematics and Drug Calculations, 3 credits'],
+ submit:['Calendar for Success, resume and college transcripts. These are optional, but they earn interview points.'],
+ after:['Background check','Vaccine records','CPR card']})
+az('LVN|Regional Center for Border Health|Somerton',{
+ eligibility:['HESI-PN entrance exam. The passing score is not listed.','TABE score of 8.0 or higher. A college degree may replace it.','High school diploma or GED','Active Arizona CNA','An interview'],
+ classNote:'The page asks for college health classes but does not name them all.',
+ classes:['Anatomy and Physiology, or a similar college health class'],
+ submit:['Admission application, by mail or in person','High school diploma or GED','Tuition payment plan, if you need one']})
+az('BSN|University of Arizona|Tucson',{
+ eligibility:['3.6 GPA or higher in all transfer classes, or in all UA classes if you are changing majors','No entrance exam is listed'],
+ classNote:'B or better in each class. The chart gives UA class numbers without all the names.',
+ classes:['PSIO 201 – Human Anatomy and Physiology I','PSIO 202 – Human Anatomy and Physiology II','CHEM 130 and 130L, or both CHEM 151 and CHEM 152 – Chemistry','MCB 181R – Introductory Biology','MIC 205A or MIC 285R – Microbiology','MATH 163, PSY 230, SBS 200, ISTA 116 or BIOS 376 – Statistics','HDFS 117, HDFS 200, EDP 200 or PSY 200 – Lifespan Development','NSC 170C1, NSC 101 or NSC 310 – Nutrition','WRIT 101 and WRIT 102, or another first-year writing pair – Composition'],
+ submit:['University of Arizona application','Transcripts']})
+az('MSN|University of Arizona|Tucson',{
+ eligibility:['A bachelor’s degree before you start','3.0 GPA or higher in the prerequisites','3.0 GPA or higher in your last 60 credits','HESI A2 score of 75% or higher, or TEAS score of 75.3% or higher, from the last year'],
+ classNote:'C or better in each class. Two can be in progress at the deadline. These are University of Arizona numbers.',
+ classes:['PSIO 201 and PSIO 202 – Human Anatomy and Physiology I and II with labs','CHEM 130 and 130L, or both CHEM 151 and CHEM 152 – Chemistry','MIC 205A or MIC 285R – Microbiology','MATH 163, PSY 230, SBS 200, ISTA 116 or BIOS 376 – Statistics','HDFS 117, HDFS 200, EDP 200 or PSY 200 – Lifespan Development','NSC 170C1, NSC 101 or NSC 310 – Nutrition'],
+ submit:['NursingCAS application','Official transcripts from every college, sent to NursingCAS','HESI A2 or TEAS score']})
+az('ADN|Yavapai College|Prescott',{
+ eligibility:['2.5 GPA or higher in the prerequisite classes','TEAS cumulative score of 60% or higher, taken at Yavapai College. You get one attempt per cycle.','Arizona CNA or LNA, or AHS 114 in the last three years','Nursing Information Workshop in the last 12 months'],
+ classNote:'28 credits, finished or in progress. Biology and math must be from the last 10 years.',
+ classes:['MAT 141 or MAT 142 – college math or higher, 3 credits','ENG 101 or ENG 101A – College Composition I, 3 credits','ENG 102 – College Composition II, 3 credits','BIO 156 – Human Biology for Allied Health, or BIO 181 – General Biology I, 4 credits','BIO 201 – Human Anatomy and Physiology I, 4 credits','BIO 202 – Human Anatomy and Physiology II, 4 credits','BIO 205 – Microbiology, 4 credits','PHI 204 – Medical Ethics, or PSY 101 – Introduction to Psychology, 3 credits'],
+ submit:['Nursing application','Workshop certificate','TEAS results','Signed Advisor Pre-Entry Check Sheet','Unofficial transcripts from every college','CNA or LNA proof','Residency proof and Arizona driver’s license','Arizona Level I fingerprint card, front and back'],
+ after:['Background check and drug screen','Vaccine records']})
+az('LVN|Yavapai College|Prescott',{
+ eligibility:['TEAS cumulative score of 58.7% or higher','Age 18 by the start of the program','High school diploma or GED','Active Arizona CNA, LNA or MMP, or a nursing assistant class in the last 2 years','Pre-Practical Nursing Workshop in the last 12 months'],
+ classNote:'The application does not ask for college classes.',classes:['No prerequisite classes listed'],
+ submit:['Signed application checklist','TEAS report','Workshop certificate','High school diploma or GED','CNA or LNA proof','Residency proof and driver’s license','Health Care Provider Signature form','Arizona DPS Level I fingerprint card, front and back'],
+ after:['Background check, drug test and vaccine records','American Heart Association BLS card, taken in person','Two REAL ID-compliant IDs','Health insurance']})
 })()
 const requirementSections=[['eligibility','What you need to apply'],['classes','Classes you need','classNote'],['also','Other classes','alsoNote'],['submit','What to send in'],['after','After you are accepted']]
 const requirementsFor=i=>requirementLists[[rows[i][0],rows[i][3],rows[i][1],rows[i][2]].join('|')]

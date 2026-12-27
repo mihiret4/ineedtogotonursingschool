@@ -221,7 +221,27 @@ const applications=(()=>{
   'NV|BSN|Arizona College of Nursing|Las Vegas':{url:'https://apply.arizonacollege.edu/',name:'Apply online',how:['Meet with an admissions representative to start.']},
   'NV|BSN|Unitek College|Reno':{url:'https://www.unitekcollege.edu/application/',name:'Apply online',how:['Pick your campus on the form.']},
   'NV|LVN|Unitek College|Reno':{url:'https://www.unitekcollege.edu/application/',name:'Apply online',how:['Pick your campus on the form.']},
-  'NV|ADN|Western Nevada College|Carson City':{url:'https://catalog.wnc.edu/programs/RN-AAS',name:'Go to the nursing program page',yearly:[[[1,2],[4,1]]],how:['Apply to WNC first.']}
+  'NV|ADN|Western Nevada College|Carson City':{url:'https://catalog.wnc.edu/programs/RN-AAS',name:'Go to the nursing program page',yearly:[[[1,2],[4,1]]],how:['Apply to WNC first.']},
+  'AZ|LVN|Pima Community College|Tucson':{url:'https://pima.edu/academics-programs/degrees-certificates/health-sciences/nursing/lpn/application.pdf',name:'Open the application (PDF)',how:['Ask the school for the fall 2027 deadline.']},
+  'AZ|ADN|Pima Community College|Tucson':{url:'https://pima.edu/academics-programs/degrees-certificates/health-sciences/nursing/aas/admission',name:'Go to the admission page',yearly:[[[12,1],[2,1]],[[7,1],[9,1]]],how:['December to February is for fall. July to September is for spring.','You apply in the MyPima portal.']},
+  'AZ|MSN|Alliant International University|Mesa':{url:'https://alliant.my.site.com/ERx_Forms__PageMaker?pageId=Registration',name:'Apply online',how:['Classes start in January, May and September.']},
+  'AZ|MSN|Alverno College|Mesa':{url:'https://nursingcas.liaisoncas.org/apply/',name:'Apply on NursingCAS',how:['Ask the school for the next start date.']},
+  'AZ|BSN|Arizona State University|Phoenix':{url:'https://admission.asu.edu/apply',name:'Apply to ASU',how:['The nursing application is due February 1 for summer and fall, or September 1 for spring.']},
+  'AZ|ADN|Arizona Western College|Yuma':{url:'https://www.azwestern.edu/sites/default/files/programs/nursing/301%20Nursing%20Program%20Admission%20Application.pdf',name:'Open the application (PDF)',how:['Due March 1 for fall, or September 1 for spring.']},
+  'AZ|ADN|Coconino Community College|Flagstaff':{url:'https://coconino.jotform.com/263185810817966',name:'Apply online',how:['Fall 2027 is due March 22, 2027 at noon.','Spring 2028 is due September 17, 2027 at noon.']},
+  'AZ|BSN|Creighton University|Phoenix':{url:'https://nursingcas2027.cas.myliaison.com/applicant/deeplink/programSearch/organization/3252388267122586624',name:'Apply on NursingCAS',how:['August start: apply by May 1, or by April 1 for scholarships.','January start: apply by October 1, or by September 1 for scholarships.']},
+  'AZ|ADN|Eastern Arizona College|Thatcher':{url:'https://eac.edu/wp-content/uploads/2026/03/nursing-faq-25-26-Final.pdf',name:'Read the nursing guide (PDF)',how:['Usually due April 1 for fall, or November 1 for spring.']},
+  'AZ|BSN|Grand Canyon University|Phoenix':{url:'https://www.gcu.edu/rmi/apply-now',name:'Apply online',how:['There is no application fee.']},
+  'AZ|BSN|Northern Arizona University|Flagstaff':{url:'https://programapplication.nau.edu/?tag=nursing',name:'Apply online',yearly:[[[2,1],[3,25]],[[7,1],[9,10]]],how:['February is for fall. July is for spring.']},
+  'AZ|ADN|Northland Pioneer College|Show Low':{url:'https://www.npc.edu/sites/default/files/Nursing-Program-Admission-Packet_2027-2028.pdf',name:'Open the application packet (PDF)',how:['The deadline is in the packet. Ask the school if you are not sure.']},
+  'AZ|MSN|University of Arizona|Tucson':{url:'https://nursing.arizona.edu/mepn-admissions',name:'Go to the admission page',how:['You apply on NursingCAS. Ask the school for the deadline.']},
+  'AZ|ADN|Yavapai College|Prescott':{url:'https://www.yc.edu/v6/schools/hewe/nursing.html',name:'Go to the nursing page to apply',dates:[['2027-01-19','2027-04-22']],how:['Take the TEAS by April 16.']},
+  'AZ|LVN|Yavapai College|Prescott':{url:'https://www.yc.edu/v6/schools/hewe/docs/allied-health/practical-nurse/pn-app-fa27.pdf',name:'Open the application (PDF)',dates:[['2027-01-19','2027-05-07']],how:['Take the TEAS by April 16.']},
+  'AZ|BSN|Arizona College of Nursing|Phoenix':{url:'https://apply.arizonacollege.edu/',name:'Apply online',how:['Meet with an admissions representative to start.']},
+  'AZ|BSN|Arizona College of Nursing|Tempe':{url:'https://apply.arizonacollege.edu/',name:'Apply online',how:['Meet with an admissions representative to start.']},
+  'AZ|BSN|Arizona College of Nursing|Tucson':{url:'https://apply.arizonacollege.edu/',name:'Apply online',how:['Meet with an admissions representative to start.']},
+  'AZ|ADN|Jersey College|Tempe':{url:'https://www.jerseycollege.edu/admissions',name:'Go to the admissions page',how:['Ask the school for the next start date.']},
+  'AZ|ADN|Jersey College|Tucson':{url:'https://www.jerseycollege.edu/admissions',name:'Go to the admissions page',how:['Ask the school for the next start date.']}
  }
  for(const city of ['Glendale','San Diego','Bakersfield','Riverside','West Covina'])all['CA|ADN|Marsha Fuerst School of Nursing|'+city]={url:'https://marshafuerst.com/nursing-application/',name:'Apply online',how:['The school does not list opening or closing dates. Call 1-888-740-9449 to ask about the next class.','After you apply, you attend an information session, an interview and a campus tour.']}
  return all
