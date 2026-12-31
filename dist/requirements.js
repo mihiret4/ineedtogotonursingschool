@@ -1,5 +1,6 @@
 // Exact entry requirements, shown as lists. Keys are "state|type|school|city" as the profile shows them.
 // eligibility: what you must have · classes: the school's own course names and numbers · classNote: grade and lab rules
+// rules: school rules that can rule someone in or out, such as past failures, lotteries and waitlists
 // license: when an LVN or LPN license is needed, for bridge programs
 // Write a dash between a class number and its name, as in BIOL 124 – Anatomy
 // submit: what to send · after: what comes after acceptance
@@ -111,7 +112,7 @@ need('CA|ADN|College of the Redwoods|Eureka',{
  submit:['College application and the online nursing application','Official sealed transcripts or e-transcripts','ATI TEAS transcript and a copy of the scores'],
  after:['Background check','10-panel urine drug screen','CPR card for healthcare providers','Physical exam and immunizations','Uniforms and ATI materials, about $1,000 a semester']})
 need('CA|ADN|College of the Sequoias|Visalia',{
- eligibility:['High school diploma or GED','2.5 GPA or higher in college classes','ATI TEAS of 62% or higher within your first two attempts, at least 45 days apart','No more than one failure or withdrawal from another RN program'],
+ eligibility:['High school diploma or GED','2.5 GPA or higher in college classes','ATI TEAS of 62% or higher within your first two attempts, at least 45 days apart'],
  classNote:'C or better in each. The biology classes need a 2.5 GPA together. One repeat is allowed per class, and a withdrawal counts as a repeat.',
  classes:['BIOL 30 – Human Anatomy with lab, 4 units','BIOL 31 – Human Physiology with lab, 4 units','BIOL 40 – Microbiology with lab, 4 units','English 1, 3 or 4 units'],
  also:['Psychology 1','Communication 1, 4 or 8','Nursing 106, Sociology 1 or Anthropology 10','One humanities class from Area C','History 17, History 18 or Political Science 5','Math 230 or equivalent'],
@@ -174,7 +175,7 @@ need('CA|ADN|Evergreen Valley College|San Jose',{
  submit:['Unofficial transcripts and TEAS report, uploaded while the application is open','Official transcripts sent to the Nursing Department','Approved course petitions, if a class is not on the equivalency chart','Proof for points, such as work verification, a DD-214 or language skills'],
  after:['Official TEAS transcript','Physical exam and immunizations','Background check and drug screen','CPR card and mask fit test']})
 need('CA|ADN|Fresno City College|Fresno',{
- eligibility:['High school diploma or GED','ATI TEAS 6 or 7 with a 62% or higher, in no more than two attempts 90 days apart','All general education for the local associate degree, or a finished transfer or bachelor’s degree','At least 50 points on the screening to enter the lottery','No earlier nursing program'],
+ eligibility:['High school diploma or GED','ATI TEAS 6 or 7 with a 62% or higher, in no more than two attempts 90 days apart','All general education for the local associate degree, or a finished transfer or bachelor’s degree','At least 50 points on the screening to enter the lottery'],
  classNote:'C or better in each. The prerequisites and the degree’s general education need a 2.5 GPA together. In-progress classes do not count. These come from the 2026 application, so check the newest one.',
  classes:['BIOL 31 – Microbiology','CHEM 3A – Introduction to General Chemistry','BIOL 20 – Human Anatomy and BIOL 22 – Human Physiology, or BIOL 21A and BIOL 21B – Human Anatomy and Physiology I and II','ENGL C1000','STAT C1000 – Introduction to Statistics or another transfer-level math','PSYC C1000 – General Psychology','One of SOC 1A – Introduction to Sociology, SOC 1B – Critical Thinking About Social Problems or ANTH 2 – Cultural Anthropology'],
  submit:['ATI TEAS Individual Performance Profile with every attempt','High school transcript, diploma or GED','Official transcripts from colleges outside the district','Approved course substitutions, if you need them. Allow 2 to 3 months.','Proof for any optional points']})
@@ -384,7 +385,7 @@ need('CA|ADN|Solano Community College|Fairfield',{
  classes:['BIO 004 – Human Anatomy with lab','BIO 005 – Human Physiology with lab','BIO 014 – Microbiology with lab','ENGL C1000 – College Composition (was ENGL 001)','NUTR 010 – Nutrition','PSYC C1000 – General Psychology (was PSYC 001)','CDFS 070 – Lifespan Human Development or PSYC 006 – Developmental Psychology','One critical thinking class: COMM 001, 002 or 006, or ENGL 002 or ENGL C1001 (was ENGL 004)','MATH 011, STAT C1000 – Elementary Statistics or another CSU transfer math class','CHEM 001, 010 or 012'],
  after:['Physical exam, blood tests and vaccines','Background check and drug screen','American Heart Association BLS card','Required meetings in late April and the week before classes start']})
 need('CA|ADN|Ventura College|Ventura',{
- eligibility:['2.5 GPA or higher in all college classes','2.5 GPA or higher in anatomy, physiology and microbiology','No more than one withdrawal, D or F, and no more than one repeat, in those three classes','ATI TEAS version 7 score of 62% or higher. The first try counts, and you may take it twice at most.','Current California CNA certificate, or psychiatric technician or LVN license. One part of the packet calls it required and another calls it recommended, so ask the department.'],
+ eligibility:['2.5 GPA or higher in all college classes','2.5 GPA or higher in anatomy, physiology and microbiology','No more than one withdrawal, D or F, and no more than one repeat, in those three classes','ATI TEAS version 7 score of 62% or higher. The first try counts, and you may take it twice at most.','Current California CNA certificate, or psychiatric technician or LVN license'],
  classNote:'C or better in each, not in progress. Anatomy, physiology and microbiology must be from the last 7 years.',
  classes:['ANAT V01 – General Human Anatomy, 4 units','PHSO V01 – Introduction to Human Physiology, 4 units','MICR V01 – General Microbiology, 4 units','CHEM V20 and V20L, or CHEM V30 and V30L, or higher with a lab, 5 units. High school chemistry does not count.','Intermediate algebra or higher, such as MATH V03, MATH V43, STAT C1000 or PSY V04'],
  also:['ENGL C1000 – Academic Reading and Writing, 4 units','PSYC C1000 – Introduction to Psychology, 3 units','One of ANTH V02, SOC V01, SOC V02 or SOC V03, 3 units','CD V03 or PSY V05 – Human Development, 3 units. Finish it before the second nursing course.','COMM C1000 or COMM V10, 3 units','Arts and humanities, 3 units','Ethnic studies, 3 units'],
@@ -813,7 +814,7 @@ need('CA|Bridge|Moorpark College|Moorpark',{
  classes:rn('Moorpark College|Moorpark'),
  submit:['Copy of your LVN license','Transcripts']})
 need('CA|Bridge|Butte Community College|Oroville',{
- eligibility:['2.5 GPA or higher in the two classes together'],
+ eligibility:['Current, unencumbered California LVN license','16 units of college-level nursing classes, including maternity and pediatrics','IV therapy certification','2.5 GPA or higher in the two classes together'],
  classNote:'C or better in each class, with no more than one repeat of each.',
  classes:['BIOL 15 – Introduction to Microbiology','BIOL 21 – Human Physiology']})
 // LVN programs at colleges
@@ -2536,9 +2537,9 @@ idh('BSN|Idaho State University|Pocatello',{
  after:['Physical exam and vaccine records','American Heart Association BLS card','Orientation']})
 // When an LVN or LPN license is needed, and rules that can rule someone out. From each school's own page, December 2026.
 const copy=who=>['Before you apply. The school asks for a copy of your '+who+' license with your application.']
-const licensed=(key,license,eligibility)=>{
+const licensed=(key,license,rules)=>{
  const lists=requirementLists[key]
- requirementLists[key]={...lists,...(license?{license}:{}),...(eligibility?{eligibility:[...lists.eligibility,...eligibility]}:{})}
+ requirementLists[key]={...lists,...(license?{license}:{}),...(rules?{rules}:{})}
 }
 const [lvnCopy,lpnCopy]=[copy('LVN'),copy('LPN')]
 licensed('CA|Bridge|Allan Hancock College|Santa Maria',['If you are in Allan Hancock’s own LVN program: you do not need your license to apply. You must have finished the program.','You must pass the NCLEX-PN and turn in your license by the end of your first RN semester. If you do not, you are dismissed from the RN program.','If you are applying from anywhere else: you need a current California LVN license when you apply. It must stay valid the whole program, and probationary licenses are not accepted.','If you finished another LVN program and are waiting for your license, call the department first. The RN page says graduates can apply, but the application asks for a license.'])
@@ -2546,7 +2547,7 @@ for(const k of ['Cerritos College|Norwalk','Citrus College|Glendora','Golden Wes
 licensed('CA|Bridge|MiraCosta College|Oceanside',null,['No convictions on your background check in the last 7 years','Social Security number or ITIN','If you need a second try at the TEAS, you must wait 6 months'])
 licensed('CA|Bridge|College of the Siskiyous|Yreka',null,['Graduate of an approved vocational nursing program','No felony in the last 7 years and no misdemeanor in the last 3 years'])
 for(const k of ['Mission College|Santa Clara','College of the Sequoias|Visalia'])licensed('CA|Bridge|'+k,['Before you apply. The page lists it under what you need first.'])
-licensed('CA|Bridge|Butte Community College|Oroville',null,['Current, unencumbered California LVN license','No more than one failure from any nursing program, LVN or RN. With more than one, you cannot apply.','16 units of college-level nursing classes, including maternity and pediatrics','IV therapy certification'])
+licensed('CA|Bridge|Butte Community College|Oroville',null,['No more than one failure from any nursing program, LVN or RN. With more than one, you cannot apply.'])
 licensed('CA|Bridge|Contra Costa College|San Pablo',lvnCopy,['Social Security number or ITIN','The college’s own nursing students get seats first'])
 licensed('CA|Bridge|Copper Mountain College|Joshua Tree',['Before you apply. You need your license and a passing NCLEX-PN result.'],['You cannot apply if another health or nursing program dismissed you for failing, unsafe care or conduct','You get two tries at the HESI. A second fail ends your chance to apply.'])
 licensed('CA|Bridge|Evergreen Valley College|San Jose',['Before you apply. Your license must be active on the day you apply.'],['If you were already accepted as a regular RN student here, you cannot use the LVN path'])
@@ -2570,8 +2571,58 @@ licensed('NV|Bridge|Galen College of Nursing|Las Vegas',['If you start within 6 
 licensed('NV|Bridge|Great Basin College|Elko',null,['You must already be a Great Basin College student','A degree or certificate that qualifies. Ask which ones count.'])
 licensed('ID|Bridge|Lewis-Clark State College|Lewiston',['Before you apply. The page lists it as an application requirement.'])
 licensed('AK|Bridge|Alaska Pacific University|Anchorage',['You need a current Alaska LPN license.','A license from another state must be moved to Alaska first. That can take 12 to 20 weeks.'])
+// Special rules for California associate RN programs. From each school's own page, December 2026.
+const special=(key,rules)=>{requirementLists[key]={...requirementLists[key],rules}}
+special('CA|ADN|Riverside City College|Riverside',['You cannot get in with a C- or lower from any nursing program','No waitlist. If you are not picked, apply again.'])
+special('CA|ADN|Southwestern College|San Diego',['No saving your seat for later. If you say no, you must apply again.','You may not qualify if you failed out of a nursing program for unsafe care or conduct'])
+special('CA|ADN|Palomar College|San Marcos',['26 seats go to the highest points. 10 more are picked at random from students with 70 points or more.','No waitlist'])
+special('CA|ADN|Grossmont College|El Cajon',['You cannot apply if you were unsuccessful in another nursing program','You cannot get a seat if you already accepted one in another Grossmont health program','COVID-19 and flu vaccines are required. The school does not accept a declination.'])
+special('CA|ADN|Saddleback College|Mission Viejo',['You can retake the TEAS any time, and your highest score counts. Starting fall 2028, you must wait 3 months between tries.'])
+special('CA|ADN|Antelope Valley College|Lancaster',['You get two tries at the TEAS. If you miss both, you are disqualified.'])
+special('CA|ADN|Bakersfield College|Bakersfield',['Some seats are picked at random','No waitlist. If you are not picked, apply again.'])
+special('CA|ADN|Butte Community College|Oroville',['You cannot apply if you missed the TEAS score more than once','If you are in an LVN program now, you must finish it before you can start this one'])
+special('CA|ADN|Cerritos College|Norwalk',['Applications close early if the college gets 500 of them','No waitlist. If you are not picked, apply again.'])
+special('CA|ADN|Chabot College|Hayward',['You must have a Social Security number. The page does not list an ITIN.'])
+special('CA|ADN|City College of San Francisco|San Francisco',['Only your first two TEAS tries count'])
+special('CA|ADN|College of Marin|Kentfield',['Send only one application. Only the first one is read.'])
+special('CA|ADN|College of the Canyons|Santa Clarita',['If your exam remediation is not done by the deadline, you cannot apply'])
+special('CA|ADN|College of the Redwoods|Eureka',['No waitlist. If you are not picked, apply again.'])
+special('CA|ADN|College of the Sequoias|Visalia',['If you failed or withdrew from another RN program once, you can be admitted here only one time','If it happened twice, you cannot be admitted'])
+special('CA|ADN|Contra Costa College|San Pablo',['If you miss the TEAS score on your second try, you cannot apply','Starting fall 2027, seats go by points. A lottery only breaks ties.'])
+special('CA|ADN|Copper Mountain College|Joshua Tree',['Only your first two TEAS tries from the last 12 months count','A felony on your background check means you cannot get in. A misdemeanor may.','No waitlist'])
+special('CA|ADN|Cypress College|Cypress',['25% of seats go by lottery. To be in it, you must have all your general education classes done with a C or better.','F-1 visa students are not accepted when there are more qualified U.S. citizens than seats'])
+special('CA|ADN|De Anza College|Cupertino',['There is usually a waiting list. New applicants go to the end of it.'])
+special('CA|ADN|Fresno City College|Fresno',['The college is not taking anyone who already finished nursing classes somewhere else'])
+special('CA|ADN|Glendale Community College|Glendale',['You cannot apply if you were ever enrolled in another RN program'])
+special('CA|ADN|Golden West College|Huntington Beach',['Clear background check for the last 7 years','No waitlist'])
+special('CA|ADN|Imperial Valley College|Imperial',['No waitlist'])
+special('CA|ADN|Lassen Community College|Susanville',['Applications open only every other year: August 1 to September 1 of odd years'])
+special('CA|ADN|Los Angeles City College|Los Angeles',['If you miss the TEAS score, your next try needs 62% or higher in every section'])
+special('CA|ADN|Los Angeles Harbor College|Wilmington',['You must stay for at least 85% of the information session. Late arrivals are not let in.','If you were in another RN program, you need a form from its director'])
+special('CA|ADN|Los Angeles Valley College|Valley Glen',['Only your first TEAS score counts','No waitlist. If you are not picked, apply again.'])
+special('CA|ADN|Los Medanos College|Pittsburg',['Only your first two TEAS tries count','A positive drug test rules you out for that school year'])
+special('CA|ADN|Mendocino College|Ukiah',['You cannot apply if a health license or certificate of yours was ever revoked, including a CNA','You cannot apply if a health program dismissed you for unsafe patient care','Veterans and last year’s alternates may get an extra number in the lottery'])
+special('CA|ADN|Merced College|Merced',['Half the seats go by points and half by lottery'])
+special('CA|ADN|Modesto Junior College|Modesto',['80% of seats go to the highest points and 20% are picked at random','You cannot apply to both the Modesto and Columbia groups'])
+special('CA|ADN|Modesto Junior College|Columbia',['80% of seats go to the highest points and 20% are picked at random','You cannot apply to both the Modesto and Columbia groups'])
+special('CA|ADN|Moorpark College|Moorpark',['If you failed another nursing program, you can only get in through random selection, and the college may say no','Only your first TEAS in any 12 months counts','You can move your start date only once, for up to one year','No waitlist'])
+special('CA|ADN|Mt. San Antonio College|Walnut',['Each term, 30 seats go to the highest points and 30 go by lottery','150 to 180 people are picked at random to take the exam. A passing score is good for 3 years.'])
+special('CA|ADN|Napa Valley College|Napa',['Have your CNA, LVN or psychiatric technician certification when you apply. The school makes no exceptions.','Seats are picked at random, up to 40 students'])
+special('CA|ADN|Pasadena City College|Pasadena',['If you left or were dismissed from another nursing program, you may need a patient safety letter','COVID-19 and flu vaccines are required'])
+special('CA|ADN|Rio Hondo College|Whittier',['Even if you passed the TEAS, you must wait 365 days to try for a higher score'])
+special('CA|ADN|Sacramento City College|Sacramento',['With 70 points or more, your name goes in a random lottery','No waitlist. If you are not picked, apply again.'])
+special('CA|ADN|San Diego City College|San Diego',['The checklist asks for a current CNA license, another health license or a medical assistant certificate. The points chart gives it 5 points.','The college is not taking transfers from other nursing programs right now'])
+special('CA|ADN|San Joaquin Delta College|Stockton',['90% of seats go to the highest points and 10% are picked at random'])
+special('CA|ADN|Santa Ana College|Santa Ana',['75% of seats go to the highest points, 20% are picked at random and 5% go to returning students','No waitlist for the first semester'])
+special('CA|ADN|Santa Barbara City College|Santa Barbara',['80% of seats go to the highest points and 20% are picked at random','If you were in another RN program in the past year, you need a letter from its director','No waitlist'])
+special('CA|ADN|Santa Rosa Junior College|Santa Rosa',['If more people qualify than there are seats, a lottery decides','If you are not picked, you must apply again each year'])
+special('CA|ADN|Solano Community College|Fairfield',['Seats go by lottery. If you qualify and are not picked 3 years in a row, you are offered a seat in the 4th year, as long as you still qualify.'])
+special('CA|ADN|Ventura College|Ventura',['Have your CNA, psychiatric technician or LVN license before you apply. If your CNA certificate has not come yet, you can send proof that you passed both state CNA exams.','75% of seats go by points and 25% go by the waitlist','You can move your start date only once'])
+special('CA|ADN|Victor Valley College|Victorville',['Only your first two TEAS scores from the last 5 years count','No waitlist. If you are not picked, apply again.'])
+special('CA|ADN|Los Angeles Pierce College|Woodland Hills',['Everyone who qualifies goes into a random lottery'])
+special('CA|ADN|MiraCosta College|Oceanside',['Everyone who applies goes into a lottery first. Then you need at least 75 points.','You need an active MiraCosta student account to apply'])
 })()
-const requirementSections=[['license','When you need your license'],['eligibility','What you need to apply'],['classes','Classes you need','classNote'],['also','Other classes','alsoNote'],['submit','What to send in'],['after','After you are accepted']]
+const requirementSections=[['license','When you need your license'],['eligibility','What you need to apply'],['rules','Special rules at this school'],['classes','Classes you need','classNote'],['also','Other classes','alsoNote'],['submit','What to send in'],['after','After you are accepted']]
 const requirementsFor=i=>requirementLists[[rows[i][0],rows[i][3],rows[i][1],rows[i][2]].join('|')]
 // The Prerequisites entry: the school's full lists where we have them, otherwise the short summary.
 function prerequisites(i){
